@@ -2928,7 +2928,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-21",
     "duration": "9:39",
     "embedUrl": "https://www.youtube.com/embed/iv32wI3MBpw",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology explains that most of an application's code comes from dependencies, container images, build pipelines and now AI-generated code, using Log4j and SolarWinds as examples of supply chain attacks. It sets out four practical steps: know what is in your software with an SBOM, check early and automatically, verify independently, and prove provenance.",
     "takeaways": [
       "An SBOM (software bill of materials) lets you quickly see which components and versions are affected when a new critical vulnerability appears.",
@@ -2948,7 +2948,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-21",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/X8Nfe1smEYI",
-    "isNew": true,
+    "isNew": false,
     "summary": "Host NLW frames the week around Anthropic's IPO, with a reported valuation target of $1.25 to $1.4 trillion and a raise of $57 to $64 billion plus a $26 billion private placement. He also covers Anthropic's disclosed compute commitments of over $900 billion, the campaign to bring Jensen Huang back to Nvidia, and three export control bills headed into NDAA negotiations.",
     "takeaways": [
       "Anthropic's disclosed compute commitments exceed $900 billion over a decade, with $71 billion due in the next year.",
@@ -3241,5 +3241,26 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "Several AI infrastructure companies are moving up the value chain toward selling business outcomes."
   ],
   "applyIt": "Add an AI supplier-concentration check to Al Bonian FM's vendor reviews so you know which critical tools depend on a single AI provider."
+},
+{
+  "id": "ai-031",
+  "title": "AI is Too Big to Fail",
+  "department": "AI News",
+  "topic": "AI Economy and Policy",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-11-29",
+  "videoDate": "2026-11-27",
+  "duration": "26:51",
+  "embedUrl": "https://www.youtube.com/embed/jEVuZeU9yoA",
+  "isNew": true,
+  "summary": "The host examines Senator Schiff's planned no-bailout resolution and asks whether Washington could actually let the AI industry fail, given its role in GDP growth and national security. He argues that any rescue would look very different from the 2008 bank bailouts, and he highlights debt-funded data centre build-outs and revenue concentration as risks.",
+  "takeaways": [
+    "AI investment accounts for a large share of recent US economic growth.",
+    "Data centre funding has shifted from free cash flow to debt, which raises risk.",
+    "Lab revenue is concentrated, with about 80% reported to come from 1% of customers."
+  ],
+  "applyIt": "Ask Al Bonian FM's IT and procurement leads which critical software depends on a single AI provider, and note a fallback option for each."
 }
 ];
