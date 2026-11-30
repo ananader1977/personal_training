@@ -2969,7 +2969,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-22",
     "duration": "34:36",
     "embedUrl": "https://www.youtube.com/embed/H2qTWKS8cm0",
-    "isNew": true,
+    "isNew": false,
     "summary": "Block cofounder Jack Dorsey tells HBR's Alison Beard why he reorganised the company around functions and then around an 'intelligence', arguing that a company is itself a technology for moving information and accountability. He describes a flatter structure of individual contributors, directly responsible individuals and coaches instead of command and control.",
     "takeaways": [
       "A company's hierarchy is a technology for information flow, and it can be redesigned when information becomes easier to query.",
@@ -2989,7 +2989,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-22",
     "duration": "9:08",
     "embedUrl": "https://www.youtube.com/embed/4LINhsEZEDI",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology explains that every AI agent works in a loop of goal, action, observation and adjustment, and that loops differ in who starts them and who judges them. It compares interactive, delegated, scheduled and event-driven loops, with human review shrinking to exceptions in the most autonomous type.",
     "takeaways": [
       "Interactive loops keep a person starting and judging each turn, which suits fuzzy tasks without a clear finish line.",
@@ -3009,7 +3009,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-22",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/xskAzAc_0ws",
-    "isNew": true,
+    "isNew": false,
     "summary": "On the day Anthropic began trading, host NLW counts down ten dates that shaped generative AI, from OpenAI's founding and the launch of ChatGPT to the DeepSeek sell-off and the shift to agents. He argues the IPO ends AI's private era and starts a more public, transparent one.",
     "takeaways": [
       "ChatGPT reached a million users in five days and 100 million within five weeks.",
@@ -3262,5 +3262,66 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "Lab revenue is concentrated, with about 80% reported to come from 1% of customers."
   ],
   "applyIt": "Ask Al Bonian FM's IT and procurement leads which critical software depends on a single AI provider, and note a fallback option for each."
+},
+{
+  "id": "fin-024",
+  "title": "The Leader's Forum | JPMorganChase's Jamie Dimon (MBA 1982) on Predicting the Future",
+  "department": "Finance",
+  "topic": "Risk Management",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "Harvard Business School",
+  "publishDate": "2026-11-30",
+  "duration": "1:13",
+  "embedUrl": "https://www.youtube.com/embed/tD9SVXDTvW0",
+  "isNew": true,
+  "summary": "JPMorgan Chase CEO Jamie Dimon says great businesses keep investing year after year in technology, people and operations, and that the bank manages risk by looking at a wide range of possible outcomes rather than a single budget or plan. He describes a 'fortress' approach to the balance sheet, accounting, liquidity and management, and says guessing the future is less useful than weighing possibilities and probabilities.",
+  "takeaways": [
+    "Focus on the inputs you control (technology, people, operations), not just the outputs.",
+    "Manage risk against a wide range of outcomes, not a single budget or plan.",
+    "Do not bet the company on your own opinion of what will happen."
+  ],
+  "applyIt": "In Al Bonian FM's next budget review, ask finance to model a low, base and high case for contract renewals and client payment delays, and confirm the cash reserve still holds in the low case."
+},
+{
+  "id": "it-027",
+  "title": "AI Agent Architecture: Where Does Your Agent Actually Run?",
+  "department": "IT",
+  "topic": "AI Agent Deployment",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "IBM Technology",
+  "publishDate": "2026-11-30",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/_iTbNy5aOR0",
+  "isNew": true,
+  "summary": "IBM's Legare Kerrison explains that an AI agent is really four workloads: model inference, the agent loop, tool actions and persistent state, each with different resource, security and failure profiles. She recommends sandboxing the action plane and keeping state outside the agent process so work can resume after a restart.",
+  "takeaways": [
+    "Scale each of the four workloads on its own signal rather than with one autoscaler.",
+    "Give tool actions their own short-lived credentials so model output never inherits the agent's keys.",
+    "Checkpoint before every tool call and make calls safe to retry."
+  ],
+  "applyIt": "Before Al Bonian FM lets any AI agent touch work-order or client data, ask your IT team four questions: where the model runs, where the loop runs, what the tools can reach and as whom, and where state survives a restart."
+},
+{
+  "id": "ai-032",
+  "title": "What Happens to AI Now",
+  "department": "AI News",
+  "topic": "AI Policy and Markets",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-11-30",
+  "videoDate": "2026-11-24",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/-olL-f4RGrw",
+  "isNew": true,
+  "summary": "The host examines Jensen Huang's return to Nvidia, the president's role in the board's decision and the political fallout ahead for Huang and for the AI industry. The headlines cover an Anthropic mathematician's claimed proof of the Riemann hypothesis, reports of SpaceX AI struggles, and a new open model built on looped transformers.",
+  "takeaways": [
+    "Huang's reinstatement turned a tech and China-policy story into a potential political scandal, with congressional scrutiny expected.",
+    "The claimed Riemann hypothesis proof, published as 17 million lines of Lean, should not be treated as settled until it is independently verified.",
+    "Anthropic's IPO is increasingly criticised as a liquidity grab, which adds to the narrative pressure on AI."
+  ],
+  "applyIt": "Ask Al Bonian FM's IT and procurement leads to list critical suppliers that depend on a single AI or chip provider, and note a fallback option for each."
 }
 ];
