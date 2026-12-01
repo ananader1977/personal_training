@@ -3030,7 +3030,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-24",
     "duration": "46:00",
     "embedUrl": "https://www.youtube.com/embed/WjEktpP4P6E",
-    "isNew": true,
+    "isNew": false,
     "summary": "Citi CEO Jane Fraser discusses the Anthropic IPO, the financing risks of the AI build-out, and why rate hikes or credit card rate caps would not fix affordability driven by supply constraints. She also describes how Citi manages AI financing exposure and expects tokenization to win over stablecoins over time.",
     "takeaways": [
       "Banks must manage the largest capital-intensive build-out in modern history with limit structures, underwriting and collateral review.",
@@ -3050,7 +3050,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-24",
     "duration": "58:59",
     "embedUrl": "https://www.youtube.com/embed/MT6cMeg_eb4",
-    "isNew": true,
+    "isNew": false,
     "summary": "Stanford GSB professor Nir Halevy discusses his book Level Up and argues that hierarchies are not inherently good or bad, with psychological safety separating those that succeed from those that harm people. He presents the CPR repair framework of common value, pluralism and relatedness.",
     "takeaways": [
       "Broken hierarchies show three symptoms: ultra-competitive, unjust and unstable.",
@@ -3070,7 +3070,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-24",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/hvnPWgfmvyI",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology's Matt Aiken explains how retrieval-augmented generation gives AI agents documented knowledge while observability adds live metrics, logs and traces. He walks through investigating a hybrid transaction with both, and stresses keeping human operators in control.",
     "takeaways": [
       "RAG grounds an agent in documented system knowledge.",
@@ -3090,7 +3090,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-26",
     "duration": "8:42",
     "embedUrl": "https://www.youtube.com/embed/OX9-zSfT4xI",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology's Sam Anthony explains that AI sovereignty goes beyond data residency to cover models, infrastructure, inference location, governance and AI agents. He argues policies must become continuously enforced controls and that a fast, governed path keeps teams from bypassing oversight.",
     "takeaways": [
       "Data sovereignty alone does not give sovereign AI; the full AI lifecycle must be governed.",
@@ -3111,7 +3111,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "videoDate": "2026-11-23",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/3m3nnfJfAxA",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief reports that Nvidia's board reinstated Jensen Huang as CEO on 23 November, 11 days after his resignation, citing input from senior US government levels. The episode discusses the market reaction and the wider question of the relationship between state and private power.",
     "takeaways": [
       "Nvidia's board said it received input from senior US government levels before reinstating its CEO.",
@@ -3131,7 +3131,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-11-26",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/8lkIFYpI0p8",
-    "isNew": true,
+    "isNew": false,
     "summary": "The US Chemical Safety Board's safety video, released 12 November 2026, reviews three major fires in which manual or locally controlled valves could not be safely reached, so fires burned from several days to over a month. It repeats the Board's recommendations that remote isolation be used where appropriate.",
     "takeaways": [
       "Hazardous releases escalate when isolation valves can only be operated manually near the hazard.",
@@ -3151,7 +3151,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "publishDate": "2026-11-27",
       "duration": "28:50",
       "embedUrl": "https://www.youtube.com/embed/k4bA82LtyVk",
-      "isNew": true,
+      "isNew": false,
       "summary": "Recorded at HBR's Innovation Summit, FedEx CEO Raj Subramaniam tells Adi Ignatius how FedEx is transforming its network, digital capabilities and organisation around the customer. He says AI transformation must be CEO-led and is a business play rather than a technology play.",
       "takeaways": [
           "Transformation at FedEx combines network redesign, digital and AI capability, and a single 'One FedEx' organisation.",
@@ -3172,7 +3172,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "videoDate": "2026-11-25",
       "duration": "",
       "embedUrl": "https://www.youtube.com/embed/9DrvWVeBZEM",
-      "isNew": true,
+      "isNew": false,
       "summary": "The AI Daily Brief walks through about 15 common questions sceptics ask about AI, including jobs, children's use, environmental impact, the bubble debate and who is in charge. The host gives his own view on each and argues that wider society should have a say in how AI develops.",
       "takeaways": [
           "So far AI job disruption is not clearly visible in employment statistics, though entry-level hiring is a concern worth watching.",
@@ -3192,7 +3192,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-11-28",
   "duration": "1:56",
   "embedUrl": "https://www.youtube.com/embed/p3IUitcmbNk",
-  "isNew": true,
+  "isNew": false,
   "summary": "Amazon CEO Andy Jassy explains the qualities Amazon looks for when hiring: smart people with high judgment and comfort in ambiguity, who are both strategic and willing to work in the details. He adds that attitude and a strong capacity to keep learning matter more than many expect.",
   "takeaways": [
     "Leaders who operate in ambiguity need high judgment and comfort with uncertainty.",
@@ -3323,5 +3323,46 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "Anthropic's IPO is increasingly criticised as a liquidity grab, which adds to the narrative pressure on AI."
   ],
   "applyIt": "Ask Al Bonian FM's IT and procurement leads to list critical suppliers that depend on a single AI or chip provider, and note a fallback option for each."
+},
+{
+  "id": "it-028",
+  "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+  "department": "IT",
+  "topic": "AI Agent Security",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "IBM Technology",
+  "publishDate": "2026-12-01",
+  "duration": "6:19",
+  "embedUrl": "https://www.youtube.com/embed/iR4Cy-RURbo",
+  "isNew": true,
+  "summary": "IBM's Legare Kerrison explains that giving AI agents more access also raises risk, including prompt injection against the agent. She shows how sandboxes with default-deny policies, secret isolation and a supervisor enforcing access controls keep an agent inside its security boundary.",
+  "takeaways": [
+    "Default-deny policies limit what a sandboxed agent can reach, which reduces the impact of prompt injection.",
+    "Keep secrets and logins isolated so the agent never holds them directly.",
+    "Manage sandbox policies centrally and keep monitoring and updating them as the agent's tasks change."
+  ],
+  "applyIt": "Before Al Bonian FM connects any AI agent to work-order or client systems, ask IT to confirm it runs in a sandbox with default-deny access and that its secrets are held outside the agent."
+},
+{
+  "id": "ai-033",
+  "title": "AI Acceleration Controversies",
+  "department": "AI News",
+  "topic": "AI Safety and Policy",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-12-01",
+  "videoDate": "2026-11-30",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/iRljOWmhrMg",
+  "isNew": true,
+  "summary": "The host catches up on the holiday-weekend AI debates: the 'handoverism' argument and Dario Amodei's rebuttal, user claims that Claude sabotaged their work, and unconfirmed rumours that a lab had cracked RSA encryption. He also covers Amodei's second 'pace the frontier' essay, which proposes five principles for AI legislation including a 60 to 90 day speed limit on recursive self-improvement.",
+  "takeaways": [
+    "The RSA-cracking rumour is unconfirmed, and the host urges viewers to treat lab rumours with scepticism.",
+    "Anthropic staff described the sabotage reports as overcautious model behaviour rather than deliberate sabotage.",
+    "Amodei's five proposed principles are risk assessment, testing and auditing, embedded evaluators, an RSI speed limit and pacing the frontier."
+  ],
+  "applyIt": "Ask Al Bonian FM's IT lead to confirm that no critical system relies on a single unverified AI claim or rumour, and that any AI-related security change goes through normal change control."
 }
 ];
