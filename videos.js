@@ -3364,5 +3364,25 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "Amodei's five proposed principles are risk assessment, testing and auditing, embedded evaluators, an RSI speed limit and pacing the frontier."
   ],
   "applyIt": "Ask Al Bonian FM's IT lead to confirm that no critical system relies on a single unverified AI claim or rumour, and that any AI-related security change goes through normal change control."
-}
+},
+  {
+    "id": "it-029",
+    "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+    "department": "IT",
+    "topic": "AI Governance in Software Delivery",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-02",
+    "duration": "6:11",
+    "embedUrl": "https://www.youtube.com/embed/A4mVHSblhXM",
+    "isNew": true,
+    "summary": "IBM Technology explains that as AI coding agents plan and execute multistep development, the hard problem shifts from generating code to trusting it. It argues for continuous, automated validation and governance across the whole development lifecycle rather than a single check before deployment.",
+    "takeaways": [
+      "Validate outcomes (did the change solve the problem without new ones), not just generated output.",
+      "The more autonomy an AI agent has, the more automated verification it needs: tests, build, regression and security checks.",
+      "Apply governance continuously at every commit and PR, since late-found bugs cost more to undo."
+    ],
+    "applyIt": "Before the IT team at Al Bonian FM lets AI tools change any CAFM or portal code, require automated tests and a security check on every pull request."
+  }
 ];
