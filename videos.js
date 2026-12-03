@@ -3384,5 +3384,26 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Apply governance continuously at every commit and PR, since late-found bugs cost more to undo."
     ],
     "applyIt": "Before the IT team at Al Bonian FM lets AI tools change any CAFM or portal code, require automated tests and a security check on every pull request."
+  },
+  {
+    "id": "ai-034",
+    "title": "People Must Remain in Control of the Future",
+    "department": "AI News",
+    "topic": "AI Governance and Human Control",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-03",
+    "videoDate": "2026-12-01",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/ZwmxdMyfEkU",
+    "isNew": true,
+    "summary": "The host covers OpenAI's declaration that humans must remain in control of AI, published shortly after Dario Amodei's second essay on pacing the frontier, and how a consensus on the principle is starting to form. He argues the hard part will be the policy detail needed to make it real, and the headlines also cover early Black Friday data on agentic shopping.",
+    "takeaways": [
+      "OpenAI and Anthropic have both called for limits on how capable AI can become relative to people, and the UK Prime Minister backed the principle.",
+      "Agreeing on the principle is only phase one; the debate over specific policy and practice is still ahead.",
+      "Stripe reported Black Friday as its busiest day ever for agentic shopping, though agent-completed purchases are still a small share of total sales."
+    ],
+    "applyIt": "Ask Al Bonian FM's leadership team to agree a one-page rule that any AI tool used in work-order, billing or client decisions keeps a named human approver."
   }
 ];
