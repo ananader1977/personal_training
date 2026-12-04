@@ -3405,5 +3405,187 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Stripe reported Black Friday as its busiest day ever for agentic shopping, though agent-completed purchases are still a small share of total sales."
     ],
     "applyIt": "Ask Al Bonian FM's leadership team to agree a one-page rule that any AI tool used in work-order, billing or client decisions keeps a named human approver."
+  },
+  {
+    "id": "fin-025",
+    "title": "Chief Future Officer: Eimear Bonner, Chevron | Patience Sustains Progress",
+    "department": "Finance",
+    "topic": "CFO Leadership and Capital Discipline",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Television",
+    "publishDate": "2026-12-04",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/zZnPjFHn7Mk",
+    "isNew": true,
+    "summary": "Chevron CFO Eimear Bonner discusses patience, capital discipline and the finance chief's role as a strategic partner to the business. The conversation covers portfolio resilience across cycles, managing Permian production for free cash flow and new investments such as power supply for a Microsoft AI data centre.",
+    "takeaways": [
+      "Explain the story behind the numbers by linking operational causes to financial effects.",
+      "A diversified portfolio builds resilience across market cycles.",
+      "Once growth targets are reached, manage mature assets for free cash flow."
+    ],
+    "applyIt": "Add one line to each Al Bonian FM monthly contract report that names the operational cause behind the largest margin variance."
+  },
+  {
+    "id": "lead-025",
+    "title": "Why Great Teams Don't Need to Like Each Other",
+    "department": "Leadership",
+    "topic": "Team Cohesion and Constructive Conflict",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "Harvard Business Review",
+    "publishDate": "2026-12-04",
+    "duration": "31:36",
+    "embedUrl": "https://www.youtube.com/embed/M6SA3g-8pwQ",
+    "isNew": true,
+    "summary": "Adam Grant argues that commitment to a shared task matters more to team performance than social closeness. He discusses aligning on purpose, hearing from the people who benefit from the work, rewarding constructive challengers and keeping task conflict separate from relationship conflict.",
+    "takeaways": [
+      "Build cohesion around the task and purpose, not only friendship.",
+      "Value people who challenge ideas while wanting the team to succeed.",
+      "Open disagreement with a question such as 'can we debate this?'"
+    ],
+    "applyIt": "At the next Al Bonian FM operations meeting, invite one challenge to a current plan and open it with 'can we debate this?'"
+  },
+  {
+    "id": "proc-022",
+    "title": "AI and the Future of Procurement with Dr Elouise Epstein | CIPS",
+    "department": "Procurement",
+    "topic": "AI and Procurement Transformation",
+    "level": "Executive",
+    "source": "Professional Body",
+    "channel": "CIPS",
+    "publishDate": "2026-12-04",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/APb6Cw4Ls6o",
+    "isNew": true,
+    "summary": "Dr Elouise Epstein tells CIPS that AI is more likely to transform procurement jobs than remove them in the near term. She advises pausing new technology purchases while taking stock of existing tools, and moving people towards relationship and business-partnering work as agents absorb source-to-pay tasks.",
+    "takeaways": [
+      "Inventory current procurement tools and retire what is not earning its place before buying more.",
+      "Expect AI agents to take on more source-to-pay processing.",
+      "Shift team time towards supplier relationships and business partnering."
+    ],
+    "applyIt": "List every procurement tool Al Bonian FM pays for, with its owner and usage, before approving any new purchase."
+  },
+  {
+    "id": "hr-023",
+    "title": "The HR Dialogues #50 | CHRO of the Future: From HR Leader to Work Architect",
+    "department": "HR",
+    "topic": "CHRO Role and Workforce Design",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "AIHR - Academy to Innovate HR",
+    "publishDate": "2026-12-04",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/s_JCbV8NqT8",
+    "isNew": true,
+    "summary": "Dieter Veldsman and Kaushik Srinivasan, CEO of KAN Associates, discuss how the chief HR officer role is moving from a model built for stable employment towards designing work. They set out five mandates: human capital as an asset, human and AI orchestration, capability forecasting, organisational resilience and contribution equity.",
+    "takeaways": [
+      "Define the senior HR role by strategic outcomes rather than functional tasks.",
+      "Plan how people and AI will share work.",
+      "Forecast capabilities needed ahead of demand."
+    ],
+    "applyIt": "Ask Al Bonian FM's HR lead to draft a 12-month capability forecast for technicians and supervisors against the contract pipeline."
+  },
+  {
+    "id": "bd-019",
+    "title": "Class Takeaways — The Art of Negotiation",
+    "department": "Business Development",
+    "topic": "Negotiation",
+    "level": "Practitioner",
+    "source": "Training Academy",
+    "channel": "Stanford Graduate School of Business",
+    "publishDate": "2026-12-04",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/0FYM_RES6CQ",
+    "isNew": true,
+    "summary": "Stanford GSB's Professor Michele Gelfand summarises key lessons from her negotiation class. They include mapping the issues for both sides, shaping how the negotiation is framed, trading on differing priorities, returning to interests when threats arise and using cultural intelligence.",
+    "takeaways": [
+      "Prepare an issue chart covering both parties' positions and priorities.",
+      "Create value by trading across issues the two sides rank differently.",
+      "When threatened, steer the conversation back to underlying interests."
+    ],
+    "applyIt": "Before the next FM contract renewal, have the bid team complete a two-sided issue chart ranking both Al Bonian FM's and the client's priorities."
+  },
+  {
+    "id": "it-030",
+    "title": "Can You Prove What Data Your AI Is Using?",
+    "department": "IT",
+    "topic": "AI Data Governance",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-04",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/j04HOCQgRrA",
+    "isNew": true,
+    "summary": "IBM Technology's Martin Keen explains four ways data reaches an AI system: pretraining, fine-tuning, retrieval-augmented generation and prompts or tool calls. He outlines controls for visibility, lineage, residency, evidence and trust, noting that retrieval and prompt data are easier to attribute than training data.",
+    "takeaways": [
+      "Label sensitive data so you can see where AI uses it.",
+      "Record source, version and region for data the AI retrieves.",
+      "Keep evidence such as trace ID, model version and retrieved chunks for each answer."
+    ],
+    "applyIt": "Require any AI assistant connected to Al Bonian FM client data to log its model version and the source documents behind each answer."
+  },
+  {
+    "id": "fm-024",
+    "title": "The Top AI Use Cases Transforming Facilities Management Today",
+    "department": "Facilities Management",
+    "topic": "AI Use Cases and Predictive Maintenance",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "International Facility Management Association (IFMA)",
+    "publishDate": "2026-12-04",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/FMmoHfw4wWI",
+    "isNew": true,
+    "summary": "In an IFMA webinar, JLL speakers group facilities management AI use cases into tactical, operational and strategic tiers. They describe scoring ideas on return, feasibility, implementation risk and scale, and using building management system telemetry for predictive failure analysis.",
+    "takeaways": [
+      "Sort AI ideas into tactical, operational and strategic tiers.",
+      "Score each use case on return, feasibility, risk and ability to scale.",
+      "Keep human checkpoints in multi-step automated workflows."
+    ],
+    "applyIt": "Score three candidate AI use cases at one Al Bonian FM site on return, feasibility, risk and scale, then pilot only the top one."
+  },
+  {
+    "id": "pv-025",
+    "title": "Free Webinar: How to Perform a Home Inspection | InterNACHI®",
+    "department": "Property Inspection & Valuation",
+    "topic": "Home Inspection Process",
+    "level": "Foundation",
+    "source": "Professional Body",
+    "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+    "publishDate": "2026-12-04",
+    "format": "Process",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/z_vJEr5lQIE",
+    "isNew": true,
+    "summary": "This InterNACHI webinar walks through performing a home inspection to its Standards of Practice, including scope, exclusions and the definition of a material defect. It also covers roof and deck checks, the use of moisture meters and thermal cameras, and clear written reporting.",
+    "takeaways": [
+      "Agree scope and exclusions against a recognised standard before inspecting.",
+      "Sort findings by seriousness so clients know what needs urgent or specialist action.",
+      "A roof must be inspected, but ground, ladder or drone views can replace walking it."
+    ],
+    "applyIt": "Add three priority bands (safety or costly, contractor needed, minor) to Al Bonian FM's property handover inspection report."
+  },
+  {
+    "id": "ai-035",
+    "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+    "department": "AI News",
+    "topic": "AI Governance and Recursive Self-Improvement",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-04",
+    "videoDate": "2026-12-03",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/n9X9Lbudu9M",
+    "isNew": true,
+    "summary": "The AI Daily Brief examines Dwarkesh Patel's proposal that no model be used for recursive self-improvement until it has been publicly deployed for at least 90 days. The episode weighs support for the idea against concerns about easier distillation, restricted or costly access and a vague definition of recursive self-improvement.",
+    "takeaways": [
+      "The proposal amends Dario Amodei's idea of a 60 to 90 day waiting period.",
+      "Its core test: a model too dangerous for the public is too dangerous to build its successor.",
+      "Critics question how it would be defined and what side effects it would have."
+    ],
+    "applyIt": "Apply the same discipline at Al Bonian FM by trialling any new AI tool in a limited, supervised setting before it influences live operational decisions."
   }
 ];
