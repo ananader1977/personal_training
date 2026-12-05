@@ -3587,5 +3587,86 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Critics question how it would be defined and what side effects it would have."
     ],
     "applyIt": "Apply the same discipline at Al Bonian FM by trialling any new AI tool in a limited, supervised setting before it influences live operational decisions."
+  },
+  {
+    "id": "fin-026",
+    "title": "Anthropic CFO on 'Democratizing Access' to Company Stock",
+    "department": "Finance",
+    "topic": "Capital Strategy",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Television",
+    "publishDate": "2026-12-05",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/oaPu57EKffo",
+    "isNew": true,
+    "summary": "In this Bloomberg Television interview, Anthropic CFO Krishna Rao explains that going public was about access to capital, its cost, wider access to the company's stock and transparency. He also describes investing in computing capacity against a widening range of uncertain outcomes while keeping a conservative balance sheet.",
+    "takeaways": [
+      "Judge a funding route on cost of capital as well as access to it.",
+      "Uncertainty widens the further out you plan, so keep flexibility in long commitments.",
+      "A conservative balance sheet supports continued investment when conditions change."
+    ],
+    "applyIt": "Before Al Bonian FM commits to a large multi-year spend, test it against low, base and high revenue cases and confirm the cash buffer holds in the low one."
+  },
+  {
+    "id": "lead-026",
+    "title": "The Contrarian Founder: Bill Ackman on Judgment, Failure, and Starting Over | The Founder Mindset",
+    "department": "Leadership",
+    "topic": "Judgment and Resilience",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "Harvard Business School",
+    "publishDate": "2026-12-05",
+    "duration": "52:44",
+    "embedUrl": "https://www.youtube.com/embed/oeSZJT2WISo",
+    "isNew": true,
+    "summary": "In this Harvard Business School podcast with Reza Satchu, investor Bill Ackman discusses building judgment by making decisions and living with the results. He also describes the wind-down of his first firm, treating failure as a source of learning, and founding a brain research institute after his daughter's brain hemorrhage.",
+    "takeaways": [
+      "Confidence in judgment grows from making decisions and seeing how they turn out.",
+      "Treat failures as lessons so the same mistake is not repeated.",
+      "In a crisis, focus on making progress every day."
+    ],
+    "applyIt": "Ask each Al Bonian FM team leader to log one significant decision a month with the expected outcome, then review the results together."
+  },
+  {
+    "id": "it-031",
+    "title": "7 AI Skills You Actually Need",
+    "department": "IT",
+    "topic": "AI Skills",
+    "level": "Foundation",
+    "source": "Training Academy",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-05",
+    "duration": "12:04",
+    "embedUrl": "https://www.youtube.com/embed/q90cWKfItQU",
+    "isNew": true,
+    "summary": "IBM Technology presents seven durable AI skills: AI literacy, asking sharp questions, working with AI as a collaborator, verifying output, synthesising sources, judgment under ambiguity and knowing what not to delegate. It argues these habits matter more than mastering any particular tool or template.",
+    "takeaways": [
+      "Give AI the context, constraints and definition of done.",
+      "Check the claims a decision rests on, especially numbers, names and dates.",
+      "Keep judgment calls, ethics and trust with accountable people."
+    ],
+    "applyIt": "Require anyone at Al Bonian FM using AI for a client report to verify every number, date and name against the primary record before it is sent."
+  },
+  {
+    "id": "ai-036",
+    "title": "Bezos is Back with America's Best Open AI Model",
+    "department": "AI News",
+    "topic": "Open Models",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-05",
+    "videoDate": "2026-12-02",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/GtCCv2s5TD4",
+    "isNew": true,
+    "summary": "The AI Daily Brief examines Amazon's release of Ergo, an open-weight model announced by Jeff Bezos, against enterprise concerns about cost and sending proprietary data to model labs. The host reports that its benchmarks lead other US open models but remain well behind the top proprietary models, and that early reviews are preliminary.",
+    "takeaways": [
+      "Open models can give buyers more control over costs and data.",
+      "Benchmark leadership among open models does not mean parity with proprietary ones.",
+      "Early first impressions are not a substitute for testing on your own tasks."
+    ],
+    "applyIt": "Before choosing an AI model for Al Bonian FM, compare one open and one proprietary option on a real task for cost, quality and where company data goes."
   }
 ];
