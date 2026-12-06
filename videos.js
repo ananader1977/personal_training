@@ -3212,7 +3212,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-11-28",
   "duration": "8:37",
   "embedUrl": "https://www.youtube.com/embed/h4tHDFCPmQE",
-  "isNew": true,
+  "isNew": false,
   "summary": "IBM's Grace Ableidinger compares vibe coding with agentic coding across context, planning, testing, validation and security. The video explains which approach suits prototypes, production features and complex code changes.",
   "takeaways": [
     "Vibe coding suits rapid prototypes but carries risks in AI-generated code.",
@@ -3233,7 +3233,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "videoDate": "2026-11-22",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/_KDnFZ3uuC8",
-  "isNew": true,
+  "isNew": false,
   "summary": "This Long Read Sunday episode covers the 'Misanthropic Statement' signed by safety advocates and accelerationists after Anthropic's IPO, and the debate over whether AI labs now hold state-like influence. It also looks at the idea of 'handoverism' and why many AI startups are converging on enterprise AI transformation services.",
   "takeaways": [
     "Signers disagree on motives but share concern about concentrated power in a single AI lab.",
@@ -3668,5 +3668,207 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Early first impressions are not a substitute for testing on your own tasks."
     ],
     "applyIt": "Before choosing an AI model for Al Bonian FM, compare one open and one proprietary option on a real task for cost, quality and where company data goes."
+  },
+  {
+    "id": "fin-027",
+    "title": "Chief Future Officer: Mandy Fields, e.l.f. Beauty",
+    "department": "Finance",
+    "topic": "CFO Role and Growth",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Television",
+    "publishDate": "2026-12-06",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/E6DCSq0-LkQ",
+    "isNew": true,
+    "summary": "In this Bloomberg Television interview, e.l.f. Beauty CFO Mandy Fields discusses the company's growth, including 30 consecutive quarters of net sales growth. She describes how the executive team takes enterprise decisions together, how acquisitions are tested for fit with the company's vision, and why oversight of AI agents is an early priority.",
+    "takeaways": [
+      "Finance leaders can help shape company culture as well as report results.",
+      "Test every acquisition for fit with the company's vision.",
+      "Put management and oversight of AI agents in place first."
+    ],
+    "applyIt": "At your next Al Bonian FM investment review, add a written test of how each proposal fits the company strategy before discussing the numbers."
+  },
+  {
+    "id": "lead-027",
+    "title": "Jensen Huang on Leading Nvidia, Developing a Flat Management Style, and Keeping Humans in the Loop",
+    "department": "Leadership",
+    "topic": "Organisation Design",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "Harvard Business Review",
+    "publishDate": "2026-12-06",
+    "duration": "26:25",
+    "embedUrl": "https://www.youtube.com/embed/evQcbeOlvWc",
+    "isNew": true,
+    "summary": "In a conversation recorded at HBR's Future of Business event in November 2023 and posted in November 2026, Nvidia CEO Jensen Huang explains why he keeps a flat structure so that information flows quickly. He also discusses watching for weak signals, reasoning from first principles and keeping humans in the loop with AI.",
+    "takeaways": [
+      "Fewer management layers can help information move faster.",
+      "Watch weak signals and reason from first principles.",
+      "Keep a human in the loop on AI-supported work."
+    ],
+    "applyIt": "Pick one slow approval chain in your Al Bonian FM team and remove or merge one step for a one-month trial."
+  },
+  {
+    "id": "proc-023",
+    "title": "Procurement at a Turning Point: Geopolitics, AI, Risk and the New Commercial Reality",
+    "department": "Procurement",
+    "topic": "Supply Risk and Cost Increases",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "ISM New Jersey",
+    "publishDate": "2026-12-06",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/tYDf-C1evb4",
+    "isNew": true,
+    "summary": "In this ISM New Jersey session, recorded in June 2026, Graham Crawshaw of Casme describes how conflict in the Middle East and disruption in the Strait of Hormuz feed layered cost increases into fuel, food, freight and materials. He cautions that suppliers may use the disruption to justify price rises without a full calculation, particularly where buyers lack cost detail in indirect categories.",
+    "takeaways": [
+      "Trace second and third order cost effects, not only fuel prices.",
+      "Ask suppliers for the calculation behind any increase.",
+      "Build cost visibility in indirect procurement categories."
+    ],
+    "applyIt": "Ask the next Al Bonian FM supplier requesting a price increase for a cost breakdown showing which inputs moved and by how much."
+  },
+  {
+    "id": "hr-024",
+    "title": "HR Trends 2027: Work, Redesigned",
+    "department": "HR",
+    "topic": "Work Redesign and AI",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "AIHR - Academy to Innovate HR",
+    "publishDate": "2026-12-06",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/eXcX-sBDVdc",
+    "isNew": true,
+    "summary": "In this AIHR webinar, Erik van Vulpen and Dieter Veldsman present 11 HR trends for 2027 across AI value and work redesign, talent and trust, and HR architecture. They argue that redesigning workflows with clear handoffs between people and AI raises productivity far more than individual AI use, and they flag the loss of entry-level work.",
+    "takeaways": [
+      "Redesign whole workflows, not only individual tasks.",
+      "Plan how junior staff will build skills as AI takes entry-level work.",
+      "Assess judgment and keep accountability with people."
+    ],
+    "applyIt": "Map one Al Bonian FM HR or helpdesk workflow and mark each handoff between a person and an AI tool, with a named accountable owner."
+  },
+  {
+    "id": "qhse-023",
+    "title": "Safety, sustainability and the supply chain",
+    "department": "Quality & HSE",
+    "topic": "Supply Chain Safety",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "IOSH",
+    "publishDate": "2026-12-06",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/kMLJrWwP31o",
+    "isNew": true,
+    "summary": "This IOSH video argues that occupational safety and health professionals are central to sustainability and supply chain responsibility. It cites a 2025 IOSH survey of 1,000 senior decision-makers in 22 countries in which 87% claimed clear visibility of how suppliers' employees are looked after, while only 54% were very confident.",
+    "takeaways": [
+      "Visibility of suppliers is not the same as oversight.",
+      "Include injury and near-miss data in ESG reporting.",
+      "Build a culture where workers feel safe to speak up."
+    ],
+    "applyIt": "Ask your three largest Al Bonian FM subcontractors for injury and near-miss data and verify one set on site."
+  },
+  {
+    "id": "bd-020",
+    "title": "Master the Problem: Why Mike Murchison Spent Months in a Call Center | The Founder Mindset",
+    "department": "Business Development",
+    "topic": "Customer Discovery",
+    "level": "Practitioner",
+    "source": "Training Academy",
+    "channel": "Harvard Business School",
+    "publishDate": "2026-12-06",
+    "duration": "29:52",
+    "embedUrl": "https://www.youtube.com/embed/NHGEejknBog",
+    "isNew": true,
+    "summary": "In this Harvard Business School episode, host Reza Satchu speaks with Ada founder Mike Murchison about spending months in a call centre to understand customer service. Murchison argues for increasing involvement with customers rather than treating service only as a cost to minimise.",
+    "takeaways": [
+      "Study the problem first hand before building a solution.",
+      "Treat customer service as a front door to the business.",
+      "Use customer conversations as a source of learning."
+    ],
+    "applyIt": "Spend half a day on an Al Bonian FM helpdesk and turn the two most repeated client problems into service proposals."
+  },
+  {
+    "id": "it-032",
+    "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
+    "department": "IT",
+    "topic": "AI Safety and Cyber Resilience",
+    "level": "Practitioner",
+    "source": "Training Academy",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-06",
+    "duration": "40:36",
+    "embedUrl": "https://www.youtube.com/embed/RftbME3RVM4",
+    "isNew": true,
+    "summary": "This IBM Technology panel discusses an Anthropic evaluation that places an AI agent in a sandbox with a task and a tempting shortcut. The panel also argues that an outage should not be assumed to be an attack without checking facts and telemetry, and that cyber and operational resilience should be planned together.",
+    "takeaways": [
+      "Separate what an AI agent can do from what it is allowed to do.",
+      "Do not rely on sandboxing alone; add controls outside the model.",
+      "Check facts and telemetry before calling an outage an attack."
+    ],
+    "applyIt": "List the systems any AI agent at Al Bonian FM can reach and remove access it does not need for its task."
+  },
+  {
+    "id": "fm-025",
+    "title": "From Data to Decisions: Building Better FM Partnerships | Connected FM Podcast",
+    "department": "Facilities Management",
+    "topic": "Client Partnerships and Data",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "International Facility Management Association (IFMA)",
+    "publishDate": "2026-12-06",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/U4-MhpLIclk",
+    "isNew": true,
+    "summary": "In this IFMA Connected FM podcast, Justin Hitt of Lincoln Property Company and host Wayne Whitzell discuss using data to build better facility management partnerships. Hitt describes identifying whether a client buys on cost efficiency or premium service, and aligning executive and end-user expectations before translating them into response times and costs.",
+    "takeaways": [
+      "Learn whether the client prioritises cost or premium service.",
+      "Turn agreed expectations into response times and costs.",
+      "Start with an asset catalogue before projecting capital replacement."
+    ],
+    "applyIt": "For one Al Bonian FM contract, compare what the client's executives and end users expect and agree response times that reflect both."
+  },
+  {
+    "id": "pv-026",
+    "title": "Webinar: How to Perform Deck Inspections with Andy Kuszak",
+    "department": "Property Inspection & Valuation",
+    "topic": "Deck Inspection",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+    "publishDate": "2026-12-06",
+    "format": "Process",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/1uV4zyf1o7Q",
+    "isNew": true,
+    "summary": "In this InterNACHI webinar, Andy Kuszak explains how to inspect decks, working in the order of construction and starting underneath. He covers ledger attachment, loads and standards of practice, and advises stopping and reporting if the structure looks unsafe.",
+    "takeaways": [
+      "Start underneath and follow the order of construction.",
+      "If it looks unsafe below, stay off it and report.",
+      "Check ledger attachment and railings carefully."
+    ],
+    "applyIt": "Add an underside-first check with a stop-and-report rule to Al Bonian FM's balcony and deck inspection checklist."
+  },
+  {
+    "id": "ai-037",
+    "title": "AI Cryptography Threat",
+    "department": "AI News",
+    "topic": "AI and Cryptography",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-06",
+    "videoDate": "2026-12-04",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/hYZuc-i-7Js",
+    "isNew": true,
+    "summary": "This AI Daily Brief episode covers a 2 December NSA advisory urging faster migration to post-quantum cryptography, and notes Financial Times sourcing that the underlying findings did not compromise RSA-2048. It also reports that Cloudflare moved its migration timeline from 2029 to 2027 and discusses Jensen Huang's Senate Banking Committee hearing.",
+    "takeaways": [
+      "The NSA urged faster post-quantum cryptography migration.",
+      "Reported findings did not break RSA-2048.",
+      "Cloudflare brought its migration target forward to 2027."
+    ],
+    "applyIt": "Ask Al Bonian FM's IT lead for a list of systems and vendors that rely on public-key encryption and their post-quantum plans."
   }
 ];
