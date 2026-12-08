@@ -3254,7 +3254,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "videoDate": "2026-11-27",
   "duration": "26:51",
   "embedUrl": "https://www.youtube.com/embed/jEVuZeU9yoA",
-  "isNew": true,
+  "isNew": false,
   "summary": "The host examines Senator Schiff's planned no-bailout resolution and asks whether Washington could actually let the AI industry fail, given its role in GDP growth and national security. He argues that any rescue would look very different from the 2008 bank bailouts, and he highlights debt-funded data centre build-outs and revenue concentration as risks.",
   "takeaways": [
     "AI investment accounts for a large share of recent US economic growth.",
@@ -3274,7 +3274,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-11-30",
   "duration": "1:13",
   "embedUrl": "https://www.youtube.com/embed/tD9SVXDTvW0",
-  "isNew": true,
+  "isNew": false,
   "summary": "JPMorgan Chase CEO Jamie Dimon says great businesses keep investing year after year in technology, people and operations, and that the bank manages risk by looking at a wide range of possible outcomes rather than a single budget or plan. He describes a 'fortress' approach to the balance sheet, accounting, liquidity and management, and says guessing the future is less useful than weighing possibilities and probabilities.",
   "takeaways": [
     "Focus on the inputs you control (technology, people, operations), not just the outputs.",
@@ -3294,7 +3294,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-11-30",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/_iTbNy5aOR0",
-  "isNew": true,
+  "isNew": false,
   "summary": "IBM's Legare Kerrison explains that an AI agent is really four workloads: model inference, the agent loop, tool actions and persistent state, each with different resource, security and failure profiles. She recommends sandboxing the action plane and keeping state outside the agent process so work can resume after a restart.",
   "takeaways": [
     "Scale each of the four workloads on its own signal rather than with one autoscaler.",
@@ -3315,7 +3315,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "videoDate": "2026-11-24",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/-olL-f4RGrw",
-  "isNew": true,
+  "isNew": false,
   "summary": "The host examines Jensen Huang's return to Nvidia, the president's role in the board's decision and the political fallout ahead for Huang and for the AI industry. The headlines cover an Anthropic mathematician's claimed proof of the Riemann hypothesis, reports of SpaceX AI struggles, and a new open model built on looped transformers.",
   "takeaways": [
     "Huang's reinstatement turned a tech and China-policy story into a potential political scandal, with congressional scrutiny expected.",
@@ -3870,5 +3870,106 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Cloudflare brought its migration target forward to 2027."
     ],
     "applyIt": "Ask Al Bonian FM's IT lead for a list of systems and vendors that rely on public-key encryption and their post-quantum plans."
+  },
+  {
+    "id": "fin-028",
+    "title": "The Investing Legacy of Warren Buffett – Wharton Finance Professor David Musto",
+    "department": "Finance",
+    "topic": "Investing and Reputation",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "Knowledge at Wharton",
+    "publishDate": "2026-12-08",
+    "duration": "10:57",
+    "embedUrl": "https://www.youtube.com/embed/KVQQmW5s1S4",
+    "isNew": true,
+    "summary": "Wharton finance professor David Musto reflects on Warren Buffett's long-term, value-focused investing record. He explains how Buffett's reputation let him negotiate deals other investors could not, because his investment signalled confidence to the whole market.",
+    "takeaways": [
+      "Long-term value investing built a durable track record.",
+      "An investor's reputation can be a financial asset in negotiations.",
+      "Reputation is protected by using it wisely, not spending it down."
+    ],
+    "applyIt": "Treat Al Bonian FM's payment record and contract delivery as a reputation asset when negotiating terms with clients and suppliers."
+  },
+  {
+    "id": "lead-028",
+    "title": "Why Company Culture Matters and How To Manage It",
+    "department": "Leadership",
+    "topic": "Organisational Culture",
+    "level": "Practitioner",
+    "source": "Training Academy",
+    "channel": "Stanford Graduate School of Business",
+    "publishDate": "2026-12-08",
+    "duration": "26:16",
+    "embedUrl": "https://www.youtube.com/embed/NUHmT3nsN3s",
+    "isNew": true,
+    "summary": "Stanford GSB professor Glenn Carroll defines culture as the shared norms, beliefs and values people behave by, and compares managing it to raising children. He describes strong culture as high agreement plus high intensity, and warns that stopping at an off-site values statement is the most common mistake.",
+    "takeaways": [
+      "Strong culture means broad agreement on norms and intense commitment to them.",
+      "Leaders can shape culture, but employees decide how they respond.",
+      "Values must be translated into behaviours, metrics and incentives for each unit."
+    ],
+    "applyIt": "Pick one company value and agree with each Al Bonian FM site supervisor the specific behaviours and measure that show it on site."
+  },
+  {
+    "id": "hr-025",
+    "title": "Management 2027: Trends to Watch Around AI, Layoffs & the Workplace",
+    "department": "HR",
+    "topic": "Workforce Trends",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "Knowledge at Wharton",
+    "publishDate": "2026-12-08",
+    "duration": "9:51",
+    "embedUrl": "https://www.youtube.com/embed/_5FjL8a9QHo",
+    "isNew": true,
+    "summary": "Wharton professor Peter Cappelli reviews the past year at work and previews 2027, arguing that management ideas matter more than technology. He says the push to do more with fewer people and constant restructuring, rather than AI alone, is behind many layoffs and is stressing employees.",
+    "takeaways": [
+      "Efficiency drives and constant restructuring put heavy stress on people.",
+      "Management beliefs explain more than technology does.",
+      "Training, remote work and CEO succession are issues to watch in 2027."
+    ],
+    "applyIt": "Review whether recent restructuring at Al Bonian FM has left any team without training or cover, and agree a fix with HR."
+  },
+  {
+    "id": "it-033",
+    "title": "DevSecOps for AI Coding Agents: Why Scanning Isn't Enough",
+    "department": "IT",
+    "topic": "AI and DevSecOps",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-08",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/ueLPr_YjAnY",
+    "isNew": true,
+    "summary": "IBM's Jeff Crume explains how DevSecOps can govern AI coding agents that modify files, add dependencies and run commands, not just generate code. He covers scanning, testing, access controls, validation and keeping human approval in the loop.",
+    "takeaways": [
+      "AI agents act across the whole workflow, so security must too.",
+      "Limit what agents are allowed to do with access controls.",
+      "Keep human approval and a feedback loop in the pipeline."
+    ],
+    "applyIt": "Ask Al Bonian FM's IT lead what permissions any AI coding or automation tools have and who approves their changes."
+  },
+  {
+    "id": "ai-038",
+    "title": "The AI industry is begging you to make it stop | The Vergecast",
+    "department": "AI News",
+    "topic": "AI Industry Roundup",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The Verge",
+    "publishDate": "2026-12-08",
+    "videoDate": "2026-12-03",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/ltO3cLJJcXk",
+    "isNew": true,
+    "summary": "The Verge's Hayden Field rates five AI stories as big, medium or small deals, starting with Anthropic's cryptography research. She calls it a small deal after rumours that RSA-2048 had been broken, and the episode also covers Jensen Huang's congressional testimony.",
+    "takeaways": [
+      "Anthropic's cryptography finding was a small deal, not a broken internet.",
+      "Early rumours on social media overstated the research.",
+      "Rate each AI story by real impact before reacting."
+    ],
+    "applyIt": "Before forwarding AI headlines to Al Bonian FM leadership, check them against a primary source and rate their real business impact."
   }
 ];
