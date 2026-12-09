@@ -3335,7 +3335,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-01",
   "duration": "6:19",
   "embedUrl": "https://www.youtube.com/embed/iR4Cy-RURbo",
-  "isNew": true,
+  "isNew": false,
   "summary": "IBM's Legare Kerrison explains that giving AI agents more access also raises risk, including prompt injection against the agent. She shows how sandboxes with default-deny policies, secret isolation and a supervisor enforcing access controls keep an agent inside its security boundary.",
   "takeaways": [
     "Default-deny policies limit what a sandboxed agent can reach, which reduces the impact of prompt injection.",
@@ -3356,7 +3356,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "videoDate": "2026-11-30",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/iRljOWmhrMg",
-  "isNew": true,
+  "isNew": false,
   "summary": "The host catches up on the holiday-weekend AI debates: the 'handoverism' argument and Dario Amodei's rebuttal, user claims that Claude sabotaged their work, and unconfirmed rumours that a lab had cracked RSA encryption. He also covers Amodei's second 'pace the frontier' essay, which proposes five principles for AI legislation including a 60 to 90 day speed limit on recursive self-improvement.",
   "takeaways": [
     "The RSA-cracking rumour is unconfirmed, and the host urges viewers to treat lab rumours with scepticism.",
@@ -3971,5 +3971,65 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Rate each AI story by real impact before reacting."
     ],
     "applyIt": "Before forwarding AI headlines to Al Bonian FM leadership, check them against a primary source and rate their real business impact."
+  },
+  {
+    "id": "fin-029",
+    "title": "2026 MIT Sloan CFO Summit: Intelligent AI",
+    "department": "Finance",
+    "topic": "AI in Finance",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "MIT Sloan CFO Summit Videos",
+    "publishDate": "2026-12-09",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/HFgf__dl-9w",
+    "isNew": true,
+    "summary": "A McKinsey partner opens a CFO panel by citing McKinsey's State of AI 2026 research: 90% of surveyed companies use AI in at least one function, but only 6% report significant bottom-line impact. The panel covers how CFOs can shape AI investment, avoid the pilot trap and balance experimentation with financial discipline.",
+    "takeaways": [
+      "Start from the business outcome you want, not from which AI tool to buy.",
+      "Avoid the pilot trap: reinvent two or three processes per quarter and take them to production.",
+      "Stage AI investments with small pilots, and require ROI once spend passes an agreed threshold."
+    ],
+    "applyIt": "Pick one finance or procurement process at your Dubai FM company, such as invoice approval, and define the outcome you want before choosing any AI tool."
+  },
+  {
+    "id": "qhse-024",
+    "title": "IPAF MEWP site induction video",
+    "department": "Quality & HSE",
+    "topic": "Working at Height",
+    "level": "Foundation",
+    "source": "Professional Body",
+    "channel": "IPAF",
+    "publishDate": "2026-12-09",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/bEnT6KARDys",
+    "isNew": true,
+    "summary": "IPAF, the International Powered Access Federation, presents a site induction on safe use of mobile elevating work platforms. It covers planning and risk assessment, equipment inspection, a rescue plan with a ground person, role-specific training, and reporting all accidents and near misses.",
+    "takeaways": [
+      "Plan the task, assess risks and inspect equipment before any powered access work starts.",
+      "Agree a rescue plan with a designated ground person before work begins.",
+      "Report every accident and near miss so recurring risks can be fixed."
+    ],
+    "applyIt": "Add this video to the site induction or toolbox talk for any Dubai FM team that uses scissor lifts or boom lifts, and confirm each job has a named ground person and rescue plan."
+  },
+  {
+    "id": "it-034",
+    "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+    "department": "IT",
+    "topic": "AI Agents",
+    "level": "Practitioner",
+    "source": "Training Academy",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-09",
+    "duration": "7:24",
+    "embedUrl": "https://www.youtube.com/embed/TmtNq5pELvk",
+    "isNew": true,
+    "summary": "IBM Technology explains that a semantic router is a small classifier model or an LLM plus a set of rules that picks which model should handle each agent request. It argues for matching the model to the task rather than using one model for everything.",
+    "takeaways": [
+      "A semantic router chooses the model per request instead of using one model for every task.",
+      "It can be a small classifier model or an LLM combined with rules.",
+      "Routing can also add checks for sensitive data, but needs fallbacks because it can fail."
+    ],
+    "applyIt": "Ask your IT lead whether any AI tools at your Dubai FM company send all requests to one model, and whether sensitive data is checked before it leaves."
   }
 ];
