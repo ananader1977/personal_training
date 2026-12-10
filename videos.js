@@ -3376,7 +3376,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-02",
     "duration": "6:11",
     "embedUrl": "https://www.youtube.com/embed/A4mVHSblhXM",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology explains that as AI coding agents plan and execute multistep development, the hard problem shifts from generating code to trusting it. It argues for continuous, automated validation and governance across the whole development lifecycle rather than a single check before deployment.",
     "takeaways": [
       "Validate outcomes (did the change solve the problem without new ones), not just generated output.",
@@ -4031,5 +4031,207 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Routing can also add checks for sensitive data, but needs fallbacks because it can fail."
     ],
     "applyIt": "Ask your IT lead whether any AI tools at your Dubai FM company send all requests to one model, and whether sensitive data is checked before it leaves."
+  },
+  {
+    "id": "fin-030",
+    "title": "Why You Can’t Separate Strategy From Value—and Vice Versa",
+    "department": "Finance",
+    "topic": "Value Creation and Capital Allocation",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "McKinsey & Company",
+    "publishDate": "2026-12-10",
+    "duration": "22:42",
+    "embedUrl": "https://www.youtube.com/embed/crX0IP_WBeI",
+    "isNew": true,
+    "summary": "McKinsey authors discuss their book on linking strategy with corporate finance, arguing that return on capital and growth together drive cash flow and value. They say value leaks between the strategy discussion and the budget, and that resource allocation cannot be delegated by the CEO.",
+    "takeaways": [
+      "Judge growth together with return on capital, not on its own.",
+      "Make decisions at business-line level, because different units need different targets.",
+      "Strategy only creates value when it changes how resources are allocated."
+    ],
+    "applyIt": "Split your Dubai FM company’s results by service line and set a return-on-capital or growth priority for each before the next budget."
+  },
+  {
+    "id": "lead-029",
+    "title": "Why Leadership Intelligence Matters in the AI Age",
+    "department": "Leadership",
+    "topic": "Leading in the AI Age",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "McKinsey & Company",
+    "publishDate": "2026-12-10",
+    "duration": "18:20",
+    "embedUrl": "https://www.youtube.com/embed/FoiLa3a_p4s",
+    "isNew": true,
+    "summary": "In this McKinsey Author Talks interview, Caroline Webb argues that judgment, accountability and relationships remain distinctively human parts of leadership as AI spreads. She also explains how uncertainty adds to stress and how leaders can help teams think clearly.",
+    "takeaways": [
+      "Use AI for background work to free time for judgment and people.",
+      "Reduce uncertainty by stating clearly what is known and what the team can control.",
+      "After a mistake, focus on solutions and learning rather than blame."
+    ],
+    "applyIt": "At your next team meeting at your Dubai FM company, list what is known, what is not, and the actions the team can take this week."
+  },
+  {
+    "id": "proc-024",
+    "title": "SRM and Stakeholder Engagement: Turning Procurement into a Strategic Advantage",
+    "department": "Procurement",
+    "topic": "Supplier Relationship Management",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "ISM New Jersey",
+    "publishDate": "2026-12-10",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/zbtJBQa2omE",
+    "isNew": true,
+    "summary": "This ISM New Jersey webinar covers supplier relationship management and stakeholder engagement, using Casme member benchmarking as of May 2026. The speaker advises limiting formal SRM to a small group of suppliers, typically fewer than 50, with top-down and cross-functional support.",
+    "takeaways": [
+      "Focus SRM on a small set of suppliers rather than the whole ledger.",
+      "Secure leadership and cross-functional backing, not only procurement effort.",
+      "SRM can deliver cost savings, though often over a longer term than the current year."
+    ],
+    "applyIt": "List the suppliers critical to your Dubai FM contracts and name a relationship owner and a stakeholder sponsor for each."
+  },
+  {
+    "id": "hr-026",
+    "title": "HR People Pod Ep 61: Strategic HR, Better Hiring, Pay Transparency and AI",
+    "department": "HR",
+    "topic": "Strategic HR",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "CIPD",
+    "publishDate": "2026-12-10",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/7jtLuH0AFQk",
+    "isNew": true,
+    "summary": "CIPD’s HR People Pod discusses what makes a people function strategic, drawing on the CIPD HR Pulse report. The guests question whether more investment alone makes HR strategic and stress the HR function’s link to the executive team.",
+    "takeaways": [
+      "Investment in HR tends to follow strategic influence rather than create it on its own.",
+      "HR needs to show the return on activities such as leadership development.",
+      "A direct line to the chief executive helps HR shape business strategy."
+    ],
+    "applyIt": "Ask your HR lead to tie one training programme at your Dubai FM company to a measurable business result and report it to the leadership team."
+  },
+  {
+    "id": "qhse-025",
+    "title": "Alarming Mistakes, Deadly Decisions: Fatal Fire at BP-Husky",
+    "department": "Quality & HSE",
+    "topic": "Abnormal Situation Management",
+    "level": "Practitioner",
+    "source": "Regulator",
+    "channel": "U.S. Chemical Safety Board",
+    "publishDate": "2026-12-10",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/HmiQFYGc6C4",
+    "isNew": true,
+    "summary": "This US Chemical Safety Board video reconstructs the September 2022 fire at the BP-Husky refinery that killed two operators. It describes more than 3,700 alarms, missing procedures and an agreed action that was never communicated to the night shift.",
+    "takeaways": [
+      "Too many alarms can hide the ones that matter.",
+      "Write and practise procedures for abnormal conditions, not only normal operation.",
+      "Confirm that decisions actually reach the next shift."
+    ],
+    "applyIt": "Audit one shift handover and the BMS alarm list at a Dubai site to check that critical actions and priority alarms are clear."
+  },
+  {
+    "id": "bd-021",
+    "title": "Four Strategy Myths Holding Your Company Back",
+    "department": "Business Development",
+    "topic": "Growth Strategy",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "McKinsey & Company",
+    "publishDate": "2026-12-10",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/Hk0hDK3f2n8",
+    "isNew": true,
+    "summary": "McKinsey experts challenge four strategy beliefs: wait for clarity, scale is safety, operational excellence is enough, and defend the core above all. They argue that companies need to earn growth and that those making bold moves during past disruptions outperformed those that only cut and optimised.",
+    "takeaways": [
+      "Waiting for certainty can let competitive advantage erode.",
+      "Scale helps only when it rests on a durable advantage and economic profit.",
+      "Efficiency gains are most useful when freed resources move into growth."
+    ],
+    "applyIt": "Pick one growth move for your Dubai FM company, such as a new service or client segment, and assign it people and budget in the 2027 plan."
+  },
+  {
+    "id": "it-035",
+    "title": "Quantum Deadlines Move Up, and AI Targets Government Agencies",
+    "department": "IT",
+    "topic": "Cyber Security and Post-Quantum Readiness",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-10",
+    "duration": "46:35",
+    "embedUrl": "https://www.youtube.com/embed/_S9hfFa-REU",
+    "isNew": true,
+    "summary": "IBM’s Security Intelligence panel discusses AI-powered attack frameworks, a campaign that exploited the React2Shell vulnerability, and holiday-season cyber resilience. It closes with why AI advances are pulling forward the timeline for post-quantum cryptography migration.",
+    "takeaways": [
+      "AI increases the speed and volume of attacks that use familiar tactics.",
+      "Rotating stolen keys is only the first step after a breach.",
+      "Post-quantum migration starts with knowing where cryptography is used."
+    ],
+    "applyIt": "Ask your IT team and key software vendors for an inventory of where encryption is used and their post-quantum plans."
+  },
+  {
+    "id": "fm-026",
+    "title": "From FM to PropTech: Lessons From the Field with Billy Holder",
+    "department": "Facilities Management",
+    "topic": "Technology Adoption and Predictive Maintenance",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "International Facility Management Association (IFMA)",
+    "publishDate": "2026-12-10",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/USq3khVqhm8",
+    "isNew": true,
+    "summary": "In IFMA’s Connected FM podcast, Billy Holder, a facilities veteran and proptech founder, discusses how documentation load and disconnected systems affect technicians. He argues that technology should support staff and that occupant conversations reveal what sensors cannot.",
+    "takeaways": [
+      "Use work-order data and photos to show the quality of technician work and support investment cases.",
+      "Present technology to teams as a way to spend less time on paperwork.",
+      "Walk the site and ask occupants why spaces and systems are not working for them."
+    ],
+    "applyIt": "Time how long technicians at one Dubai site spend documenting a work order and remove one unnecessary step."
+  },
+  {
+    "id": "pv-027",
+    "title": "How to Inspect for Moisture Intrusion",
+    "department": "Property Inspection & Valuation",
+    "topic": "Moisture Inspection",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+    "publishDate": "2026-12-10",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/DxhtFvBkoJU",
+    "isNew": true,
+    "summary": "InterNACHI’s Andy Kuszak teaches how moisture moves through a building and how inspectors recognise related defects. He explains that air movement carries most water vapour and that vapour retarders address only diffusion.",
+    "takeaways": [
+      "Check for unintended air paths, which move far more vapour than diffusion does.",
+      "Warm humid air condenses on surfaces below the dew point.",
+      "Vapour retarder placement depends on climate; in warm climates the vapour drive is from outside in."
+    ],
+    "applyIt": "Add air-leak and cold-surface condensation checks around AC ducts and penetrations to your Dubai property inspection checklist.",
+    "format": "Process"
+  },
+  {
+    "id": "ai-039",
+    "title": "15 Ideas for Doing More With AI Right Now",
+    "department": "AI News",
+    "topic": "Practical AI Use",
+    "level": "Foundation",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-10",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/-BjpbKmqaNE",
+    "isNew": true,
+    "summary": "The AI Daily Brief shares practical ideas for getting more out of current AI tools, including retrying tasks that earlier models could not handle. It also suggests treating yourself as a director and editor of AI agents.",
+    "takeaways": [
+      "Retest tasks you gave up on with earlier models.",
+      "Set goals and guardrails, then review and edit the output.",
+      "Check what context your AI tool actually has about your work."
+    ],
+    "applyIt": "Choose one report that AI handled poorly before at your Dubai FM company, try it again with clear context, and compare the result.",
+    "videoDate": "2026-12-06"
   }
 ];
