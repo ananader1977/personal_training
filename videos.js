@@ -3397,7 +3397,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "videoDate": "2026-12-01",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/ZwmxdMyfEkU",
-    "isNew": true,
+    "isNew": false,
     "summary": "The host covers OpenAI's declaration that humans must remain in control of AI, published shortly after Dario Amodei's second essay on pacing the frontier, and how a consensus on the principle is starting to form. He argues the hard part will be the policy detail needed to make it real, and the headlines also cover early Black Friday data on agentic shopping.",
     "takeaways": [
       "OpenAI and Anthropic have both called for limits on how capable AI can become relative to people, and the UK Prime Minister backed the principle.",
@@ -4233,5 +4233,187 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Choose one report that AI handled poorly before at your Dubai FM company, try it again with clear context, and compare the result.",
     "videoDate": "2026-12-06"
+  },
+  {
+    "id": "fin-031",
+    "title": "A Foundation of Innovation: Nasdaq and the Fabric of Finance | Chief Future Officer",
+    "department": "Finance",
+    "topic": "CFO Leadership",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Television",
+    "publishDate": "2026-12-11",
+    "duration": "24:06",
+    "embedUrl": "https://www.youtube.com/embed/eP_-63TMByg",
+    "isNew": true,
+    "summary": "Nasdaq CFO Sarah Youngwood discusses how the company is growing beyond running exchanges, including in financial technology and AI. She also covers capital allocation, cash flow conversion and the CFO's partnership with the CEO.",
+    "takeaways": [
+      "Diversify revenue beyond the legacy core business.",
+      "Strong cash conversion gives more capital allocation options, including buybacks.",
+      "A culture of debate then commitment supports CEO and CFO decisions."
+    ],
+    "applyIt": "Map how much of your Dubai FM company's revenue comes from its core contract type and name one adjacent service to test."
+  },
+  {
+    "id": "lead-030",
+    "title": "Why Employees Are More Ready for AI Than Their Companies",
+    "department": "Leadership",
+    "topic": "Leading AI Change",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "McKinsey & Company",
+    "publishDate": "2026-12-11",
+    "duration": "29:22",
+    "embedUrl": "https://www.youtube.com/embed/gO1ErKe0o4E",
+    "isNew": true,
+    "summary": "McKinsey experts discuss research in which 70% of employees say they are personally ready for AI while only 27% of leaders say their organisation is ready for the shifts required. They argue that change management, leader role modelling and listening to the frontline are what close the gap.",
+    "takeaways": [
+      "Treat change management as mission-critical, not an afterthought.",
+      "Leaders should use AI visibly themselves.",
+      "Measure business outcomes, not just adoption activity."
+    ],
+    "applyIt": "Ask three frontline supervisors at your Dubai FM company where AI could remove work, and pick one outcome measure before rolling anything out."
+  },
+  {
+    "id": "proc-025",
+    "title": "Launch Webinar - Join The Great Conversation",
+    "department": "Procurement",
+    "topic": "Future of Procurement",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "CIPS",
+    "publishDate": "2026-12-11",
+    "duration": "1:06:15",
+    "embedUrl": "https://www.youtube.com/embed/IUL3_gKyYCw",
+    "isNew": true,
+    "summary": "CIPS CEO Ben Farrell and a panel launch a profession-wide dialogue on the future of procurement. The discussion covers how AI may shift the role towards judgement, business partnering and sensing risk.",
+    "takeaways": [
+      "Plan for procurement skills beyond transaction processing.",
+      "Build business partnering ability alongside AI tool use.",
+      "Make risk sensing an explicit part of the role."
+    ],
+    "applyIt": "Pick one procurement task in your Dubai FM company that AI could shorten, and assign the saved time to supplier risk reviews."
+  },
+  {
+    "id": "qhse-026",
+    "title": "Fatal Fog: Liquid Nitrogen Release at Foundation Food Group",
+    "department": "Quality & HSE",
+    "topic": "Process Safety",
+    "level": "Practitioner",
+    "source": "Regulator",
+    "channel": "U.S. Chemical Safety Board",
+    "publishDate": "2026-12-11",
+    "duration": "19:56",
+    "embedUrl": "https://www.youtube.com/embed/-UoyIV6oZEc",
+    "isNew": true,
+    "summary": "The U.S. Chemical Safety Board reconstructs the January 2021 liquid nitrogen release at a poultry plant in Gainesville, Georgia, in which six workers died. It identifies safety issues including a single point of failure, inadequate atmospheric monitoring and weak emergency preparedness.",
+    "takeaways": [
+      "Remove single points of failure on hazardous systems.",
+      "Provide atmospheric monitoring and alarms where oxygen can be displaced.",
+      "Prepare and train workers for release emergencies."
+    ],
+    "applyIt": "Check that plant rooms and confined areas with gas systems in your Dubai portfolio have working oxygen or gas alarms and a drilled evacuation response."
+  },
+  {
+    "id": "bd-022",
+    "title": "AI Is Changing the Way Consumers Shop. Are CMOs Ready?",
+    "department": "Business Development",
+    "topic": "AI in Marketing",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "McKinsey & Company",
+    "publishDate": "2026-12-11",
+    "duration": "24:48",
+    "embedUrl": "https://www.youtube.com/embed/ha-p9NgtH7c",
+    "isNew": true,
+    "summary": "McKinsey partners Julien Boudet and Kelsey Robinson argue that campaign-era marketing no longer fits how consumers shop with AI. They describe capabilities such as continuous insights, scaled creativity, personalisation, marketing to AI agents and always-on orchestration.",
+    "takeaways": [
+      "Start from business outcomes, not tools.",
+      "Choose one or two areas and scale them end to end.",
+      "Be transparent with customers about personalisation."
+    ],
+    "applyIt": "Choose one bid or client retention workflow at your Dubai FM company, set a target outcome and trial AI across the whole of it."
+  },
+  {
+    "id": "it-036",
+    "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
+    "department": "IT",
+    "topic": "AI Risk and Security",
+    "level": "Foundation",
+    "source": "Training Academy",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-11",
+    "duration": "11:59",
+    "embedUrl": "https://www.youtube.com/embed/jWO6xPTQ2ac",
+    "isNew": true,
+    "summary": "IBM's Martin Keen and Jeff Crume debate common AI questions, including superintelligence, whether AI understands, and AI disclosure. They also discuss direct and indirect prompt injection.",
+    "takeaways": [
+      "Prompt injection can arrive directly or through content the AI reads.",
+      "Decide when staff must disclose AI use.",
+      "Question how much to rely on AI for thinking."
+    ],
+    "applyIt": "Add prompt injection and AI disclosure rules to your Dubai FM company's acceptable use policy."
+  },
+  {
+    "id": "fm-027",
+    "title": "What Separates Proactive Maintenance Teams from Everyone Else?",
+    "department": "Facilities Management",
+    "topic": "Proactive Maintenance",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "UpKeep",
+    "publishDate": "2026-12-11",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/ViFkZbUdyhU",
+    "isNew": true,
+    "summary": "UpKeep looks at what distinguishes proactive maintenance teams, drawing on its state of maintenance research. It points to measurement systems, protection of planned work and links to business metrics.",
+    "takeaways": [
+      "Build a measurement system before chasing improvements.",
+      "Set rules that protect planned work from reactive calls.",
+      "Report maintenance in terms leadership cares about."
+    ],
+    "applyIt": "Track planned versus reactive work hours on one Dubai site for a month and report the cost effect to leadership."
+  },
+  {
+    "id": "pv-028",
+    "title": "Free Webinar: How to Inspect the Attic, Insulation, Ventilation, and Interior",
+    "department": "Property Inspection & Valuation",
+    "topic": "Insulation and Ventilation Inspection",
+    "level": "Foundation",
+    "source": "Professional Body",
+    "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+    "publishDate": "2026-12-11",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/RWheTZmvRTY",
+    "isNew": true,
+    "summary": "InterNACHI explains its standard of practice for inspecting insulation and ventilation in unfinished spaces and mechanical exhaust in kitchens, bathrooms and laundry areas. Inspectors are expected to describe the insulation type and its approximate average depth.",
+    "takeaways": [
+      "Check insulation and ventilation in unfinished spaces.",
+      "Include kitchen, bathroom and laundry exhaust systems.",
+      "Record insulation type and approximate average depth."
+    ],
+    "applyIt": "Add roof void insulation depth and exhaust fan checks to your Dubai property inspection template.",
+    "format": "Process"
+  },
+  {
+    "id": "ai-040",
+    "title": "The Nationalization of AI",
+    "department": "AI News",
+    "topic": "AI Policy",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-11",
+    "duration": "22:55",
+    "embedUrl": "https://www.youtube.com/embed/-Tc0BbYePl8",
+    "isNew": true,
+    "summary": "The AI Daily Brief examines the tightening relationship between AI labs and the US government. It discusses reports involving intelligence agencies, cryptography research restrictions and the move to post-quantum cryptography.",
+    "takeaways": [
+      "Government involvement can change what AI vendors offer.",
+      "Cryptography is becoming an AI policy issue.",
+      "Post-quantum migration is worth planning for."
+    ],
+    "applyIt": "Ask your IT lead which of your Dubai FM company's critical systems depend on one AI vendor and what the fallback is.",
+    "videoDate": "2026-12-10"
   }
 ];
