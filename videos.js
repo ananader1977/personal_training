@@ -3417,7 +3417,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-04",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/zZnPjFHn7Mk",
-    "isNew": true,
+    "isNew": false,
     "summary": "Chevron CFO Eimear Bonner discusses patience, capital discipline and the finance chief's role as a strategic partner to the business. The conversation covers portfolio resilience across cycles, managing Permian production for free cash flow and new investments such as power supply for a Microsoft AI data centre.",
     "takeaways": [
       "Explain the story behind the numbers by linking operational causes to financial effects.",
@@ -3437,7 +3437,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-04",
     "duration": "31:36",
     "embedUrl": "https://www.youtube.com/embed/M6SA3g-8pwQ",
-    "isNew": true,
+    "isNew": false,
     "summary": "Adam Grant argues that commitment to a shared task matters more to team performance than social closeness. He discusses aligning on purpose, hearing from the people who benefit from the work, rewarding constructive challengers and keeping task conflict separate from relationship conflict.",
     "takeaways": [
       "Build cohesion around the task and purpose, not only friendship.",
@@ -3457,7 +3457,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-04",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/APb6Cw4Ls6o",
-    "isNew": true,
+    "isNew": false,
     "summary": "Dr Elouise Epstein tells CIPS that AI is more likely to transform procurement jobs than remove them in the near term. She advises pausing new technology purchases while taking stock of existing tools, and moving people towards relationship and business-partnering work as agents absorb source-to-pay tasks.",
     "takeaways": [
       "Inventory current procurement tools and retire what is not earning its place before buying more.",
@@ -3477,7 +3477,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-04",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/s_JCbV8NqT8",
-    "isNew": true,
+    "isNew": false,
     "summary": "Dieter Veldsman and Kaushik Srinivasan, CEO of KAN Associates, discuss how the chief HR officer role is moving from a model built for stable employment towards designing work. They set out five mandates: human capital as an asset, human and AI orchestration, capability forecasting, organisational resilience and contribution equity.",
     "takeaways": [
       "Define the senior HR role by strategic outcomes rather than functional tasks.",
@@ -3497,7 +3497,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-04",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/0FYM_RES6CQ",
-    "isNew": true,
+    "isNew": false,
     "summary": "Stanford GSB's Professor Michele Gelfand summarises key lessons from her negotiation class. They include mapping the issues for both sides, shaping how the negotiation is framed, trading on differing priorities, returning to interests when threats arise and using cultural intelligence.",
     "takeaways": [
       "Prepare an issue chart covering both parties' positions and priorities.",
@@ -3517,7 +3517,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-04",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/j04HOCQgRrA",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology's Martin Keen explains four ways data reaches an AI system: pretraining, fine-tuning, retrieval-augmented generation and prompts or tool calls. He outlines controls for visibility, lineage, residency, evidence and trust, noting that retrieval and prompt data are easier to attribute than training data.",
     "takeaways": [
       "Label sensitive data so you can see where AI uses it.",
@@ -3537,7 +3537,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-04",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/FMmoHfw4wWI",
-    "isNew": true,
+    "isNew": false,
     "summary": "In an IFMA webinar, JLL speakers group facilities management AI use cases into tactical, operational and strategic tiers. They describe scoring ideas on return, feasibility, implementation risk and scale, and using building management system telemetry for predictive failure analysis.",
     "takeaways": [
       "Sort AI ideas into tactical, operational and strategic tiers.",
@@ -3558,7 +3558,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "format": "Process",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/z_vJEr5lQIE",
-    "isNew": true,
+    "isNew": false,
     "summary": "This InterNACHI webinar walks through performing a home inspection to its Standards of Practice, including scope, exclusions and the definition of a material defect. It also covers roof and deck checks, the use of moisture meters and thermal cameras, and clear written reporting.",
     "takeaways": [
       "Agree scope and exclusions against a recognised standard before inspecting.",
@@ -3579,7 +3579,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "videoDate": "2026-12-03",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/n9X9Lbudu9M",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief examines Dwarkesh Patel's proposal that no model be used for recursive self-improvement until it has been publicly deployed for at least 90 days. The episode weighs support for the idea against concerns about easier distillation, restricted or costly access and a vague definition of recursive self-improvement.",
     "takeaways": [
       "The proposal amends Dario Amodei's idea of a 60 to 90 day waiting period.",
@@ -4415,5 +4415,166 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Ask your IT lead which of your Dubai FM company's critical systems depend on one AI vendor and what the fallback is.",
     "videoDate": "2026-12-10"
-  }
+  },
+ {
+  "id": "fin-032",
+  "title": "2026 MIT Sloan CFO Summit: Afternoon Fireside Chat: Making AI Real",
+  "department": "Finance",
+  "topic": "AI in the Finance Function",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "MIT Sloan CFO Summit Videos",
+  "publishDate": "2026-12-12",
+  "duration": "35:45",
+  "embedUrl": "https://www.youtube.com/embed/oLbMWwVqSHU",
+  "isNew": true,
+  "summary": "MIT Sloan's Dean Eckles talks with Snowflake CFO Brian Robins about putting AI to work in the finance organisation. The discussion covers data strategy, data quality and using natural-language agents to query business data.",
+  "takeaways": [
+   "An AI strategy depends on a data strategy.",
+   "Poor input data produces poor AI output.",
+   "Finance uses of AI need governance and auditability."
+  ],
+  "applyIt": "List the data sources behind your monthly contract margin report and fix the weakest one before adding AI to it."
+ },
+ {
+  "id": "lead-031",
+  "title": "Why Broken Hierarchies Are So Hard To Fix | Nir Halevy",
+  "department": "Leadership",
+  "topic": "Organisational Design and Hierarchy",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "McKinsey & Company",
+  "publishDate": "2026-12-12",
+  "duration": "11:24",
+  "embedUrl": "https://www.youtube.com/embed/NuE29R2c_Ls",
+  "isNew": true,
+  "summary": "Nir Halevy explains why some hierarchies become ultra-competitive, unfair and unstable, and why they persist. He sets out a framework built on common value, pluralism and relatedness.",
+  "takeaways": [
+   "Broken hierarchies persist partly because people want predictability.",
+   "Incentives and inertia can lock in bad structures.",
+   "Shared value, pluralism and relatedness help repair them."
+  ],
+  "applyIt": "Check whether site team incentives reward internal competition over shared contract outcomes, and change one that does."
+ },
+ {
+  "id": "hr-027",
+  "title": "HR People Pod – Ep 63: Workplace ethics | Milburn Review | Financial wellbeing | Business resilience",
+  "department": "HR",
+  "topic": "Workplace Ethics and Resilience",
+  "level": "Practitioner",
+  "source": "Professional Body",
+  "channel": "CIPD",
+  "publishDate": "2026-12-12",
+  "duration": "32:57",
+  "embedUrl": "https://www.youtube.com/embed/e_AsPiBrjFA",
+  "isNew": true,
+  "summary": "CIPD's panel discusses workplace ethics, barriers to hiring young people, financial wellbeing and business resilience. It uses a Microsoft 365 outage to show the risk of relying on a single system.",
+  "takeaways": [
+   "HR should protect a fair process, not the most powerful person.",
+   "Make financial wellbeing a normal, stigma-free conversation.",
+   "Continuity plans need a fallback communication channel."
+  ],
+  "applyIt": "Agree and test a backup channel for reaching site staff if email and Teams go down."
+ },
+ {
+  "id": "qhse-027",
+  "title": "Deadly Dust: Explosions at Didion Milling",
+  "department": "Quality & HSE",
+  "topic": "Combustible Dust Process Safety",
+  "level": "Practitioner",
+  "source": "Regulator",
+  "channel": "U.S. Chemical Safety Board",
+  "publishDate": "2026-12-12",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/9h3bar6eIss",
+  "isNew": true,
+  "summary": "The CSB reconstructs the May 2017 dust explosions at Didion's corn mill in Cambria, Wisconsin, which killed five workers and injured 14. It points to poor hazard recognition, weak fugitive dust management and missing dust hazard analyses.",
+  "takeaways": [
+   "Treat accumulated dust as an explosion hazard.",
+   "Carry out dust hazard analyses where combustible dust is present.",
+   "Control fugitive dust, not only the process equipment."
+  ],
+  "applyIt": "Add combustible dust accumulation checks to inspections of any client stores, workshops or plant rooms that generate dust."
+ },
+ {
+  "id": "bd-023",
+  "title": "Building an Always-On Strategy",
+  "department": "Business Development",
+  "topic": "Continuous Strategy",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "McKinsey & Company",
+  "publishDate": "2026-12-12",
+  "duration": "47:14",
+  "embedUrl": "https://www.youtube.com/embed/-VlEqSQBF48",
+  "isNew": true,
+  "summary": "McKinsey partners discuss moving from calendar-based planning to continuous, value-focused strategic decisions supported by data and AI. They also cover culture barriers, continuous resource allocation and the risk of over-relying on AI.",
+  "takeaways": [
+   "Review strategic choices continuously, not only annually.",
+   "Start before the data is perfect.",
+   "Keep human judgement over AI recommendations."
+  ],
+  "applyIt": "Hold a monthly 45-minute review to move bid resources toward the FM opportunities that now offer the most value."
+ },
+ {
+  "id": "it-037",
+  "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+  "department": "IT",
+  "topic": "AI Agent Reliability",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "IBM Technology",
+  "publishDate": "2026-12-12",
+  "duration": "5:36",
+  "embedUrl": "https://www.youtube.com/embed/FjtrS3hzXh0",
+  "isNew": true,
+  "summary": "IBM Technology explains how to keep AI agents reliable through fault tolerance, recovery from checkpoints, workload isolation and observability. It advises escalating high-risk actions to a human and notes that timeouts can cause duplicate actions.",
+  "takeaways": [
+   "Design agents to recover from a saved checkpoint.",
+   "Guard against retries repeating an action.",
+   "Require human approval for high-risk actions."
+  ],
+  "applyIt": "Before automating work orders with an agent, require that retries cannot raise duplicates and that high-cost jobs need approval."
+ },
+ {
+  "id": "fm-028",
+  "title": "Leading Through Chaos: Lessons in Leadership, Risk and Facility Management | Connected FM Podcast",
+  "department": "Facilities Management",
+  "topic": "Operations Leadership and Risk",
+  "level": "Practitioner",
+  "source": "Professional Body",
+  "channel": "International Facility Management Association (IFMA)",
+  "publishDate": "2026-12-12",
+  "duration": "32:25",
+  "embedUrl": "https://www.youtube.com/embed/gc6R3RgoURc",
+  "isNew": true,
+  "summary": "IFMA's Connected FM podcast speaks with Bobby LaRon, a senior regional facility manager and US Army veteran, about applying military decision-making to FM. It covers calm leadership, risk-based capital planning and listening to stakeholders.",
+  "takeaways": [
+   "Run emergencies through mission, obstacles, people, terrain and time.",
+   "Base capital planning on risk.",
+   "Listen to stakeholders before deciding."
+  ],
+  "applyIt": "Give site supervisors a one-page METT-T prompt to use in emergency situation reports."
+ },
+ {
+  "id": "ai-041",
+  "title": "Anthropic has a plan to stop itself from destroying the world",
+  "department": "AI News",
+  "topic": "AI Governance",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "Decoder with Nilay Patel (The Verge)",
+  "publishDate": "2026-12-12",
+  "duration": "1:01:48",
+  "embedUrl": "https://www.youtube.com/embed/i5L_-FbDGIc",
+  "isNew": true,
+  "summary": "Nilay Patel and Harvard law professor Noah Feldman examine Anthropic's Long-Term Benefit Trust and founder voting arrangements. They discuss how the structure is meant to constrain the company and why OpenAI's board failed to do so.",
+  "takeaways": [
+   "A vendor's governance affects how far you can rely on it.",
+   "The trust elects a majority of board seats without a financial stake.",
+   "Such structures remain an experiment."
+  ],
+  "applyIt": "Include vendor ownership and governance questions in your next AI supplier due diligence.",
+  "videoDate": "2026-12-10"
+ }
 ];
