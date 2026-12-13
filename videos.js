@@ -3599,7 +3599,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-05",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/oaPu57EKffo",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this Bloomberg Television interview, Anthropic CFO Krishna Rao explains that going public was about access to capital, its cost, wider access to the company's stock and transparency. He also describes investing in computing capacity against a widening range of uncertain outcomes while keeping a conservative balance sheet.",
     "takeaways": [
       "Judge a funding route on cost of capital as well as access to it.",
@@ -3619,7 +3619,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-05",
     "duration": "52:44",
     "embedUrl": "https://www.youtube.com/embed/oeSZJT2WISo",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this Harvard Business School podcast with Reza Satchu, investor Bill Ackman discusses building judgment by making decisions and living with the results. He also describes the wind-down of his first firm, treating failure as a source of learning, and founding a brain research institute after his daughter's brain hemorrhage.",
     "takeaways": [
       "Confidence in judgment grows from making decisions and seeing how they turn out.",
@@ -3639,7 +3639,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-05",
     "duration": "12:04",
     "embedUrl": "https://www.youtube.com/embed/q90cWKfItQU",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology presents seven durable AI skills: AI literacy, asking sharp questions, working with AI as a collaborator, verifying output, synthesising sources, judgment under ambiguity and knowing what not to delegate. It argues these habits matter more than mastering any particular tool or template.",
     "takeaways": [
       "Give AI the context, constraints and definition of done.",
@@ -3660,7 +3660,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "videoDate": "2026-12-02",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/GtCCv2s5TD4",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief examines Amazon's release of Ergo, an open-weight model announced by Jeff Bezos, against enterprise concerns about cost and sending proprietary data to model labs. The host reports that its benchmarks lead other US open models but remain well behind the top proprietary models, and that early reviews are preliminary.",
     "takeaways": [
       "Open models can give buyers more control over costs and data.",
@@ -4576,5 +4576,187 @@ window.ALBONIAN_MGMT_VIDEOS = [
   ],
   "applyIt": "Include vendor ownership and governance questions in your next AI supplier due diligence.",
   "videoDate": "2026-12-10"
+ },
+ {
+  "id": "fin-033",
+  "title": "2026 MIT Sloan CFO Summit: Wrangling Risk, Embedding Resilience",
+  "department": "Finance",
+  "topic": "Risk and Resilience",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "MIT Sloan CFO Summit Videos",
+  "publishDate": "2026-12-13",
+  "duration": "1:00:22",
+  "embedUrl": "https://www.youtube.com/embed/UhPaypewMf4",
+  "isNew": true,
+  "summary": "In this MIT Sloan CFO Summit panel, moderated by McKinsey's Marie-Claude Nadeau, finance leaders discuss how resilience has moved from reacting to disruption towards preparing for it. The panel describes risks as interconnected, with disruption arriving at machine speed while many controls still run at human speed.",
+  "takeaways": [
+   "Treat resilience as preparedness, not only as response",
+   "Look at risks together, because the CFO can see how they connect across the business",
+   "Check whether your controls can keep pace with the speed of disruption"
+  ],
+  "applyIt": "Pick your top three FM contract risks and write down how they could trigger each other and who would see it first."
+ },
+ {
+  "id": "lead-032",
+  "title": "The CEO Mindset: Six Undelegatable Roles in Strategy",
+  "department": "Leadership",
+  "topic": "Strategic Leadership",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "McKinsey & Company",
+  "publishDate": "2026-12-13",
+  "duration": "56:27",
+  "embedUrl": "https://www.youtube.com/embed/pugDuZuGQ0I",
+  "isNew": true,
+  "summary": "McKinsey leaders set out six strategy roles that a CEO cannot delegate. They range from choosing how to engage and owning the value creation thesis to setting the pace of change and leading the organisation through it.",
+  "takeaways": [
+   "Own the value creation thesis yourself",
+   "Make the hard resource allocation decisions directly",
+   "Set the pace of change and help teams work with uncertainty"
+  ],
+  "applyIt": "List the strategic decisions you have delegated this quarter and take back the one that commits the most people or money."
+ },
+ {
+  "id": "hr-028",
+  "title": "The HR Dialogues #43: Adaptive Strategy in Practice",
+  "department": "HR",
+  "topic": "Strategy Execution and Culture",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "AIHR - Academy to Innovate HR",
+  "publishDate": "2026-12-13",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/MXsft1TX3II",
+  "isNew": true,
+  "summary": "This AIHR dialogue with Ed Brzychcy describes adaptive strategy as continuous, iterative improvement. It argues that execution is the hardest part, mainly because of people, and that culture shows in how people act.",
+  "takeaways": [
+   "Plan a translation step between designing a strategy and executing it",
+   "Expect the main execution problems to be about people",
+   "Judge culture by behaviour, not by posters"
+  ],
+  "applyIt": "Ask two site supervisors to explain this year's top priority in their own words and fix the gaps you hear."
+ },
+ {
+  "id": "qhse-028",
+  "title": "Low Pressure, Fatal Consequence: Explosion at Yenkin-Majestic",
+  "department": "Quality & HSE",
+  "topic": "Process Safety",
+  "level": "Practitioner",
+  "source": "Regulator",
+  "channel": "U.S. Chemical Safety Board",
+  "publishDate": "2026-12-13",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/35FkCArjLU0",
+  "isNew": true,
+  "summary": "The CSB reconstructs the April 2021 explosion at a paint and resin plant in Columbus, Ohio, where a newly installed manway that had not been properly pressure tested failed and released flammable vapor. One worker was killed, eight were seriously injured and damage exceeded 90 million US dollars.",
+  "takeaways": [
+   "Pressure test modified low-pressure vessels properly before use",
+   "Choose safeguards using the hierarchy of controls",
+   "Make sure gas detection gives an alarm people can hear as part of emergency preparedness"
+  ],
+  "applyIt": "Audit one site's portable and fixed gas detectors to confirm they alarm audibly and staff know what to do."
+ },
+ {
+  "id": "bd-024",
+  "title": "How to Rewrite the Future and Win With Agentic AI: Gartner CSO & Sales Leader Conference",
+  "department": "Business Development",
+  "topic": "AI in Sales",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "Gartner",
+  "publishDate": "2026-12-13",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/lawXT6BjdT0",
+  "isNew": true,
+  "summary": "This Gartner conference keynote sets out three bets for sales leaders: lead the AI agenda, reorganise work to become agentic and build future-ready talent. It uses a defend, extend and upend matrix to sort AI investments.",
+  "takeaways": [
+   "Lead the AI agenda instead of following it",
+   "Sort AI initiatives into defend, extend and upend",
+   "Redesign sales work and skills together"
+  ],
+  "applyIt": "Place each AI idea in your bid and account management pipeline into defend, extend or upend and check the mix."
+ },
+ {
+  "id": "it-038",
+  "title": "The Problem With Pausing AI Development. Plus, Who Owns Your AI's Memory?",
+  "department": "IT",
+  "topic": "AI Agents and Data Ownership",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "IBM Technology",
+  "publishDate": "2026-12-13",
+  "duration": "36:47",
+  "embedUrl": "https://www.youtube.com/embed/_Vqvqbg3s9o",
+  "isNew": true,
+  "summary": "IBM's Mixture of Experts panel discusses calls to slow AI development alongside concerns about post-quantum cryptography. It also examines whether agent memory and context can move between tools, and how users can set what is kept or deleted.",
+  "takeaways": [
+   "Ask where an AI agent's memory is stored and whether you can export it",
+   "Set a clear policy for what agents keep and delete",
+   "Keep post-quantum cryptography on the security agenda"
+  ],
+  "applyIt": "Add memory export and deletion terms to your checklist for any AI tool that handles client or site data."
+ },
+ {
+  "id": "fm-029",
+  "title": "How to Manage Your Maintenance Contracts Effectively",
+  "department": "Facilities Management",
+  "topic": "Maintenance Contract Management",
+  "level": "Practitioner",
+  "source": "Professional Body",
+  "channel": "SFG20",
+  "publishDate": "2026-12-13",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/Zcp--mmh9AI",
+  "isNew": true,
+  "summary": "SFG20 covers five contract challenges: scope of responsibility, risk management, like-for-like tendering, loss of building information when providers change, and handover. It stresses that building owners cannot give up responsibility by outsourcing maintenance.",
+  "takeaways": [
+   "Define who is responsible for each maintenance task",
+   "Score risk as probability multiplied by impact",
+   "Protect building information so it survives a change of provider"
+  ],
+  "applyIt": "Check one contract to confirm that asset registers and maintenance history must be handed back in a usable format."
+ },
+ {
+  "id": "pv-029",
+  "title": "Free Webinar: How to Perform Roof Inspections",
+  "department": "Property Inspection & Valuation",
+  "topic": "Roof Inspection",
+  "level": "Foundation",
+  "source": "Professional Body",
+  "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+  "publishDate": "2026-12-13",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/HxDdt54jZZ0",
+  "isNew": true,
+  "summary": "Certified master inspector Matt Broer explains that the standards of practice set a minimum: inspect the roof covering from the ground or eaves, plus gutters, flashing and penetrations. Inspectors report active leaks and state the method used, and are not required to walk the roof or predict its remaining service life.",
+  "takeaways": [
+   "Treat the standards of practice as a minimum",
+   "State in the report how the roof was inspected",
+   "Use a moisture meter to check stains on attic decking"
+  ],
+  "applyIt": "Add a mandatory 'inspection method and access limits' field to your roof inspection template.",
+  "format": "Process"
+ },
+ {
+  "id": "ai-042",
+  "title": "What I Got Right and Wrong About AI This Year",
+  "department": "AI News",
+  "topic": "AI Trends Review",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-12-13",
+  "duration": "35:15",
+  "embedUrl": "https://www.youtube.com/embed/aFtdz7ZrzCI",
+  "isNew": true,
+  "summary": "The host grades 47 AI predictions he made in December 2025, using three AI models as judges. He reports that releases became more frequent and that benchmarks still matter while price and efficiency have gained importance.",
+  "takeaways": [
+   "Revisit AI forecasts and score them against what happened",
+   "Expect frequent model releases when planning tool choices",
+   "Compare cost and efficiency alongside benchmark results"
+  ],
+  "applyIt": "List last year's AI assumptions in your plan, mark each right, wrong or partial, and update the budget to match.",
+  "videoDate": "2026-12-12"
  }
 ];
