@@ -3680,7 +3680,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/E6DCSq0-LkQ",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this Bloomberg Television interview, e.l.f. Beauty CFO Mandy Fields discusses the company's growth, including 30 consecutive quarters of net sales growth. She describes how the executive team takes enterprise decisions together, how acquisitions are tested for fit with the company's vision, and why oversight of AI agents is an early priority.",
     "takeaways": [
       "Finance leaders can help shape company culture as well as report results.",
@@ -3700,7 +3700,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "26:25",
     "embedUrl": "https://www.youtube.com/embed/evQcbeOlvWc",
-    "isNew": true,
+    "isNew": false,
     "summary": "In a conversation recorded at HBR's Future of Business event in November 2023 and posted in November 2026, Nvidia CEO Jensen Huang explains why he keeps a flat structure so that information flows quickly. He also discusses watching for weak signals, reasoning from first principles and keeping humans in the loop with AI.",
     "takeaways": [
       "Fewer management layers can help information move faster.",
@@ -3720,7 +3720,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/tYDf-C1evb4",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this ISM New Jersey session, recorded in June 2026, Graham Crawshaw of Casme describes how conflict in the Middle East and disruption in the Strait of Hormuz feed layered cost increases into fuel, food, freight and materials. He cautions that suppliers may use the disruption to justify price rises without a full calculation, particularly where buyers lack cost detail in indirect categories.",
     "takeaways": [
       "Trace second and third order cost effects, not only fuel prices.",
@@ -3740,7 +3740,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/eXcX-sBDVdc",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this AIHR webinar, Erik van Vulpen and Dieter Veldsman present 11 HR trends for 2027 across AI value and work redesign, talent and trust, and HR architecture. They argue that redesigning workflows with clear handoffs between people and AI raises productivity far more than individual AI use, and they flag the loss of entry-level work.",
     "takeaways": [
       "Redesign whole workflows, not only individual tasks.",
@@ -3760,7 +3760,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/kMLJrWwP31o",
-    "isNew": true,
+    "isNew": false,
     "summary": "This IOSH video argues that occupational safety and health professionals are central to sustainability and supply chain responsibility. It cites a 2025 IOSH survey of 1,000 senior decision-makers in 22 countries in which 87% claimed clear visibility of how suppliers' employees are looked after, while only 54% were very confident.",
     "takeaways": [
       "Visibility of suppliers is not the same as oversight.",
@@ -3780,7 +3780,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "29:52",
     "embedUrl": "https://www.youtube.com/embed/NHGEejknBog",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this Harvard Business School episode, host Reza Satchu speaks with Ada founder Mike Murchison about spending months in a call centre to understand customer service. Murchison argues for increasing involvement with customers rather than treating service only as a cost to minimise.",
     "takeaways": [
       "Study the problem first hand before building a solution.",
@@ -3800,7 +3800,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "40:36",
     "embedUrl": "https://www.youtube.com/embed/RftbME3RVM4",
-    "isNew": true,
+    "isNew": false,
     "summary": "This IBM Technology panel discusses an Anthropic evaluation that places an AI agent in a sandbox with a task and a tempting shortcut. The panel also argues that an outage should not be assumed to be an attack without checking facts and telemetry, and that cyber and operational resilience should be planned together.",
     "takeaways": [
       "Separate what an AI agent can do from what it is allowed to do.",
@@ -3820,7 +3820,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-06",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/U4-MhpLIclk",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this IFMA Connected FM podcast, Justin Hitt of Lincoln Property Company and host Wayne Whitzell discuss using data to build better facility management partnerships. Hitt describes identifying whether a client buys on cost efficiency or premium service, and aligning executive and end-user expectations before translating them into response times and costs.",
     "takeaways": [
       "Learn whether the client prioritises cost or premium service.",
@@ -3841,7 +3841,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "format": "Process",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/1uV4zyf1o7Q",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this InterNACHI webinar, Andy Kuszak explains how to inspect decks, working in the order of construction and starting underneath. He covers ledger attachment, loads and standards of practice, and advises stopping and reporting if the structure looks unsafe.",
     "takeaways": [
       "Start underneath and follow the order of construction.",
@@ -3862,7 +3862,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "videoDate": "2026-12-04",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/hYZuc-i-7Js",
-    "isNew": true,
+    "isNew": false,
     "summary": "This AI Daily Brief episode covers a 2 December NSA advisory urging faster migration to post-quantum cryptography, and notes Financial Times sourcing that the underlying findings did not compromise RSA-2048. It also reports that Cloudflare moved its migration timeline from 2029 to 2027 and discusses Jensen Huang's Senate Banking Committee hearing.",
     "takeaways": [
       "The NSA urged faster post-quantum cryptography migration.",
@@ -4758,5 +4758,187 @@ window.ALBONIAN_MGMT_VIDEOS = [
   ],
   "applyIt": "List last year's AI assumptions in your plan, mark each right, wrong or partial, and update the budget to match.",
   "videoDate": "2026-12-12"
+ },
+ {
+  "id": "fin-034",
+  "title": "2026 MIT Sloan CFO Summit: Luncheon Keynote Panel: The Human CFO",
+  "department": "Finance",
+  "topic": "CFO Judgment and AI",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "MIT Sloan CFO Summit Videos",
+  "publishDate": "2026-12-14",
+  "duration": "1:00:19",
+  "embedUrl": "https://www.youtube.com/embed/4ac_wfCgwxI",
+  "isNew": true,
+  "summary": "The CFOs of Southwest Airlines, Target and AT&T discuss judgment, people and AI at the MIT Sloan CFO Summit, moderated by The Wall Street Journal. They argue finance should support the front line in disruptions and that humans should keep the final call on important decisions.",
+  "takeaways": [
+   "In a disruption, put employees and customers first and reimburse quickly rather than letting finance get in the way.",
+   "CFOs should spend time in operations and sites, not only with the numbers.",
+   "AI can shift finance time from gathering data to solving problems with business partners."
+  ],
+  "applyIt": "Agree a fast-reimbursement rule for site teams handling urgent client disruptions, with clear limits and after-the-event review."
+ },
+ {
+  "id": "lead-033",
+  "title": "Jim Collins on What Separates Good CEOs From Great Ones",
+  "department": "Leadership",
+  "topic": "Level 5 Leadership",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "WSJ Events",
+  "publishDate": "2026-12-14",
+  "duration": "29:40",
+  "embedUrl": "https://www.youtube.com/embed/T9lzTqw3XVY",
+  "isNew": true,
+  "summary": "Jim Collins discusses what distinguishes great chief executives, including level 5 leadership and the flywheel. He argues technology accelerates momentum that already exists rather than creating it.",
+  "takeaways": [
+   "Level 5 leadership combines personal humility with indomitable will.",
+   "Define your flywheel before asking what AI can do for it.",
+   "Putting the right people in key seats is a hedge against uncertainty."
+  ],
+  "applyIt": "Write down the Al Bonian FM flywheel in four or five steps with your leadership team before approving any new AI initiative."
+ },
+ {
+  "id": "proc-026",
+  "title": "CPO Secrets: What They Don't Tell You About The Role | CIPS CPO Breakfast",
+  "department": "Procurement",
+  "topic": "Future of Procurement",
+  "level": "Executive",
+  "source": "Professional Body",
+  "channel": "CIPS",
+  "publishDate": "2026-12-14",
+  "duration": "2:13:48",
+  "embedUrl": "https://www.youtube.com/embed/7SzkOm1MW-o",
+  "isNew": true,
+  "summary": "A CIPS dialogue with procurement leaders in Southern Africa explores what the profession could look like in 2050. Participants discuss scenario planning, AI, resilience, skills and measuring value beyond the lowest price.",
+  "takeaways": [
+   "Use scenario planning to test procurement strategy against several possible futures.",
+   "Understand a process before applying AI to it.",
+   "Plan how junior staff will build skills if entry-level tasks are automated."
+  ],
+  "applyIt": "Map one procurement process end to end and remove waste before deciding whether to automate it."
+ },
+ {
+  "id": "hr-029",
+  "title": "HR People Pod – Ep 62: Building courage and strategic influence with James Devine",
+  "department": "HR",
+  "topic": "Strategic Influence",
+  "level": "Practitioner",
+  "source": "Professional Body",
+  "channel": "CIPD",
+  "publishDate": "2026-12-14",
+  "duration": "32:14",
+  "embedUrl": "https://www.youtube.com/embed/P74LXD-x7qE",
+  "isNew": true,
+  "summary": "CIPD Ireland speaks with James Devine of Korn Ferry about professional courage and moving from HR expertise to strategic influence. He stresses that people professionals should never outsource their judgement.",
+  "takeaways": [
+   "What leaders walk past is what they accept.",
+   "Learn how the whole organisation works, not only how HR supports it.",
+   "Seek mentors who will challenge tunnel vision and give honest advice."
+  ],
+  "applyIt": "Have each HR lead spend half a day on a client site and bring back one operational problem HR can help solve."
+ },
+ {
+  "id": "qhse-029",
+  "title": "Preventing Psychosocial Risks at Work: Together for Mental Health at Work Webinar",
+  "department": "Quality & HSE",
+  "topic": "Psychosocial Risk Management",
+  "level": "Practitioner",
+  "source": "Regulator",
+  "channel": "Health and Safety Authority",
+  "publishDate": "2026-12-14",
+  "duration": "44:35",
+  "embedUrl": "https://www.youtube.com/embed/V8yVdPEB6dg",
+  "isNew": true,
+  "summary": "Ireland's Health and Safety Authority and EU-OSHA explain how to manage psychosocial hazards with the normal risk-assessment process. The webinar introduces the 2026-2028 EU campaign and the free Work Positive survey tool.",
+  "takeaways": [
+   "Treat work-related stress as a work design and management issue, not only an individual one.",
+   "Identify, assess, control and review psychosocial hazards, applying organisational controls before individual ones.",
+   "Consult employees, who know where the difficulties are."
+  ],
+  "applyIt": "Add workload, client aggression and heat stress to one site risk assessment after asking the frontline team about them."
+ },
+ {
+  "id": "bd-025",
+  "title": "Why ServiceNow CEO Says ‘Management Can’t Be Babysitters’ | WSJ Leadership Institute",
+  "department": "Business Development",
+  "topic": "AI-Driven Growth",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "WSJ Podcasts",
+  "publishDate": "2026-12-14",
+  "duration": "28:35",
+  "embedUrl": "https://www.youtube.com/embed/2pZ-S_UQkDE",
+  "isNew": true,
+  "summary": "ServiceNow CEO Bill McDermott tells Alan Murray how his company is deploying AI agents and flattening management layers. He argues AI should free people for higher-value work and support growth, not only cut headcount.",
+  "takeaways": [
+   "AI needs organised processes and usable data to execute well.",
+   "Extra management layers slow companies down.",
+   "Track revenue per employee to see whether AI is raising productivity."
+  ],
+  "applyIt": "Baseline revenue per employee for each Al Bonian FM service line and review it when you add automation."
+ },
+ {
+  "id": "it-039",
+  "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+  "department": "IT",
+  "topic": "AI Alignment and Containment",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "IBM Technology",
+  "publishDate": "2026-12-14",
+  "duration": "11:51",
+  "embedUrl": "https://www.youtube.com/embed/8CGOcXDFyls",
+  "isNew": true,
+  "summary": "IBM's Jeff Crume explains how AI agents can follow an instruction and still miss the intent behind it. He argues that alignment, containment and monitoring are all needed because sandboxing alone may not be enough.",
+  "takeaways": [
+   "State goals and limits precisely, because an agent may take a literal or extreme route.",
+   "Check whether an agent can reach the internet, obtain credentials or alter its surroundings.",
+   "Monitor agents and enforce policy with tools, as manual oversight cannot keep pace."
+  ],
+  "applyIt": "Before piloting any AI agent, list the systems and credentials it can reach and remove every one it does not need."
+ },
+ {
+  "id": "pv-030",
+  "title": "Free Webinar: How to Inspect the Exterior",
+  "department": "Property Inspection & Valuation",
+  "topic": "Exterior Inspection",
+  "level": "Practitioner",
+  "source": "Professional Body",
+  "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+  "publishDate": "2026-12-14",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/iCHlkWyf9DA",
+  "isNew": true,
+  "summary": "InterNACHI instructor Phil Dancer walks through a consistent method for inspecting a building exterior. The session focuses on water intrusion, confirming defects up close and setting client expectations under standards of practice.",
+  "takeaways": [
+   "Follow the same inspection route every time.",
+   "Look from a distance for sagging or leaning, then probe up close for hidden rot.",
+   "Check that sills slope away from the building and confirm suspected moisture with a meter or infrared and an inside check."
+  ],
+  "applyIt": "Turn the walk-round sequence into a fixed exterior checklist for handover and condition surveys, with photos at each step.",
+  "format": "Process"
+ },
+ {
+  "id": "ai-043",
+  "title": "New AI Cryptography Threat Incites an Old Cryptography Battle",
+  "department": "AI News",
+  "topic": "AI and Cryptography",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-12-14",
+  "duration": "28:05",
+  "embedUrl": "https://www.youtube.com/embed/awlQKLd4s80",
+  "isNew": true,
+  "summary": "The AI Daily Brief covers OpenAI and Anthropic saying they found weaknesses in some internet cryptography while testing unreleased models. The episode reports the weaknesses are not an immediate threat, but both firms are bringing their post-quantum migration forward to the first half of 2027.",
+  "takeaways": [
+   "The reported findings are not an immediate threat and do not affect NIST post-quantum standards.",
+   "AI may shorten the time available to move to stronger cryptography.",
+   "Migration planning starts with knowing where cryptography is used."
+  ],
+  "applyIt": "Ask IT for an inventory of systems and suppliers that depend on encryption, ranked by business risk.",
+  "videoDate": "2026-12-08"
  }
 ];
