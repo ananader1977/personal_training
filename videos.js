@@ -4940,5 +4940,127 @@ window.ALBONIAN_MGMT_VIDEOS = [
   ],
   "applyIt": "Ask IT for an inventory of systems and suppliers that depend on encryption, ranked by business risk.",
   "videoDate": "2026-12-08"
+ },
+ {
+  "id": "fin-035",
+  "title": "2026 MIT Sloan CFO Summit: Modern Finance: Talent, Innovation and Impact",
+  "department": "Finance",
+  "topic": "Finance Talent and AI",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "MIT Sloan CFO Summit Videos",
+  "publishDate": "2026-12-15",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/dqaas0yH7wk",
+  "isNew": true,
+  "summary": "A panel of finance and business leaders discusses how AI is taking on routine finance work and changing the CFO role. The speakers cover team design, hiring and how finance staff learn as that routine work moves to AI.",
+  "takeaways": [
+   "Reassess a finance role before backfilling it with the same job description",
+   "AI fluency is becoming a factor in finance hiring decisions",
+   "Fragmented systems such as multiple ERPs have to be consolidated before technology pays off"
+  ],
+  "applyIt": "Before backfilling your next finance vacancy, list which tasks in the role AI or automation could take over and rewrite the job around what remains."
+ },
+ {
+  "id": "hr-030",
+  "title": "AI 2027: Artificial Intelligence Forecast from Wharton's Ethan Mollick",
+  "department": "HR",
+  "topic": "AI and the Workforce",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "Knowledge at Wharton",
+  "publishDate": "2026-12-15",
+  "duration": "9:36",
+  "embedUrl": "https://www.youtube.com/embed/KwODWHOrxfk",
+  "isNew": true,
+  "summary": "Wharton professor Ethan Mollick says AI capability is still advancing quickly while organisations are slow to adapt how work is done. He argues that leaving gains to individual productivity, or defaulting to replacing people, is a strategic mistake.",
+  "takeaways": [
+   "Individual AI use alone will not change organisational performance",
+   "Use AI to expand what people can do, not only to cut roles",
+   "Without leadership decisions on roles, work overlaps and becomes chaotic"
+  ],
+  "applyIt": "Pick one team already using AI informally and agree in writing who does what, what AI handles and who checks its output."
+ },
+ {
+  "id": "bd-026",
+  "title": "The AI Value Gap: Adoption Everywhere, Value Still Emerging",
+  "department": "Business Development",
+  "topic": "AI Value Creation",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "McKinsey & Company",
+  "publishDate": "2026-12-15",
+  "duration": "56:21",
+  "embedUrl": "https://www.youtube.com/embed/VVyWcWRUl10",
+  "isNew": true,
+  "summary": "McKinsey speakers explain why AI adoption is widespread while most organisations still see no material earnings contribution. They point to scattered use cases, technology-first thinking, and weak change management and operating models.",
+  "takeaways": [
+   "Transform a whole domain instead of adding scattered use cases",
+   "Start from the value sought, then choose the technology",
+   "Redesigning the workflow end to end is the practice most linked to impact"
+  ],
+  "applyIt": "Choose one bid-to-mobilisation workflow, define the commercial outcome you want, and redesign the steps before selecting any AI tool."
+ },
+ {
+  "id": "it-040",
+  "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+  "department": "IT",
+  "topic": "Agentic Coding Methods",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "IBM Technology",
+  "publishDate": "2026-12-15",
+  "duration": "9:08",
+  "embedUrl": "https://www.youtube.com/embed/-Mip_TAht3M",
+  "isNew": true,
+  "summary": "IBM Technology compares two agentic coding methods: BMAD, with role-based agents and upfront specification, and GSD, with bounded tasks run by fresh subagents. It explains when each fits and when neither is needed.",
+  "takeaways": [
+   "Use BMAD for complex or ambiguous work that needs planning",
+   "Use GSD when the direction is already clear",
+   "Small, well-understood tasks need neither"
+  ],
+  "applyIt": "Ask your IT team or vendor to classify the next automation request as ambiguous, clear or trivial, and match the delivery method to it."
+ },
+ {
+  "id": "pv-031",
+  "title": "Free Webinar: How to Inspect HVAC Systems",
+  "department": "Property Inspection & Valuation",
+  "topic": "HVAC Inspection",
+  "level": "Practitioner",
+  "source": "Professional Body",
+  "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+  "publishDate": "2026-12-15",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/3Yg5L_w83W0",
+  "isNew": true,
+  "summary": "This InterNACHI webinar walks through inspecting heating and cooling systems against its Standards of Practice for home inspection. It covers operating systems with normal controls, what to describe, and what to report when equipment is inoperable or inaccessible.",
+  "takeaways": [
+   "Operate systems with normal controls such as the thermostat",
+   "Report equipment that is inoperable or inaccessible",
+   "Do not bypass locked thermostats or light pilots"
+  ],
+  "applyIt": "Add to your HVAC handover checklist: thermostat location, energy source, data plate and serial number, and any unit that could not be operated or accessed.",
+  "format": "Process"
+ },
+ {
+  "id": "ai-044",
+  "title": "An AI Pause is Getting More Likely",
+  "department": "AI News",
+  "topic": "AI Policy and Safety",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-12-15",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/5VgrjHYNEqA",
+  "isNew": true,
+  "summary": "The AI Daily Brief reviews recent signals that a slowdown in frontier AI development is being discussed more seriously, including pacing proposals from Anthropic's Dario Amodei. It stresses that a pause is not a done deal.",
+  "takeaways": [
+   "Pacing and pause proposals are now coming from major AI companies",
+   "Policy moves include new California safety bills and China's stance",
+   "Plan for regulatory change without assuming a pause will happen"
+  ],
+  "applyIt": "Add an AI regulation line to your quarterly risk review and check that no critical process depends on a single AI model or provider.",
+  "videoDate": "2026-12-11"
  }
 ];
