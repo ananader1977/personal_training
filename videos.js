@@ -3882,7 +3882,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-08",
     "duration": "10:57",
     "embedUrl": "https://www.youtube.com/embed/KVQQmW5s1S4",
-    "isNew": true,
+    "isNew": false,
     "summary": "Wharton finance professor David Musto reflects on Warren Buffett's long-term, value-focused investing record. He explains how Buffett's reputation let him negotiate deals other investors could not, because his investment signalled confidence to the whole market.",
     "takeaways": [
       "Long-term value investing built a durable track record.",
@@ -3902,7 +3902,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-08",
     "duration": "26:16",
     "embedUrl": "https://www.youtube.com/embed/NUHmT3nsN3s",
-    "isNew": true,
+    "isNew": false,
     "summary": "Stanford GSB professor Glenn Carroll defines culture as the shared norms, beliefs and values people behave by, and compares managing it to raising children. He describes strong culture as high agreement plus high intensity, and warns that stopping at an off-site values statement is the most common mistake.",
     "takeaways": [
       "Strong culture means broad agreement on norms and intense commitment to them.",
@@ -3922,7 +3922,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-08",
     "duration": "9:51",
     "embedUrl": "https://www.youtube.com/embed/_5FjL8a9QHo",
-    "isNew": true,
+    "isNew": false,
     "summary": "Wharton professor Peter Cappelli reviews the past year at work and previews 2027, arguing that management ideas matter more than technology. He says the push to do more with fewer people and constant restructuring, rather than AI alone, is behind many layoffs and is stressing employees.",
     "takeaways": [
       "Efficiency drives and constant restructuring put heavy stress on people.",
@@ -3942,7 +3942,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-08",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/ueLPr_YjAnY",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM's Jeff Crume explains how DevSecOps can govern AI coding agents that modify files, add dependencies and run commands, not just generate code. He covers scanning, testing, access controls, validation and keeping human approval in the loop.",
     "takeaways": [
       "AI agents act across the whole workflow, so security must too.",
@@ -3963,7 +3963,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "videoDate": "2026-12-03",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/ltO3cLJJcXk",
-    "isNew": true,
+    "isNew": false,
     "summary": "The Verge's Hayden Field rates five AI stories as big, medium or small deals, starting with Anthropic's cryptography research. She calls it a small deal after rumours that RSA-2048 had been broken, and the episode also covers Jensen Huang's congressional testimony.",
     "takeaways": [
       "Anthropic's cryptography finding was a small deal, not a broken internet.",
@@ -5061,6 +5061,167 @@ window.ALBONIAN_MGMT_VIDEOS = [
    "Plan for regulatory change without assuming a pause will happen"
   ],
   "applyIt": "Add an AI regulation line to your quarterly risk review and check that no critical process depends on a single AI model or provider.",
+  "videoDate": "2026-12-11"
+ },
+ {
+  "id": "fin-036",
+  "title": "2026 MIT Sloan CFO Summit: All Things Capital",
+  "department": "Finance",
+  "topic": "Capital and Balance Sheet Management",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "MIT Sloan CFO Summit Videos",
+  "publishDate": "2026-12-16",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/i_j1BaZokec",
+  "isNew": true,
+  "summary": "An MIT Sloan CFO Summit panel moderated by Chuck Kane discusses how CFOs manage revenue quality, expenses and the balance sheet for durable, profitable growth. The panel also covers the concentration of capital in AI and the use of AI in finance.",
+  "takeaways": [
+   "Judge growth by the quality of revenue, not only its size",
+   "Manage assets, liabilities and equity alongside expenses",
+   "Keep operational focus while evaluating AI in finance"
+  ],
+  "applyIt": "Rank your FM contracts by margin and payment speed, and review the weakest revenue with the commercial lead."
+ },
+ {
+  "id": "lead-034",
+  "title": "S3E3 | Linda A. Hill | Innovation as collective genius: Implications for leadership",
+  "department": "Leadership",
+  "topic": "Leading Innovation",
+  "level": "Executive",
+  "source": "Training Academy",
+  "channel": "TIAS School for Business and Society",
+  "publishDate": "2026-12-16",
+  "duration": "52:04",
+  "embedUrl": "https://www.youtube.com/embed/KAmPqeRtUa4",
+  "isNew": true,
+  "summary": "Harvard Business School professor Linda Hill talks with Roemer Visser about leading innovation as a collective effort. The discussion draws on her ethnographic research and her book Genius at Scale.",
+  "takeaways": [
+   "Leaders build the environment in which others can innovate",
+   "People need to be both willing and able to innovate",
+   "Treat innovation as a collective effort rather than a lone genius"
+  ],
+  "applyIt": "Ask one site team what stops them trying improvements, and remove one of those barriers this month."
+ },
+ {
+  "id": "proc-027",
+  "title": "The Future of Procurement: CIPS CPO Breakfast Part 2",
+  "department": "Procurement",
+  "topic": "Procurement Strategy and Resilience",
+  "level": "Executive",
+  "source": "Professional Body",
+  "channel": "CIPS",
+  "publishDate": "2026-12-16",
+  "duration": "23:22",
+  "embedUrl": "https://www.youtube.com/embed/kej9N2otaUc",
+  "isNew": true,
+  "summary": "This recording from a CIPS CPO Breakfast in South Africa discusses the future of procurement, including AI adoption and supply resilience. Speakers weigh supply continuity and compliance against cost savings.",
+  "takeaways": [
+   "Clarify the business case before adopting AI",
+   "Line up backup suppliers, including in other regions",
+   "Weigh continuity and compliance alongside headline savings"
+  ],
+  "applyIt": "List your single-source suppliers for critical FM spares and services, and name a backup for the highest risk one."
+ },
+ {
+  "id": "hr-031",
+  "title": "The Insider Advantage: Why Staying Put Could Help Your Career",
+  "department": "HR",
+  "topic": "Internal Mobility and Talent Development",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "Knowledge at Wharton",
+  "publishDate": "2026-12-16",
+  "duration": "13:22",
+  "embedUrl": "https://www.youtube.com/embed/NL30Gx0S-sg",
+  "isNew": true,
+  "summary": "Wharton professor Matthew Bidwell explains how workplace relationships and institutional knowledge can build careers inside one organisation. He notes that external hires take time to match the performance of internal promotees.",
+  "takeaways": [
+   "Familiarity with people and context supports performance",
+   "Allow external hires time to reach full effectiveness",
+   "New joiners should build relationships beyond their own team"
+  ],
+  "applyIt": "Before recruiting externally for the next supervisor role, assess internal candidates against the same criteria."
+ },
+ {
+  "id": "bd-027",
+  "title": "How Great Products Turn Customers Into Loyal Fans",
+  "department": "Business Development",
+  "topic": "Customer Loyalty",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "Knowledge at Wharton",
+  "publishDate": "2026-12-16",
+  "duration": "30:18",
+  "embedUrl": "https://www.youtube.com/embed/onssLpn2N3s",
+  "isNew": true,
+  "summary": "Shawn LaRowe of Pelican Products explains the company's approach to product innovation, customer storytelling and community-led marketing. He describes how the brand reaches new audiences while keeping its core community.",
+  "takeaways": [
+   "Keep product quality at the centre of brand trust",
+   "Use customer stories and peer-to-peer advocacy",
+   "Involve core users early for product feedback"
+  ],
+  "applyIt": "Ask two long-standing FM clients for feedback on a planned service change before you launch it."
+ },
+ {
+  "id": "it-041",
+  "title": "AI Accelerators vs. CPUs: Why They Think Differently",
+  "department": "IT",
+  "topic": "AI Hardware Fundamentals",
+  "level": "Foundation",
+  "source": "Training Academy",
+  "channel": "IBM Technology",
+  "publishDate": "2026-12-16",
+  "duration": "11:18",
+  "embedUrl": "https://www.youtube.com/embed/IYVqarjWO2g",
+  "isNew": true,
+  "summary": "IBM's Swagath Venkataramani compares how CPUs, GPUs and dataflow accelerators execute work. He explains why each design suits different kinds of workload.",
+  "takeaways": [
+   "CPUs are built for low latency and complex control flow",
+   "GPUs are built for high throughput across many threads",
+   "Match the hardware to the workload before buying"
+  ],
+  "applyIt": "Before approving AI hardware or cloud spend, ask IT to state the workload and why ordinary CPUs are not enough."
+ },
+ {
+  "id": "fm-030",
+  "title": "Beyond Predictive Maintenance: Rethinking Machine Health",
+  "department": "Facilities Management",
+  "topic": "Predictive Maintenance",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "MaintainX",
+  "publishDate": "2026-12-16",
+  "duration": "29:04",
+  "embedUrl": "https://www.youtube.com/embed/cfVcMPPWP4A",
+  "isNew": true,
+  "summary": "In The Wrench Factor podcast, MaintainX's Nick Haase and KCF Technologies CEO Jeremy Frank discuss moving from predicting failures to improving machine health. They stress combining the right data and analysis with action on root causes.",
+  "takeaways": [
+   "Connect the right data to analysis and then to action",
+   "Fix root causes early instead of only predicting failure",
+   "Start with a common problem across several similar assets"
+  ],
+  "applyIt": "Pick one bank of similar pumps or fans with repeat faults and run a root cause review before adding more sensors."
+ },
+ {
+  "id": "ai-045",
+  "title": "The Muse Charm is not as silly as it looks | The Vergecast",
+  "department": "AI News",
+  "topic": "AI Agents and Devices",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "The Verge",
+  "publishDate": "2026-12-16",
+  "duration": "1:29:17",
+  "embedUrl": "https://www.youtube.com/embed/aK2QWXVRG90",
+  "isNew": true,
+  "summary": "The Verge's David Pierce and Nilay Patel discuss the Muse Charm and what cloud-based AI agents could mean for phones. They also cover concerns about AI and cryptography.",
+  "takeaways": [
+   "AI agents may change how people use phones and apps",
+   "Natural-language interfaces are a growing design direction",
+   "Keep watching encryption guidance, including post-quantum moves"
+  ],
+  "applyIt": "Ask IT which business systems would be exposed if staff connected AI agents to them, and set an approval rule.",
   "videoDate": "2026-12-11"
  }
 ];
