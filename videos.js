@@ -3983,7 +3983,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-09",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/HFgf__dl-9w",
-    "isNew": true,
+    "isNew": false,
     "summary": "A McKinsey partner opens a CFO panel by citing McKinsey's State of AI 2026 research: 90% of surveyed companies use AI in at least one function, but only 6% report significant bottom-line impact. The panel covers how CFOs can shape AI investment, avoid the pilot trap and balance experimentation with financial discipline.",
     "takeaways": [
       "Start from the business outcome you want, not from which AI tool to buy.",
@@ -4003,7 +4003,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-09",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/bEnT6KARDys",
-    "isNew": true,
+    "isNew": false,
     "summary": "IPAF, the International Powered Access Federation, presents a site induction on safe use of mobile elevating work platforms. It covers planning and risk assessment, equipment inspection, a rescue plan with a ground person, role-specific training, and reporting all accidents and near misses.",
     "takeaways": [
       "Plan the task, assess risks and inspect equipment before any powered access work starts.",
@@ -4023,7 +4023,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-09",
     "duration": "7:24",
     "embedUrl": "https://www.youtube.com/embed/TmtNq5pELvk",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology explains that a semantic router is a small classifier model or an LLM plus a set of rules that picks which model should handle each agent request. It argues for matching the model to the task rather than using one model for everything.",
     "takeaways": [
       "A semantic router chooses the model per request instead of using one model for every task.",
@@ -5223,5 +5223,207 @@ window.ALBONIAN_MGMT_VIDEOS = [
   ],
   "applyIt": "Ask IT which business systems would be exposed if staff connected AI agents to them, and set an approval rule.",
   "videoDate": "2026-12-11"
+ },
+ {
+  "id": "fin-037",
+  "title": "How Finance Leaders Are Driving Value With AI",
+  "department": "Finance",
+  "topic": "AI in Finance",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "McKinsey & Company",
+  "publishDate": "2026-12-17",
+  "duration": "51:22",
+  "embedUrl": "https://www.youtube.com/embed/-ox3R3xxWak",
+  "isNew": true,
+  "summary": "McKinsey partners discuss how CFOs are becoming strategic partners and using AI in strategic planning, cost management, risk mitigation and investor relations. They argue for moving beyond pilots and embedding AI in core finance processes.",
+  "takeaways": [
+   "Embed AI in core finance processes, not only pilots",
+   "Apply it to planning, cost and risk work",
+   "Start without waiting for perfect data or technology"
+  ],
+  "applyIt": "Pick one monthly finance task, such as contract cost variance commentary, and trial AI on it with a human check."
+ },
+ {
+  "id": "lead-035",
+  "title": "How influence really works in modern leadership",
+  "department": "Leadership",
+  "topic": "Leadership Styles and Influence",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "London Business School",
+  "publishDate": "2026-12-17",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/UPNnR9YKKC8",
+  "isNew": true,
+  "summary": "London Business School's Think Ahead podcast explores how influence, authority and dominance shape leadership in uncertain times. The guests weigh dominant against inclusive leadership and stress transparency and trust.",
+  "takeaways": [
+   "In a crisis, give clear direction and no more than three priorities",
+   "Explain the reason behind hard decisions",
+   "Keep people safe to challenge so innovation does not stall"
+  ],
+  "applyIt": "When announcing your next unpopular change, state the reason, the trade-off and three priorities."
+ },
+ {
+  "id": "proc-028",
+  "title": "Powering Supply Chain With Agentic AI",
+  "department": "Procurement",
+  "topic": "Agentic AI in Supply Chain",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "McKinsey & Company",
+  "publishDate": "2026-12-17",
+  "duration": "21:58",
+  "embedUrl": "https://www.youtube.com/embed/GJyp5SJNjyo",
+  "isNew": true,
+  "summary": "McKinsey's operations podcast looks at why AI use in supply chains is widespread but rarely scaled, with execution still largely manual. The speakers describe task, goal and orchestration agents and how to get out of pilot mode.",
+  "takeaways": [
+   "Start in information-heavy areas such as procurement",
+   "Set clear metrics and check data readiness first",
+   "Train the workforce alongside the technology"
+  ],
+  "applyIt": "Choose one repetitive procurement step, such as quote comparison, and define the metric an AI trial must improve."
+ },
+ {
+  "id": "hr-032",
+  "title": "The HR Dialogues #52 | Redesigning Work for an AI-Enabled Workforce",
+  "department": "HR",
+  "topic": "Work Redesign and AI",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "AIHR - Academy to Innovate HR",
+  "publishDate": "2026-12-17",
+  "duration": "31:20",
+  "embedUrl": "https://www.youtube.com/embed/M1UXcUgTazY",
+  "isNew": true,
+  "summary": "AIHR's Dr. Dieter Veldsman and Prosus's Laureen Chivere discuss how AI is reshaping jobs, processes and organization structures. They focus on designing work around human-AI collaboration and HR's role in building AI fluency.",
+  "takeaways": [
+   "Redesign the work, not only the tools",
+   "Keep human oversight in human-AI workflows",
+   "HR should build AI fluency beyond productivity and cost goals"
+  ],
+  "applyIt": "Map the tasks in one helpdesk or admin role and mark which stay human, which AI assists and who checks it."
+ },
+ {
+  "id": "qhse-030",
+  "title": "Influencing Safety Culture Webinar",
+  "department": "Quality & HSE",
+  "topic": "Safety Culture",
+  "level": "Foundation",
+  "source": "Regulator",
+  "channel": "Health and Safety Authority",
+  "publishDate": "2026-12-17",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/9-pr742TapA",
+  "isNew": true,
+  "summary": "Ireland's Health and Safety Authority explains safety culture in simple terms and its role in workplace accidents. The webinar outlines key influences, including management commitment, communication and organisational learning.",
+  "takeaways": [
+   "Management visibility and response shape safety culture",
+   "Look past human error to underlying causes",
+   "Focus on one improvement topic and engage all levels"
+  ],
+  "applyIt": "Pick one recurring site safety issue, ask technicians why it happens and report back the fix within a month."
+ },
+ {
+  "id": "bd-028",
+  "title": "Stanford LEAD Webinar: Power of Story with GSB Professor Jennifer Aaker",
+  "department": "Business Development",
+  "topic": "Storytelling and Influence",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "Stanford Graduate School of Business",
+  "publishDate": "2026-12-17",
+  "duration": "1:35:02",
+  "embedUrl": "https://www.youtube.com/embed/j37wo9w2gUw",
+  "isNew": true,
+  "summary": "Stanford professor Jennifer Aaker explains how stories help leaders communicate, influence stakeholders and strengthen teams. She covers story arcs and using AI to refine a story rather than to write it first.",
+  "takeaways": [
+   "Give a pitch an arc, not a list of facts",
+   "Shape the story around the stakeholder you want to influence",
+   "Draft it yourself first, then use AI to refine"
+  ],
+  "applyIt": "Rewrite one client proposal opening as a short story: the client's problem, the turning point and the result."
+ },
+ {
+  "id": "it-042",
+  "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
+  "department": "IT",
+  "topic": "Cybersecurity Trends",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "IBM Technology",
+  "publishDate": "2026-12-17",
+  "duration": "18:37",
+  "embedUrl": "https://www.youtube.com/embed/WL6ADemWSUM",
+  "isNew": true,
+  "summary": "IBM's Security Intelligence podcast reviews 2026 threats, including npm supply-chain compromises and AI agents with more reach than guardrails. It looks ahead to 2027 risks such as deepfake phishing and attacks on operational technology.",
+  "takeaways": [
+   "Fix basics: default credentials and cloud misconfiguration",
+   "Require sign-off for billing and payment decisions",
+   "Baseline normal behaviour so anomalies stand out"
+  ],
+  "applyIt": "Ask IT and FM to confirm that no BMS or site controller still uses a default password."
+ },
+ {
+  "id": "fm-031",
+  "title": "SFG20 Facilities Management 101",
+  "department": "Facilities Management",
+  "topic": "SFG20 Maintenance Planning",
+  "level": "Foundation",
+  "source": "Professional Body",
+  "channel": "SFG20",
+  "publishDate": "2026-12-17",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/iumdfZMsNJo",
+  "isNew": true,
+  "summary": "SFG20 introduces the basics of facilities management planning, starting with an up-to-date asset register linked to SFG20 schedules. It then covers building a maintenance plan that includes statutory tasks and keeping staff trained.",
+  "takeaways": [
+   "Keep the asset register current with locations and condition photos",
+   "Map each asset to a maintenance schedule",
+   "Make sure statutory tasks are in the plan"
+  ],
+  "applyIt": "Audit one building's asset register against the site and fix missing assets or schedule mappings."
+ },
+ {
+  "id": "pv-032",
+  "title": "Webinar: How to Perform Residential Electrical Inspections with CPI® Andy Kuszak",
+  "department": "Property Inspection & Valuation",
+  "topic": "Electrical Inspection",
+  "level": "Practitioner",
+  "source": "Professional Body",
+  "channel": "International Association of Certified Home Inspectors (InterNACHI)",
+  "publishDate": "2026-12-17",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/WW8N6NyY_aE",
+  "isNew": true,
+  "summary": "InterNACHI's webinar with inspector Andy Kuszak walks through inspecting residential electrical systems. It covers the service entrance, grounding, components, common safety issues and reporting defects to clients.",
+  "takeaways": [
+   "Inspect service entrance and grounding methodically",
+   "Identify safety defects in electrical components",
+   "Report defects clearly to the client"
+  ],
+  "applyIt": "Add service entrance and grounding checks to the unit handover checklist, adapted to UAE codes by a qualified electrician.",
+  "format": "Process"
+ },
+ {
+  "id": "ai-046",
+  "title": "How OpenAI Astra 6.3 Changes AI Building",
+  "department": "AI News",
+  "topic": "AI Model Releases",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-12-17",
+  "duration": "28:09",
+  "embedUrl": "https://www.youtube.com/embed/6pXrp2Kvqsw",
+  "isNew": true,
+  "summary": "The AI Daily Brief covers OpenAI's GPT-6.3 Astra, including lower cost per task, native audio and video understanding and a persistent mode that can work up to 24 hours. It also looks at early reviews and debate over the token spend behind viral demos.",
+  "takeaways": [
+   "Judge models on cost per completed task",
+   "Long-running agent modes need limits and review",
+   "Viral demos can hide heavy token spend"
+  ],
+  "applyIt": "Set a spend cap and a named reviewer before any team runs long AI agent tasks.",
+  "videoDate": "2026-12-15"
  }
 ];
