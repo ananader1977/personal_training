@@ -4043,7 +4043,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "22:42",
     "embedUrl": "https://www.youtube.com/embed/crX0IP_WBeI",
-    "isNew": true,
+    "isNew": false,
     "summary": "McKinsey authors discuss their book on linking strategy with corporate finance, arguing that return on capital and growth together drive cash flow and value. They say value leaks between the strategy discussion and the budget, and that resource allocation cannot be delegated by the CEO.",
     "takeaways": [
       "Judge growth together with return on capital, not on its own.",
@@ -4063,7 +4063,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "18:20",
     "embedUrl": "https://www.youtube.com/embed/FoiLa3a_p4s",
-    "isNew": true,
+    "isNew": false,
     "summary": "In this McKinsey Author Talks interview, Caroline Webb argues that judgment, accountability and relationships remain distinctively human parts of leadership as AI spreads. She also explains how uncertainty adds to stress and how leaders can help teams think clearly.",
     "takeaways": [
       "Use AI for background work to free time for judgment and people.",
@@ -4083,7 +4083,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/zbtJBQa2omE",
-    "isNew": true,
+    "isNew": false,
     "summary": "This ISM New Jersey webinar covers supplier relationship management and stakeholder engagement, using Casme member benchmarking as of May 2026. The speaker advises limiting formal SRM to a small group of suppliers, typically fewer than 50, with top-down and cross-functional support.",
     "takeaways": [
       "Focus SRM on a small set of suppliers rather than the whole ledger.",
@@ -4103,7 +4103,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/7jtLuH0AFQk",
-    "isNew": true,
+    "isNew": false,
     "summary": "CIPD’s HR People Pod discusses what makes a people function strategic, drawing on the CIPD HR Pulse report. The guests question whether more investment alone makes HR strategic and stress the HR function’s link to the executive team.",
     "takeaways": [
       "Investment in HR tends to follow strategic influence rather than create it on its own.",
@@ -4123,7 +4123,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/HmiQFYGc6C4",
-    "isNew": true,
+    "isNew": false,
     "summary": "This US Chemical Safety Board video reconstructs the September 2022 fire at the BP-Husky refinery that killed two operators. It describes more than 3,700 alarms, missing procedures and an agreed action that was never communicated to the night shift.",
     "takeaways": [
       "Too many alarms can hide the ones that matter.",
@@ -4143,7 +4143,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/Hk0hDK3f2n8",
-    "isNew": true,
+    "isNew": false,
     "summary": "McKinsey experts challenge four strategy beliefs: wait for clarity, scale is safety, operational excellence is enough, and defend the core above all. They argue that companies need to earn growth and that those making bold moves during past disruptions outperformed those that only cut and optimised.",
     "takeaways": [
       "Waiting for certainty can let competitive advantage erode.",
@@ -4163,7 +4163,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "46:35",
     "embedUrl": "https://www.youtube.com/embed/_S9hfFa-REU",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM’s Security Intelligence panel discusses AI-powered attack frameworks, a campaign that exploited the React2Shell vulnerability, and holiday-season cyber resilience. It closes with why AI advances are pulling forward the timeline for post-quantum cryptography migration.",
     "takeaways": [
       "AI increases the speed and volume of attacks that use familiar tactics.",
@@ -4183,7 +4183,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/USq3khVqhm8",
-    "isNew": true,
+    "isNew": false,
     "summary": "In IFMA’s Connected FM podcast, Billy Holder, a facilities veteran and proptech founder, discusses how documentation load and disconnected systems affect technicians. He argues that technology should support staff and that occupant conversations reveal what sensors cannot.",
     "takeaways": [
       "Use work-order data and photos to show the quality of technician work and support investment cases.",
@@ -4203,7 +4203,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/DxhtFvBkoJU",
-    "isNew": true,
+    "isNew": false,
     "summary": "InterNACHI’s Andy Kuszak teaches how moisture moves through a building and how inspectors recognise related defects. He explains that air movement carries most water vapour and that vapour retarders address only diffusion.",
     "takeaways": [
       "Check for unintended air paths, which move far more vapour than diffusion does.",
@@ -4224,7 +4224,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-10",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/-BjpbKmqaNE",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief shares practical ideas for getting more out of current AI tools, including retrying tasks that earlier models could not handle. It also suggests treating yourself as a director and editor of AI agents.",
     "takeaways": [
       "Retest tasks you gave up on with earlier models.",
@@ -5425,5 +5425,66 @@ window.ALBONIAN_MGMT_VIDEOS = [
   ],
   "applyIt": "Set a spend cap and a named reviewer before any team runs long AI agent tasks.",
   "videoDate": "2026-12-15"
+ },
+ {
+  "id": "fin-038",
+  "title": "The Hidden Risks Of A Stock Market That Never Closes",
+  "department": "Finance",
+  "topic": "Market Structure & Risk",
+  "level": "Foundation",
+  "source": "Industry Expert",
+  "channel": "CNBC",
+  "publishDate": "2026-12-18",
+  "duration": "5:32",
+  "embedUrl": "https://www.youtube.com/embed/UCrXtuFJh1A",
+  "isNew": true,
+  "summary": "CNBC examines the move toward longer and eventually 24/7 stock trading, after Nasdaq expanded to 23 hours a day, five days a week on December 6. It weighs the added flexibility for retail investors against wider bid-ask spreads, less predictable overnight prices and the risk of overtrading.",
+  "takeaways": [
+   "Longer market hours give investors more ways to react to breaking news.",
+   "Fewer overnight buyers and sellers can mean wider spreads and less predictable prices.",
+   "Constant access can encourage overtrading."
+  ],
+  "applyIt": "Brief the finance team on how extended-hours pricing could affect treasury or investment decisions, and set a rule for when trades are allowed outside normal hours."
+ },
+ {
+  "id": "it-043",
+  "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks",
+  "department": "IT",
+  "topic": "Cybersecurity",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "Microsoft Security",
+  "publishDate": "2026-12-18",
+  "duration": "56:46",
+  "embedUrl": "https://www.youtube.com/embed/JUZSeocR3cI",
+  "isNew": true,
+  "summary": "Microsoft Security experts explain how attackers are using agentic offensive frameworks such as ARTEX, including against two actively exploited vulnerabilities in ASP.NET and IIS. They set out steps to identify exposed systems, apply the December updates, and replace potentially compromised keys and secrets.",
+  "takeaways": [
+   "Agentic offensive frameworks make attacks faster and larger in scale.",
+   "Patching alone does not remove an attacker’s existing access if keys were stolen.",
+   "Prioritise internet-facing and business-critical servers, then investigate and rotate keys and secrets."
+  ],
+  "applyIt": "Ask IT to confirm the December security updates are applied on internet-facing servers and that machine keys and application secrets are rotated where compromise is suspected."
+ },
+ {
+  "id": "ai-047",
+  "title": "A Potentially Massive Shift in How We Use AI",
+  "department": "AI News",
+  "topic": "AI Agents & Computer Use",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-12-18",
+  "duration": "27:49",
+  "embedUrl": "https://www.youtube.com/embed/nTwsphzog1I",
+  "isNew": true,
+  "summary": "NLW covers OpenAI’s Skydive computer-use interface, which is reported as up to 17 times faster than earlier modes, along with the split reaction from power users and skeptics and Google’s new Gemini Agent. The headlines also include the Azure outage and the Woolworths cyber attack.",
+  "takeaways": [
+   "Skydive is reported to be up to 17x faster than previous computer-use modes, but is costly and Mac-only at launch.",
+   "Labs are betting on a main personal agent as the way people will work with AI.",
+   "Faster AI-driven patching and attacks are making rapid patching more urgent."
+  ],
+  "applyIt": "Review which routine office tasks in your team could be handed to an AI agent, and set a spend cap and a named reviewer before any trial.",
+  "videoDate": "2026-12-16"
  }
 ];
