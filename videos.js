@@ -4245,7 +4245,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "24:06",
     "embedUrl": "https://www.youtube.com/embed/eP_-63TMByg",
-    "isNew": true,
+    "isNew": false,
     "summary": "Nasdaq CFO Sarah Youngwood discusses how the company is growing beyond running exchanges, including in financial technology and AI. She also covers capital allocation, cash flow conversion and the CFO's partnership with the CEO.",
     "takeaways": [
       "Diversify revenue beyond the legacy core business.",
@@ -4265,7 +4265,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "29:22",
     "embedUrl": "https://www.youtube.com/embed/gO1ErKe0o4E",
-    "isNew": true,
+    "isNew": false,
     "summary": "McKinsey experts discuss research in which 70% of employees say they are personally ready for AI while only 27% of leaders say their organisation is ready for the shifts required. They argue that change management, leader role modelling and listening to the frontline are what close the gap.",
     "takeaways": [
       "Treat change management as mission-critical, not an afterthought.",
@@ -4285,7 +4285,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "1:06:15",
     "embedUrl": "https://www.youtube.com/embed/IUL3_gKyYCw",
-    "isNew": true,
+    "isNew": false,
     "summary": "CIPS CEO Ben Farrell and a panel launch a profession-wide dialogue on the future of procurement. The discussion covers how AI may shift the role towards judgement, business partnering and sensing risk.",
     "takeaways": [
       "Plan for procurement skills beyond transaction processing.",
@@ -4305,7 +4305,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "19:56",
     "embedUrl": "https://www.youtube.com/embed/-UoyIV6oZEc",
-    "isNew": true,
+    "isNew": false,
     "summary": "The U.S. Chemical Safety Board reconstructs the January 2021 liquid nitrogen release at a poultry plant in Gainesville, Georgia, in which six workers died. It identifies safety issues including a single point of failure, inadequate atmospheric monitoring and weak emergency preparedness.",
     "takeaways": [
       "Remove single points of failure on hazardous systems.",
@@ -4325,7 +4325,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "24:48",
     "embedUrl": "https://www.youtube.com/embed/ha-p9NgtH7c",
-    "isNew": true,
+    "isNew": false,
     "summary": "McKinsey partners Julien Boudet and Kelsey Robinson argue that campaign-era marketing no longer fits how consumers shop with AI. They describe capabilities such as continuous insights, scaled creativity, personalisation, marketing to AI agents and always-on orchestration.",
     "takeaways": [
       "Start from business outcomes, not tools.",
@@ -4345,7 +4345,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "11:59",
     "embedUrl": "https://www.youtube.com/embed/jWO6xPTQ2ac",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM's Martin Keen and Jeff Crume debate common AI questions, including superintelligence, whether AI understands, and AI disclosure. They also discuss direct and indirect prompt injection.",
     "takeaways": [
       "Prompt injection can arrive directly or through content the AI reads.",
@@ -4365,7 +4365,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/ViFkZbUdyhU",
-    "isNew": true,
+    "isNew": false,
     "summary": "UpKeep looks at what distinguishes proactive maintenance teams, drawing on its state of maintenance research. It points to measurement systems, protection of planned work and links to business metrics.",
     "takeaways": [
       "Build a measurement system before chasing improvements.",
@@ -4385,7 +4385,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/RWheTZmvRTY",
-    "isNew": true,
+    "isNew": false,
     "summary": "InterNACHI explains its standard of practice for inspecting insulation and ventilation in unfinished spaces and mechanical exhaust in kitchens, bathrooms and laundry areas. Inspectors are expected to describe the insulation type and its approximate average depth.",
     "takeaways": [
       "Check insulation and ventilation in unfinished spaces.",
@@ -4406,7 +4406,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-11",
     "duration": "22:55",
     "embedUrl": "https://www.youtube.com/embed/-Tc0BbYePl8",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief examines the tightening relationship between AI labs and the US government. It discusses reports involving intelligence agencies, cryptography research restrictions and the move to post-quantum cryptography.",
     "takeaways": [
       "Government involvement can change what AI vendors offer.",
@@ -5486,5 +5486,68 @@ window.ALBONIAN_MGMT_VIDEOS = [
   ],
   "applyIt": "Review which routine office tasks in your team could be handed to an AI agent, and set a spend cap and a named reviewer before any trial.",
   "videoDate": "2026-12-16"
+ },
+ {
+  "id": "fin-039",
+  "title": "CFTC Chair Michael Selig on the Future of Financial Markets (Yale CEO Summit)",
+  "department": "Finance",
+  "topic": "Financial Markets & Regulation",
+  "level": "Executive",
+  "source": "Industry Expert",
+  "channel": "CNBC Television",
+  "publishDate": "2026-12-19",
+  "duration": "43:40",
+  "embedUrl": "https://www.youtube.com/embed/HMvrhFfrcOw",
+  "isNew": true,
+  "summary": "CNBC's Andrew Ross Sorkin interviews CFTC chair Michael Selig at the Yale CEO Summit about how financial markets may evolve and the pace of change in crypto. The discussion gives finance leaders a view of how a US regulator is approaching market innovation.",
+  "takeaways": [
+   "Regulators are actively shaping how new market products and crypto are overseen.",
+   "Market structure is changing quickly, so finance teams should track regulatory direction.",
+   "Executive-level briefings like this help set context for treasury and risk planning."
+  ],
+  "applyIt": "Ask your finance lead to summarise any regulatory shifts that could affect the company's banking, treasury or payment arrangements in the next quarter.",
+  "videoDate": "2026-12-16"
+ },
+ {
+  "id": "it-044",
+  "title": "Microsoft Execution Containers | Security and Controls",
+  "department": "IT",
+  "topic": "AI Agent Security",
+  "level": "Practitioner",
+  "source": "Training Academy",
+  "channel": "Microsoft Mechanics",
+  "publishDate": "2026-12-19",
+  "duration": "7:39",
+  "embedUrl": "https://www.youtube.com/embed/gt58dZM2kcU",
+  "isNew": true,
+  "summary": "Microsoft Mechanics shows how Microsoft Execution Containers let local AI agents on Windows PCs run inside boundaries limited to approved files, networks and resources. It also covers pushing containment policies through Intune, giving each agent its own Entra Agent ID, and using Defender and Purview to block prompt injection and data leaks.",
+  "takeaways": [
+   "Local AI agents can be sandboxed to approved folders and network access.",
+   "Each agent gets its own Entra Agent ID, separate from the signed-in user.",
+   "Intune can push containment policies centrally across managed PCs."
+  ],
+  "applyIt": "Ask IT to list which AI agents or coding assistants are running on company PCs and confirm each has a defined access scope before wider rollout.",
+  "videoDate": "2026-12-14"
+ },
+ {
+  "id": "ai-048",
+  "title": "Why AI Anxiety is Worse than AI Unemployment For Now",
+  "department": "AI News",
+  "topic": "AI & Jobs",
+  "level": "Practitioner",
+  "source": "Industry Expert",
+  "channel": "The AI Daily Brief",
+  "publishDate": "2026-12-19",
+  "duration": "",
+  "embedUrl": "https://www.youtube.com/embed/c0C39cPLWZw",
+  "isNew": true,
+  "summary": "NLW reviews the new Anthropic Economic Index report and the latest labour-market data, which point to productivity gains without a visible hit to jobs or pay. The headlines include OpenAI's IPO timeline, Google's Titanium cyber model and Meta's new monthly token budgets.",
+  "takeaways": [
+   "AI job anxiety is running ahead of what unemployment figures currently show.",
+   "Latest data points to productivity gains without a visible hit to jobs or pay.",
+   "Debate continues over a possible silent hiring freeze."
+  ],
+  "applyIt": "Brief your team that AI is being tested on routine tasks, and agree which admin work could be trialled first with a named reviewer.",
+  "videoDate": "2026-12-18"
  }
 ];
