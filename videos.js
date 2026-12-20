@@ -4427,7 +4427,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "35:45",
   "embedUrl": "https://www.youtube.com/embed/oLbMWwVqSHU",
-  "isNew": true,
+  "isNew": false,
   "summary": "MIT Sloan's Dean Eckles talks with Snowflake CFO Brian Robins about putting AI to work in the finance organisation. The discussion covers data strategy, data quality and using natural-language agents to query business data.",
   "takeaways": [
    "An AI strategy depends on a data strategy.",
@@ -4447,7 +4447,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "11:24",
   "embedUrl": "https://www.youtube.com/embed/NuE29R2c_Ls",
-  "isNew": true,
+  "isNew": false,
   "summary": "Nir Halevy explains why some hierarchies become ultra-competitive, unfair and unstable, and why they persist. He sets out a framework built on common value, pluralism and relatedness.",
   "takeaways": [
    "Broken hierarchies persist partly because people want predictability.",
@@ -4467,7 +4467,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "32:57",
   "embedUrl": "https://www.youtube.com/embed/e_AsPiBrjFA",
-  "isNew": true,
+  "isNew": false,
   "summary": "CIPD's panel discusses workplace ethics, barriers to hiring young people, financial wellbeing and business resilience. It uses a Microsoft 365 outage to show the risk of relying on a single system.",
   "takeaways": [
    "HR should protect a fair process, not the most powerful person.",
@@ -4487,7 +4487,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/9h3bar6eIss",
-  "isNew": true,
+  "isNew": false,
   "summary": "The CSB reconstructs the May 2017 dust explosions at Didion's corn mill in Cambria, Wisconsin, which killed five workers and injured 14. It points to poor hazard recognition, weak fugitive dust management and missing dust hazard analyses.",
   "takeaways": [
    "Treat accumulated dust as an explosion hazard.",
@@ -4507,7 +4507,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "47:14",
   "embedUrl": "https://www.youtube.com/embed/-VlEqSQBF48",
-  "isNew": true,
+  "isNew": false,
   "summary": "McKinsey partners discuss moving from calendar-based planning to continuous, value-focused strategic decisions supported by data and AI. They also cover culture barriers, continuous resource allocation and the risk of over-relying on AI.",
   "takeaways": [
    "Review strategic choices continuously, not only annually.",
@@ -4527,7 +4527,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "5:36",
   "embedUrl": "https://www.youtube.com/embed/FjtrS3hzXh0",
-  "isNew": true,
+  "isNew": false,
   "summary": "IBM Technology explains how to keep AI agents reliable through fault tolerance, recovery from checkpoints, workload isolation and observability. It advises escalating high-risk actions to a human and notes that timeouts can cause duplicate actions.",
   "takeaways": [
    "Design agents to recover from a saved checkpoint.",
@@ -4547,7 +4547,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "32:25",
   "embedUrl": "https://www.youtube.com/embed/gc6R3RgoURc",
-  "isNew": true,
+  "isNew": false,
   "summary": "IFMA's Connected FM podcast speaks with Bobby LaRon, a senior regional facility manager and US Army veteran, about applying military decision-making to FM. It covers calm leadership, risk-based capital planning and listening to stakeholders.",
   "takeaways": [
    "Run emergencies through mission, obstacles, people, terrain and time.",
@@ -4567,7 +4567,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-12",
   "duration": "1:01:48",
   "embedUrl": "https://www.youtube.com/embed/i5L_-FbDGIc",
-  "isNew": true,
+  "isNew": false,
   "summary": "Nilay Patel and Harvard law professor Noah Feldman examine Anthropic's Long-Term Benefit Trust and founder voting arrangements. They discuss how the structure is meant to constrain the company and why OpenAI's board failed to do so.",
   "takeaways": [
    "A vendor's governance affects how far you can rely on it.",
@@ -5549,5 +5549,86 @@ window.ALBONIAN_MGMT_VIDEOS = [
   ],
   "applyIt": "Brief your team that AI is being tested on routine tasks, and agree which admin work could be trialled first with a named reviewer.",
   "videoDate": "2026-12-18"
- }
+ },
+  {
+    "id": "fin-040",
+    "title": "Corporate refinancing may weigh on growth more than higher rates: Analyst",
+    "department": "Finance",
+    "topic": "Corporate Credit & Borrowing Costs",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "CNBC International Live",
+    "publishDate": "2026-12-20",
+    "duration": "3:37",
+    "embedUrl": "https://www.youtube.com/embed/VQ9edo79iU8",
+    "isNew": true,
+    "summary": "Foord Asset Management's Brian Arcese explains that many corporates still pay below roughly 6-6.5% on their debt, so the real pressure comes as they refinance at higher rates. He says those higher borrowing costs will feed through to margins and hiring decisions.",
+    "takeaways": [
+      "Refinancing at higher rates, not just further rate rises, squeezes margins over time.",
+      "Higher borrowing costs feed into hiring and investment decisions.",
+      "Corporate credit has not been compensating investors enough for the risk."
+    ],
+    "applyIt": "Review the maturity dates and rates on your company and key client or subcontractor debt, and flag any refinancing that could tighten payment terms next year."
+  },
+  {
+    "id": "hr-033",
+    "title": "Using AI to Identify Learning Agility and Potential",
+    "department": "HR",
+    "topic": "AI in Talent Acquisition",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "SHRM India",
+    "publishDate": "2026-12-20",
+    "duration": "1:11",
+    "embedUrl": "https://www.youtube.com/embed/jIPsicOPO_M",
+    "isNew": true,
+    "summary": "A talent acquisition leader explains that hiring now looks beyond past experience to a candidate's future capability, such as learning capacity, curiosity, adaptability and agility. He notes that generative AI makes such assessments easier but warns that models can still hallucinate, so a human must stay in the loop.",
+    "takeaways": [
+      "Assess learning agility and potential, not only past experience.",
+      "Generative AI can make predictive candidate assessment easier.",
+      "Keep a human in the loop because AI models can still hallucinate."
+    ],
+    "applyIt": "Add one structured learning-agility question to technician and supervisor interviews, and require a hiring manager to review any AI-assisted shortlist."
+  },
+  {
+    "id": "it-045",
+    "title": "AI-Powered Phishing Explained",
+    "department": "IT",
+    "topic": "Cybersecurity",
+    "level": "Practitioner",
+    "source": "Training Academy",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-20",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/Nw1gbMhA894",
+    "isNew": true,
+    "summary": "IBM Technology explains how AI is making phishing attacks harder to spot. It argues that humans remain the weakest link and looks at how AI changes the cybersecurity threat picture.",
+    "takeaways": [
+      "AI makes phishing messages harder to recognise.",
+      "People remain the weakest link in security.",
+      "Defences must assume attackers now use AI."
+    ],
+    "applyIt": "Run a short phishing awareness briefing for office and site supervisors, and set a rule to verify payment or credential requests by phone."
+  },
+  {
+    "id": "ai-049",
+    "title": "The Two Great Fears Driving the AI Debate",
+    "department": "AI News",
+    "topic": "AI Policy & Safety",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-20",
+    "duration": "",
+    "embedUrl": "https://www.youtube.com/embed/EYxMsKTXoZ8",
+    "isNew": true,
+    "summary": "With G20 leaders meeting, NLW explains how warnings of an imminent AI catastrophe are being countered by a growing camp that fears authoritarian control more than runaway AI. He breaks down proposals including a Technology Stability Board, a federal AI agency and an insurance idea.",
+    "takeaways": [
+      "AI safety debate is split between catastrophe fears and fears of authoritarian control.",
+      "Proposals on the table include a Technology Stability Board and a federal AI agency.",
+      "Open-weight models and classification of AI research are contested."
+    ],
+    "applyIt": "Ask your IT lead to note which AI tools staff use and keep a simple approved-use policy that can adapt as regulation develops.",
+    "videoDate": "2026-12-17"
+  }
 ];
