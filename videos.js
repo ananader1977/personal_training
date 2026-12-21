@@ -4588,7 +4588,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "1:00:22",
   "embedUrl": "https://www.youtube.com/embed/UhPaypewMf4",
-  "isNew": true,
+  "isNew": false,
   "summary": "In this MIT Sloan CFO Summit panel, moderated by McKinsey's Marie-Claude Nadeau, finance leaders discuss how resilience has moved from reacting to disruption towards preparing for it. The panel describes risks as interconnected, with disruption arriving at machine speed while many controls still run at human speed.",
   "takeaways": [
    "Treat resilience as preparedness, not only as response",
@@ -4608,7 +4608,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "56:27",
   "embedUrl": "https://www.youtube.com/embed/pugDuZuGQ0I",
-  "isNew": true,
+  "isNew": false,
   "summary": "McKinsey leaders set out six strategy roles that a CEO cannot delegate. They range from choosing how to engage and owning the value creation thesis to setting the pace of change and leading the organisation through it.",
   "takeaways": [
    "Own the value creation thesis yourself",
@@ -4628,7 +4628,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/MXsft1TX3II",
-  "isNew": true,
+  "isNew": false,
   "summary": "This AIHR dialogue with Ed Brzychcy describes adaptive strategy as continuous, iterative improvement. It argues that execution is the hardest part, mainly because of people, and that culture shows in how people act.",
   "takeaways": [
    "Plan a translation step between designing a strategy and executing it",
@@ -4648,7 +4648,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/35FkCArjLU0",
-  "isNew": true,
+  "isNew": false,
   "summary": "The CSB reconstructs the April 2021 explosion at a paint and resin plant in Columbus, Ohio, where a newly installed manway that had not been properly pressure tested failed and released flammable vapor. One worker was killed, eight were seriously injured and damage exceeded 90 million US dollars.",
   "takeaways": [
    "Pressure test modified low-pressure vessels properly before use",
@@ -4668,7 +4668,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/lawXT6BjdT0",
-  "isNew": true,
+  "isNew": false,
   "summary": "This Gartner conference keynote sets out three bets for sales leaders: lead the AI agenda, reorganise work to become agentic and build future-ready talent. It uses a defend, extend and upend matrix to sort AI investments.",
   "takeaways": [
    "Lead the AI agenda instead of following it",
@@ -4688,7 +4688,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "36:47",
   "embedUrl": "https://www.youtube.com/embed/_Vqvqbg3s9o",
-  "isNew": true,
+  "isNew": false,
   "summary": "IBM's Mixture of Experts panel discusses calls to slow AI development alongside concerns about post-quantum cryptography. It also examines whether agent memory and context can move between tools, and how users can set what is kept or deleted.",
   "takeaways": [
    "Ask where an AI agent's memory is stored and whether you can export it",
@@ -4708,7 +4708,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/Zcp--mmh9AI",
-  "isNew": true,
+  "isNew": false,
   "summary": "SFG20 covers five contract challenges: scope of responsibility, risk management, like-for-like tendering, loss of building information when providers change, and handover. It stresses that building owners cannot give up responsibility by outsourcing maintenance.",
   "takeaways": [
    "Define who is responsible for each maintenance task",
@@ -4728,7 +4728,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/HxDdt54jZZ0",
-  "isNew": true,
+  "isNew": false,
   "summary": "Certified master inspector Matt Broer explains that the standards of practice set a minimum: inspect the roof covering from the ground or eaves, plus gutters, flashing and penetrations. Inspectors report active leaks and state the method used, and are not required to walk the roof or predict its remaining service life.",
   "takeaways": [
    "Treat the standards of practice as a minimum",
@@ -4749,7 +4749,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-13",
   "duration": "35:15",
   "embedUrl": "https://www.youtube.com/embed/aFtdz7ZrzCI",
-  "isNew": true,
+  "isNew": false,
   "summary": "The host grades 47 AI predictions he made in December 2025, using three AI models as judges. He reports that releases became more frequent and that benchmarks still matter while price and efficiency have gained importance.",
   "takeaways": [
    "Revisit AI forecasts and score them against what happened",
@@ -5630,5 +5630,66 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Ask your IT lead to note which AI tools staff use and keep a simple approved-use policy that can adapt as regulation develops.",
     "videoDate": "2026-12-17"
+  },
+  {
+    "id": "lead-036",
+    "title": "Conflict, Cooperation, and the Economics of Getting Along",
+    "department": "Leadership",
+    "topic": "Trust & Cooperation",
+    "level": "Executive",
+    "source": "Training Academy",
+    "channel": "Stanford Graduate School of Business",
+    "publishDate": "2026-12-21",
+    "duration": "24:31",
+    "embedUrl": "https://www.youtube.com/embed/889ijTNlWYM",
+    "isNew": true,
+    "summary": "Stanford GSB professor Saumitra Jha discusses research on what makes people choose cooperation over conflict, including experiments where financial participation shifted attitudes toward peace. He also covers how corruption at the top erodes trust and how visibly honest leaders can improve perceptions across society.",
+    "takeaways": [
+      "Shared economic incentives can make cooperation more attractive than conflict.",
+      "Corruption at the top erodes trust and honesty throughout an organisation or society.",
+      "Visibly honest leaders can improve trust at every level."
+    ],
+    "applyIt": "Set up joint incentives between your operations and subcontractor teams, and model transparent decision-making so site staff and suppliers see honesty rewarded."
+  },
+  {
+    "id": "it-046",
+    "title": "Give your AI agent short-term memory (no code)",
+    "department": "IT",
+    "topic": "AI Agents",
+    "level": "Foundation",
+    "source": "Training Academy",
+    "channel": "Google Cloud Tech",
+    "publishDate": "2026-12-21",
+    "duration": "12:35",
+    "embedUrl": "https://www.youtube.com/embed/Nuo7Igdg3A0",
+    "isNew": true,
+    "summary": "Google Cloud Tech shows non-technical builders how chat memory works in an AI agent and why an agent can forget what a user just said. It walks through diagnosing the problem and planning a fix using Gemini as a thinking partner, without writing code.",
+    "takeaways": [
+      "Short-term memory decides what an agent sees with each request.",
+      "Agents can forget context unless memory is designed in.",
+      "AI can help non-coders diagnose and plan fixes."
+    ],
+    "applyIt": "Before approving any AI helpdesk or work-order chatbot, ask the vendor how it keeps conversation context and test it with a multi-step maintenance request."
+  },
+  {
+    "id": "ai-050",
+    "title": "How AI Acceleration Heals the World",
+    "department": "AI News",
+    "topic": "AI & Science",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-21",
+    "duration": "29:55",
+    "embedUrl": "https://www.youtube.com/embed/36pzvQzuV1k",
+    "isNew": true,
+    "summary": "NLW argues that AI acceleration has upsides as well as risks, using Anthropic's Claude Conjectures, hundreds of biological hypotheses surfaced by agent swarms backed by $100 million in grants for testing, as a case study. He raises the concentration of power in the labs and how far AI progress in coding and math can carry into fields limited by the physical world.",
+    "takeaways": [
+      "Slowing AI down has costs that policy debates should count.",
+      "Claude Conjectures pairs agent-generated biology hypotheses with $100 million in test grants.",
+      "Physical-world bottlenecks may slow AI impact outside coding and math."
+    ],
+    "applyIt": "Ask your IT lead to flag where AI could speed up inspection or maintenance planning, while keeping a person responsible for physical-world checks.",
+    "videoDate": "2026-12-19"
   }
 ];
