@@ -4770,7 +4770,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "1:00:19",
   "embedUrl": "https://www.youtube.com/embed/4ac_wfCgwxI",
-  "isNew": true,
+  "isNew": false,
   "summary": "The CFOs of Southwest Airlines, Target and AT&T discuss judgment, people and AI at the MIT Sloan CFO Summit, moderated by The Wall Street Journal. They argue finance should support the front line in disruptions and that humans should keep the final call on important decisions.",
   "takeaways": [
    "In a disruption, put employees and customers first and reimburse quickly rather than letting finance get in the way.",
@@ -4790,7 +4790,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "29:40",
   "embedUrl": "https://www.youtube.com/embed/T9lzTqw3XVY",
-  "isNew": true,
+  "isNew": false,
   "summary": "Jim Collins discusses what distinguishes great chief executives, including level 5 leadership and the flywheel. He argues technology accelerates momentum that already exists rather than creating it.",
   "takeaways": [
    "Level 5 leadership combines personal humility with indomitable will.",
@@ -4810,7 +4810,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "2:13:48",
   "embedUrl": "https://www.youtube.com/embed/7SzkOm1MW-o",
-  "isNew": true,
+  "isNew": false,
   "summary": "A CIPS dialogue with procurement leaders in Southern Africa explores what the profession could look like in 2050. Participants discuss scenario planning, AI, resilience, skills and measuring value beyond the lowest price.",
   "takeaways": [
    "Use scenario planning to test procurement strategy against several possible futures.",
@@ -4830,7 +4830,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "32:14",
   "embedUrl": "https://www.youtube.com/embed/P74LXD-x7qE",
-  "isNew": true,
+  "isNew": false,
   "summary": "CIPD Ireland speaks with James Devine of Korn Ferry about professional courage and moving from HR expertise to strategic influence. He stresses that people professionals should never outsource their judgement.",
   "takeaways": [
    "What leaders walk past is what they accept.",
@@ -4850,7 +4850,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "44:35",
   "embedUrl": "https://www.youtube.com/embed/V8yVdPEB6dg",
-  "isNew": true,
+  "isNew": false,
   "summary": "Ireland's Health and Safety Authority and EU-OSHA explain how to manage psychosocial hazards with the normal risk-assessment process. The webinar introduces the 2026-2028 EU campaign and the free Work Positive survey tool.",
   "takeaways": [
    "Treat work-related stress as a work design and management issue, not only an individual one.",
@@ -4870,7 +4870,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "28:35",
   "embedUrl": "https://www.youtube.com/embed/2pZ-S_UQkDE",
-  "isNew": true,
+  "isNew": false,
   "summary": "ServiceNow CEO Bill McDermott tells Alan Murray how his company is deploying AI agents and flattening management layers. He argues AI should free people for higher-value work and support growth, not only cut headcount.",
   "takeaways": [
    "AI needs organised processes and usable data to execute well.",
@@ -4890,7 +4890,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "11:51",
   "embedUrl": "https://www.youtube.com/embed/8CGOcXDFyls",
-  "isNew": true,
+  "isNew": false,
   "summary": "IBM's Jeff Crume explains how AI agents can follow an instruction and still miss the intent behind it. He argues that alignment, containment and monitoring are all needed because sandboxing alone may not be enough.",
   "takeaways": [
    "State goals and limits precisely, because an agent may take a literal or extreme route.",
@@ -4910,7 +4910,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "",
   "embedUrl": "https://www.youtube.com/embed/iCHlkWyf9DA",
-  "isNew": true,
+  "isNew": false,
   "summary": "InterNACHI instructor Phil Dancer walks through a consistent method for inspecting a building exterior. The session focuses on water intrusion, confirming defects up close and setting client expectations under standards of practice.",
   "takeaways": [
    "Follow the same inspection route every time.",
@@ -4931,7 +4931,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
   "publishDate": "2026-12-14",
   "duration": "28:05",
   "embedUrl": "https://www.youtube.com/embed/awlQKLd4s80",
-  "isNew": true,
+  "isNew": false,
   "summary": "The AI Daily Brief covers OpenAI and Anthropic saying they found weaknesses in some internet cryptography while testing unreleased models. The episode reports the weaknesses are not an immediate threat, but both firms are bringing their post-quantum migration forward to the first half of 2027.",
   "takeaways": [
    "The reported findings are not an immediate threat and do not affect NIST post-quantum standards.",
@@ -5691,5 +5691,89 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Ask your IT lead to flag where AI could speed up inspection or maintenance planning, while keeping a person responsible for physical-world checks.",
     "videoDate": "2026-12-19"
+  },
+  {
+    "id": "ai-051",
+    "title": "Why AI is Leaving Some Behind And How to Fix It",
+    "department": "AI News",
+    "topic": "AI Adoption & Value",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-22",
+    "duration": "25:41",
+    "embedUrl": "https://www.youtube.com/embed/-mInMlAqM8M",
+    "isNew": true,
+    "summary": "NLW explains why frontier organisations keep pulling ahead with AI while average organisations see value flatten under new problems the technology created. He draws on Satya Nadella's essay on the two frontiers of intelligence and argues for a cost-to-outcome approach over chasing the biggest model.",
+    "takeaways": [
+      "Frontier organisations are pulling ahead while average ones see AI value flatten.",
+      "Workslop, security and token-cost overhead eat into AI gains.",
+      "Judge AI on cost per outcome rather than model size."
+    ],
+    "applyIt": "Ask your IT lead to pick one AI-assisted FM task, such as work-order triage, and measure its cost per completed outcome before expanding.",
+    "videoDate": "2026-12-18"
+  },
+  {
+    "id": "fin-041",
+    "title": "Brink of $5T Year, $36B Cigarette Bid, 2027 Outlook",
+    "department": "Finance",
+    "topic": "Deals & Capital Markets",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Television",
+    "publishDate": "2026-12-22",
+    "duration": "43:30",
+    "embedUrl": "https://www.youtube.com/embed/S3jYoRHCSpE",
+    "isNew": true,
+    "summary": "This Bloomberg Deals episode reports that Wall Street neared a dealmaking record in 2026, with roughly $4.9 trillion of transactions, alongside a new offer of more than $36 billion for Imperial Brands. Guests also discuss portfolio liquidity and credit risks, energy M&A and the 2027 IPO outlook.",
+    "takeaways": [
+      "2026 dealmaking neared a record, at roughly $4.9 trillion of transactions.",
+      "Guests flag liquidity, leverage and rising defaults as risks in credit markets.",
+      "The episode includes an outlook on 2027 IPO timing and M&A."
+    ],
+    "applyIt": "Ask your finance lead to review how a tighter credit market and higher refinancing costs could affect the company's borrowing and client payment terms next year.",
+    "videoDate": "2026-12-16"
+  },
+  {
+    "id": "lead-037",
+    "title": "Executive Challenge 2026",
+    "department": "Leadership",
+    "topic": "Experiential Leadership",
+    "level": "Foundation",
+    "source": "Training Academy",
+    "channel": "Stanford Graduate School of Business",
+    "publishDate": "2026-12-22",
+    "duration": "5:36",
+    "embedUrl": "https://www.youtube.com/embed/X4C-gcLeqQQ",
+    "isNew": true,
+    "summary": "Stanford GSB shows first-year MBA students taking part in experiential leadership challenges judged by accomplished alumni and faculty. Squads work through unseen business cases, with participants describing the skills they relied on.",
+    "takeaways": [
+      "Survey the room early before committing to a position.",
+      "Engage the other stakeholders you are working with.",
+      "Push back firmly while staying empathetic."
+    ],
+    "applyIt": "Run a short unseen-scenario drill with your supervisors, such as a tenant complaint with a limited brief, then debrief on how they handled stakeholders and pushback.",
+    "videoDate": "2026-12-16"
+  },
+  {
+    "id": "it-047",
+    "title": "Confidential Computing | How Azure and Intel TDX Protect Data in Use",
+    "department": "IT",
+    "topic": "Cloud Security",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "Microsoft Azure",
+    "publishDate": "2026-12-22",
+    "duration": "12:11",
+    "embedUrl": "https://www.youtube.com/embed/DixXQIAe_xk",
+    "isNew": true,
+    "summary": "A Microsoft tech talk from Ignite 2026 explains how Azure confidential computing and Intel Trust Domain Extensions protect data while it is being processed. It covers hardware-protected trust domains, attestation to verify the environment, and where this fits in Microsoft Sovereign Cloud.",
+    "takeaways": [
+      "Confidential VMs run inside a hardware-protected trust domain.",
+      "Attestation lets customers verify the environment before data or keys are released.",
+      "Customers can hold their own keys when using public cloud."
+    ],
+    "applyIt": "Ask IT to check whether any client or tenant data processed in cloud systems needs data-in-use protection and who holds the encryption keys.",
+    "videoDate": "2026-12-10"
   }
 ];
