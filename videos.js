@@ -5074,7 +5074,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/i_j1BaZokec",
-    "isNew": true,
+    "isNew": false,
     "summary": "An MIT Sloan CFO Summit panel moderated by Chuck Kane discusses how CFOs manage revenue quality, expenses and the balance sheet for durable, profitable growth. The panel also covers the concentration of capital in AI and the use of AI in finance.",
     "takeaways": [
       "Judge growth by the quality of revenue, not only its size",
@@ -5094,7 +5094,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "52:04",
     "embedUrl": "https://www.youtube.com/embed/KAmPqeRtUa4",
-    "isNew": true,
+    "isNew": false,
     "summary": "Harvard Business School professor Linda Hill talks with Roemer Visser about leading innovation as a collective effort. The discussion draws on her ethnographic research and her book Genius at Scale.",
     "takeaways": [
       "Leaders build the environment in which others can innovate",
@@ -5114,7 +5114,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "23:22",
     "embedUrl": "https://www.youtube.com/embed/kej9N2otaUc",
-    "isNew": true,
+    "isNew": false,
     "summary": "This recording from a CIPS CPO Breakfast in South Africa discusses the future of procurement, including AI adoption and supply resilience. Speakers weigh supply continuity and compliance against cost savings.",
     "takeaways": [
       "Clarify the business case before adopting AI",
@@ -5134,7 +5134,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "13:22",
     "embedUrl": "https://www.youtube.com/embed/NL30Gx0S-sg",
-    "isNew": true,
+    "isNew": false,
     "summary": "Wharton professor Matthew Bidwell explains how workplace relationships and institutional knowledge can build careers inside one organisation. He notes that external hires take time to match the performance of internal promotees.",
     "takeaways": [
       "Familiarity with people and context supports performance",
@@ -5154,7 +5154,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "30:18",
     "embedUrl": "https://www.youtube.com/embed/onssLpn2N3s",
-    "isNew": true,
+    "isNew": false,
     "summary": "Shawn LaRowe of Pelican Products explains the company's approach to product innovation, customer storytelling and community-led marketing. He describes how the brand reaches new audiences while keeping its core community.",
     "takeaways": [
       "Keep product quality at the centre of brand trust",
@@ -5174,7 +5174,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "11:18",
     "embedUrl": "https://www.youtube.com/embed/IYVqarjWO2g",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM's Swagath Venkataramani compares how CPUs, GPUs and dataflow accelerators execute work. He explains why each design suits different kinds of workload.",
     "takeaways": [
       "CPUs are built for low latency and complex control flow",
@@ -5194,7 +5194,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "29:04",
     "embedUrl": "https://www.youtube.com/embed/cfVcMPPWP4A",
-    "isNew": true,
+    "isNew": false,
     "summary": "In The Wrench Factor podcast, MaintainX's Nick Haase and KCF Technologies CEO Jeremy Frank discuss moving from predicting failures to improving machine health. They stress combining the right data and analysis with action on root causes.",
     "takeaways": [
       "Connect the right data to analysis and then to action",
@@ -5214,7 +5214,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-16",
     "duration": "1:29:17",
     "embedUrl": "https://www.youtube.com/embed/aK2QWXVRG90",
-    "isNew": true,
+    "isNew": false,
     "summary": "The Verge's David Pierce and Nilay Patel discuss the Muse Charm and what cloud-based AI agents could mean for phones. They also cover concerns about AI and cryptography.",
     "takeaways": [
       "AI agents may change how people use phones and apps",
@@ -5859,5 +5859,65 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Note which AI vendors your company depends on and ask IT to confirm contingency options if a vendor's terms or model access change.",
     "videoDate": "2026-12-22"
+  },
+  {
+    "id": "fin-043",
+    "title": "Financial Modeling in Excel: 3-Statement Models, FP&A & AI",
+    "department": "Finance",
+    "topic": "Financial Modeling",
+    "level": "Practitioner",
+    "source": "Professional Body",
+    "channel": "Corporate Finance Institute",
+    "publishDate": "2026-12-24",
+    "duration": "38:07",
+    "embedUrl": "https://www.youtube.com/embed/uC8--5BPXzY",
+    "isNew": true,
+    "summary": "CFI CEO Tim Vipond and Josh Aharonoff compare how they structure Excel financial models, covering three-statement linking, forecasting schedules, Power Query and budget-vs-actuals dashboards. They also discuss how AI tools are changing the modeling process and why understanding the underlying financial logic still matters.",
+    "takeaways": [
+      "Link the income statement, balance sheet and cash flow so assumptions flow through one model.",
+      "Use supporting schedules and Power Query to keep forecasts and data clean.",
+      "When AI builds or reviews a model, the analyst must still validate the financial logic."
+    ],
+    "applyIt": "Ask your finance team to link a contract-level P&L, balance sheet and cash forecast in one Excel model for your largest Dubai FM contract and review variances monthly."
+  },
+  {
+    "id": "it-049",
+    "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads",
+    "department": "IT",
+    "topic": "Cybersecurity",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-24",
+    "duration": "29:47",
+    "embedUrl": "https://www.youtube.com/embed/g51aR_1GHM0",
+    "isNew": true,
+    "summary": "IBM's Security Intelligence panel discusses attackers exploiting the NemesIIS flaw in unpatched Microsoft ASP.NET web servers, a researcher reaching passport and border systems in six countries using well-known web bugs, and an AI-powered breach at DoorDash exposing customer data. The panel stresses getting security basics right and questions whether companies should retain so much customer data.",
+    "takeaways": [
+      "Unpatched internet-facing web servers are being exploited at scale, so patch promptly.",
+      "Well-known web flaws, not exotic tools, exposed sensitive government systems.",
+      "Holding less customer data reduces the damage when a breach happens."
+    ],
+    "applyIt": "Have IT confirm that internet-facing servers and portals (CAFM, tenant and vendor portals) are patched and list what customer data you retain and why."
+  },
+  {
+    "id": "qhse-031",
+    "title": "IPAF MEWP Incident Review - Push Around Vertical (PAV) Loading",
+    "department": "Quality & HSE",
+    "topic": "Work at Height & Incident Learning",
+    "level": "Foundation",
+    "source": "Professional Body",
+    "channel": "IPAForg",
+    "publishDate": "2026-12-24",
+    "duration": "7:07",
+    "embedUrl": "https://www.youtube.com/embed/aBBpZHVUsAo",
+    "isNew": true,
+    "summary": "IPAF reconstructs a March 2021 UK incident in which a push-around vertical MEWP, only partly secured on a delivery vehicle ramp, rolled away after its winch hook was removed and narrowly missed a person. The video lists the failures and the correct approach: plan the load, always winch on and off, restrain before releasing the winch, and stop work if unsafe.",
+    "takeaways": [
+      "Never release the winch hook until the machine is restrained.",
+      "Plan the load configuration; delivery order should not decide loading order.",
+      "Stop work and report if the task cannot be done safely."
+    ],
+    "applyIt": "Add a loading/unloading and securing check to your toolbox talk for any MEWP or platform delivered to Dubai FM sites, and remind drivers they have authority to stop work."
   }
 ];
