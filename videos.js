@@ -5235,7 +5235,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "51:22",
     "embedUrl": "https://www.youtube.com/embed/-ox3R3xxWak",
-    "isNew": true,
+    "isNew": false,
     "summary": "McKinsey partners discuss how CFOs are becoming strategic partners and using AI in strategic planning, cost management, risk mitigation and investor relations. They argue for moving beyond pilots and embedding AI in core finance processes.",
     "takeaways": [
       "Embed AI in core finance processes, not only pilots",
@@ -5255,7 +5255,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/UPNnR9YKKC8",
-    "isNew": true,
+    "isNew": false,
     "summary": "London Business School's Think Ahead podcast explores how influence, authority and dominance shape leadership in uncertain times. The guests weigh dominant against inclusive leadership and stress transparency and trust.",
     "takeaways": [
       "In a crisis, give clear direction and no more than three priorities",
@@ -5275,7 +5275,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "21:58",
     "embedUrl": "https://www.youtube.com/embed/GJyp5SJNjyo",
-    "isNew": true,
+    "isNew": false,
     "summary": "McKinsey's operations podcast looks at why AI use in supply chains is widespread but rarely scaled, with execution still largely manual. The speakers describe task, goal and orchestration agents and how to get out of pilot mode.",
     "takeaways": [
       "Start in information-heavy areas such as procurement",
@@ -5295,7 +5295,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "31:20",
     "embedUrl": "https://www.youtube.com/embed/M1UXcUgTazY",
-    "isNew": true,
+    "isNew": false,
     "summary": "AIHR's Dr. Dieter Veldsman and Prosus's Laureen Chivere discuss how AI is reshaping jobs, processes and organization structures. They focus on designing work around human-AI collaboration and HR's role in building AI fluency.",
     "takeaways": [
       "Redesign the work, not only the tools",
@@ -5315,7 +5315,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/9-pr742TapA",
-    "isNew": true,
+    "isNew": false,
     "summary": "Ireland's Health and Safety Authority explains safety culture in simple terms and its role in workplace accidents. The webinar outlines key influences, including management commitment, communication and organisational learning.",
     "takeaways": [
       "Management visibility and response shape safety culture",
@@ -5335,7 +5335,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "1:35:02",
     "embedUrl": "https://www.youtube.com/embed/j37wo9w2gUw",
-    "isNew": true,
+    "isNew": false,
     "summary": "Stanford professor Jennifer Aaker explains how stories help leaders communicate, influence stakeholders and strengthen teams. She covers story arcs and using AI to refine a story rather than to write it first.",
     "takeaways": [
       "Give a pitch an arc, not a list of facts",
@@ -5355,7 +5355,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "18:37",
     "embedUrl": "https://www.youtube.com/embed/WL6ADemWSUM",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM's Security Intelligence podcast reviews 2026 threats, including npm supply-chain compromises and AI agents with more reach than guardrails. It looks ahead to 2027 risks such as deepfake phishing and attacks on operational technology.",
     "takeaways": [
       "Fix basics: default credentials and cloud misconfiguration",
@@ -5375,7 +5375,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/iumdfZMsNJo",
-    "isNew": true,
+    "isNew": false,
     "summary": "SFG20 introduces the basics of facilities management planning, starting with an up-to-date asset register linked to SFG20 schedules. It then covers building a maintenance plan that includes statutory tasks and keeping staff trained.",
     "takeaways": [
       "Keep the asset register current with locations and condition photos",
@@ -5395,7 +5395,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/WW8N6NyY_aE",
-    "isNew": true,
+    "isNew": false,
     "summary": "InterNACHI's webinar with inspector Andy Kuszak walks through inspecting residential electrical systems. It covers the service entrance, grounding, components, common safety issues and reporting defects to clients.",
     "takeaways": [
       "Inspect service entrance and grounding methodically",
@@ -5416,7 +5416,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-17",
     "duration": "28:09",
     "embedUrl": "https://www.youtube.com/embed/6pXrp2Kvqsw",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief covers OpenAI's GPT-6.3 Astra, including lower cost per task, native audio and video understanding and a persistent mode that can work up to 24 hours. It also looks at early reviews and debate over the token spend behind viral demos.",
     "takeaways": [
       "Judge models on cost per completed task",
@@ -5919,5 +5919,46 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Stop work and report if the task cannot be done safely."
     ],
     "applyIt": "Add a loading/unloading and securing check to your toolbox talk for any MEWP or platform delivered to Dubai FM sites, and remind drivers they have authority to stop work."
+  },
+  {
+    "id": "it-050",
+    "title": "What Drives AI Costs? From Model Size to AI Agents",
+    "department": "IT",
+    "topic": "AI Cost Management",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-25",
+    "duration": "10:29",
+    "embedUrl": "https://www.youtube.com/embed/TDVSP1ragTA",
+    "isNew": true,
+    "summary": "IBM's Martin Keen explains how model training, inference, latency, traffic, data and infrastructure drive the cost of AI, and why chatbots, batch workloads and AI agents each have different cost drivers. He argues that cost per completed task is a more useful measure than token pricing alone and that engineering, tools and governance costs should be tracked across teams.",
+    "takeaways": [
+      "Separate AI build costs from run costs when budgeting.",
+      "Chatbots, batch jobs and AI agents have different cost drivers.",
+      "Measure cost per completed task, not just cost per token."
+    ],
+    "applyIt": "Before approving any AI tool for your Dubai FM operations, ask IT to estimate the cost per completed task (for example, per work order triaged) and track total AI spend across teams."
+  },
+  {
+    "id": "ai-053",
+    "title": "Opus 5.6's Powerful Mixed-Bag",
+    "department": "AI News",
+    "topic": "AI Models",
+    "level": "Foundation",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief: Artificial Intelligence News",
+    "publishDate": "2026-12-25",
+    "duration": "25:51",
+    "embedUrl": "https://www.youtube.com/embed/lUzcXzdtUBE",
+    "isNew": true,
+    "summary": "The AI Daily Brief reviews the benchmark results for Claude Opus 5.6, which leads every major category, alongside early user reactions that split between strong one-shot output and frustration over slow runs, flat writing and tighter guardrails. It also covers refusals on cryptanalysis and copyright and the growing power AI labs hold over everyday work.",
+    "takeaways": [
+      "Opus 5.6 leads major benchmarks, and Artificial Analysis ranked it first on its intelligence index.",
+      "Early users report slower runs, flatter writing and broader guardrail refusals.",
+      "Model choice increasingly depends on your specific workflows, not benchmarks alone."
+    ],
+    "applyIt": "Have IT test any new AI model on two or three of your real FM tasks, such as drafting tender responses or summarising contracts, before changing the model your team uses.",
+    "videoDate": "2026-12-23"
   }
 ];
