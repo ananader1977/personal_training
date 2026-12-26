@@ -5437,7 +5437,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-18",
     "duration": "5:32",
     "embedUrl": "https://www.youtube.com/embed/UCrXtuFJh1A",
-    "isNew": true,
+    "isNew": false,
     "summary": "CNBC examines the move toward longer and eventually 24/7 stock trading, after Nasdaq expanded to 23 hours a day, five days a week on December 6. It weighs the added flexibility for retail investors against wider bid-ask spreads, less predictable overnight prices and the risk of overtrading.",
     "takeaways": [
       "Longer market hours give investors more ways to react to breaking news.",
@@ -5457,7 +5457,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-18",
     "duration": "56:46",
     "embedUrl": "https://www.youtube.com/embed/JUZSeocR3cI",
-    "isNew": true,
+    "isNew": false,
     "summary": "Microsoft Security experts explain how attackers are using agentic offensive frameworks such as ARTEX, including against two actively exploited vulnerabilities in ASP.NET and IIS. They set out steps to identify exposed systems, apply the December updates, and replace potentially compromised keys and secrets.",
     "takeaways": [
       "Agentic offensive frameworks make attacks faster and larger in scale.",
@@ -5477,7 +5477,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-18",
     "duration": "27:49",
     "embedUrl": "https://www.youtube.com/embed/nTwsphzog1I",
-    "isNew": true,
+    "isNew": false,
     "summary": "NLW covers OpenAI’s Skydive computer-use interface, which is reported as up to 17 times faster than earlier modes, along with the split reaction from power users and skeptics and Google’s new Gemini Agent. The headlines also include the Azure outage and the Woolworths cyber attack.",
     "takeaways": [
       "Skydive is reported to be up to 17x faster than previous computer-use modes, but is costly and Mac-only at launch.",
@@ -5960,5 +5960,66 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Have IT test any new AI model on two or three of your real FM tasks, such as drafting tender responses or summarising contracts, before changing the model your team uses.",
     "videoDate": "2026-12-23"
+  },
+  {
+    "id": "fin-044",
+    "title": "Will an AI Crash Resemble the Dot-Com Bust or the Financial Crisis? | Stephanomics",
+    "department": "Finance",
+    "topic": "Financial Risk",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Podcasts",
+    "publishDate": "2026-12-26",
+    "duration": "22:05",
+    "embedUrl": "https://www.youtube.com/embed/nvXsjBtSNcE",
+    "isNew": true,
+    "summary": "Bloomberg Economics' Simon Lloyd and former New York Fed President Bill Dudley compare the dot-com crash, which wiped out almost three-quarters of the Nasdaq's value but led to a mild recession, with the 2008 crisis, which had a smaller stock decline but a far deeper economic hit. They argue the difference was credit: losses became severe when borrowing costs surged and financing dried up.",
+    "takeaways": [
+      "Large market falls hurt the real economy mostly when credit tightens.",
+      "Borrowing costs and financing availability are the key channel to watch.",
+      "An AI investment bust would be judged by what happens to credit, not by share prices alone."
+    ],
+    "applyIt": "Ask your finance team to stress-test the company's cash forecast and credit lines for a scenario where bank financing tightens, so you know your runway before clients or subcontractors start paying late."
+  },
+  {
+    "id": "it-051",
+    "title": "Contain risky AI agents, not your people: Microsoft Security for AI",
+    "department": "IT",
+    "topic": "AI Security & Governance",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "Microsoft Security",
+    "publishDate": "2026-12-26",
+    "duration": "47:57",
+    "embedUrl": "https://www.youtube.com/embed/M30OfCTktfM",
+    "isNew": true,
+    "summary": "Microsoft Security presents a four-part model for securing AI agents (know, contain, protect and adapt), with demos of Agent 365 discovering shadow AI, Entra Agent ID and just-in-time permissions, and Defender and Purview blocking prompt injection and data leaks. KPMG describes how it uses Agent 365 as a governance layer for its growing agent estate; the session was recorded at Microsoft Ignite 2026.",
+    "takeaways": [
+      "Discover every agent first, including unsanctioned shadow AI.",
+      "Give each agent its own identity and limit its access, separate from the employee's.",
+      "Agent risk changes over time, so permissions should adapt to it."
+    ],
+    "applyIt": "Ask IT to list every AI tool or agent staff already use on company devices and data, and agree a simple approval and access rule before any more are connected to FM systems."
+  },
+  {
+    "id": "ai-054",
+    "title": "12 Ways Real People Are Using AI",
+    "department": "AI News",
+    "topic": "AI Use Cases",
+    "level": "Foundation",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief: Artificial Intelligence News",
+    "publishDate": "2026-12-26",
+    "duration": "23:43",
+    "embedUrl": "https://www.youtube.com/embed/37IV_gAraek",
+    "isNew": true,
+    "summary": "The AI Daily Brief walks through 12 case studies from its community, from a school superintendent who built a student behavior app to a renovation company run with Claude as chief of staff. It highlights lessons from the mistakes made, including overbuilding, compliance and IT approval hurdles, and the need to build checks before building tools.",
+    "takeaways": [
+      "Start with the problem, not the wish to build an app.",
+      "Involve IT and other likely objectors from the beginning.",
+      "Simple tools built by the people who do the job can save significant time."
+    ],
+    "applyIt": "Pick one repetitive admin task in your team, such as weekly timesheet checks, and pilot a small AI-assisted fix with IT involved from day one.",
+    "videoDate": "2026-12-22"
   }
 ];
