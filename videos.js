@@ -5498,7 +5498,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-19",
     "duration": "43:40",
     "embedUrl": "https://www.youtube.com/embed/HMvrhFfrcOw",
-    "isNew": true,
+    "isNew": false,
     "summary": "CNBC's Andrew Ross Sorkin interviews CFTC chair Michael Selig at the Yale CEO Summit about how financial markets may evolve and the pace of change in crypto. The discussion gives finance leaders a view of how a US regulator is approaching market innovation.",
     "takeaways": [
       "Regulators are actively shaping how new market products and crypto are overseen.",
@@ -5519,7 +5519,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-19",
     "duration": "7:39",
     "embedUrl": "https://www.youtube.com/embed/gt58dZM2kcU",
-    "isNew": true,
+    "isNew": false,
     "summary": "Microsoft Mechanics shows how Microsoft Execution Containers let local AI agents on Windows PCs run inside boundaries limited to approved files, networks and resources. It also covers pushing containment policies through Intune, giving each agent its own Entra Agent ID, and using Defender and Purview to block prompt injection and data leaks.",
     "takeaways": [
       "Local AI agents can be sandboxed to approved folders and network access.",
@@ -5540,7 +5540,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-19",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/c0C39cPLWZw",
-    "isNew": true,
+    "isNew": false,
     "summary": "NLW reviews the new Anthropic Economic Index report and the latest labour-market data, which point to productivity gains without a visible hit to jobs or pay. The headlines include OpenAI's IPO timeline, Google's Titanium cyber model and Meta's new monthly token budgets.",
     "takeaways": [
       "AI job anxiety is running ahead of what unemployment figures currently show.",
@@ -6021,5 +6021,26 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Pick one repetitive admin task in your team, such as weekly timesheet checks, and pilot a small AI-assisted fix with IT involved from day one.",
     "videoDate": "2026-12-22"
+  },
+  {
+    "id": "it-052",
+    "title": "OpenAI's Skydive can run your Mac. Should you let it?",
+    "department": "IT",
+    "topic": "AI Agent Access & Security",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2026-12-27",
+    "duration": "42:04",
+    "embedUrl": "https://www.youtube.com/embed/yvkDQRxMd84",
+    "isNew": true,
+    "summary": "IBM's Mixture of Experts panel discusses OpenAI's GPT-6.3 Astra and Skydive, which lets people control a Mac by voice, and debates how much access an AI agent should get and whether today's access controls are fine-grained enough. It also covers 'search smuggling', where a model searches for its own guess and cites pages that agree with it.",
+    "takeaways": [
+      "Decide whether an AI agent is trusted like a new hire or like a spouse before granting it device access.",
+      "Fine-grained access controls matter more as agents act on a computer for you.",
+      "Verify AI research outputs, as models can cite sources that only confirm their own guess."
+    ],
+    "applyIt": "Before any staff use an AI agent that controls a work computer, ask IT to define exactly which files, apps and FM systems it may touch and require a human check on its outputs.",
+    "videoDate": "2026-12-18"
   }
 ];
