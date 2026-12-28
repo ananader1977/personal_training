@@ -5561,7 +5561,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-20",
     "duration": "3:37",
     "embedUrl": "https://www.youtube.com/embed/VQ9edo79iU8",
-    "isNew": true,
+    "isNew": false,
     "summary": "Foord Asset Management's Brian Arcese explains that many corporates still pay below roughly 6-6.5% on their debt, so the real pressure comes as they refinance at higher rates. He says those higher borrowing costs will feed through to margins and hiring decisions.",
     "takeaways": [
       "Refinancing at higher rates, not just further rate rises, squeezes margins over time.",
@@ -5581,7 +5581,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-20",
     "duration": "1:11",
     "embedUrl": "https://www.youtube.com/embed/jIPsicOPO_M",
-    "isNew": true,
+    "isNew": false,
     "summary": "A talent acquisition leader explains that hiring now looks beyond past experience to a candidate's future capability, such as learning capacity, curiosity, adaptability and agility. He notes that generative AI makes such assessments easier but warns that models can still hallucinate, so a human must stay in the loop.",
     "takeaways": [
       "Assess learning agility and potential, not only past experience.",
@@ -5601,7 +5601,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-20",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/Nw1gbMhA894",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM Technology explains how AI is making phishing attacks harder to spot. It argues that humans remain the weakest link and looks at how AI changes the cybersecurity threat picture.",
     "takeaways": [
       "AI makes phishing messages harder to recognise.",
@@ -5621,7 +5621,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-20",
     "duration": "",
     "embedUrl": "https://www.youtube.com/embed/EYxMsKTXoZ8",
-    "isNew": true,
+    "isNew": false,
     "summary": "With G20 leaders meeting, NLW explains how warnings of an imminent AI catastrophe are being countered by a growing camp that fears authoritarian control more than runaway AI. He breaks down proposals including a Technology Stability Board, a federal AI agency and an insurance idea.",
     "takeaways": [
       "AI safety debate is split between catastrophe fears and fears of authoritarian control.",
@@ -6042,5 +6042,25 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Before any staff use an AI agent that controls a work computer, ask IT to define exactly which files, apps and FM systems it may touch and require a human check on its outputs.",
     "videoDate": "2026-12-18"
+  },
+  {
+    "id": "fin-045",
+    "title": "Could 2027 Be the Year of the Oil Surplus? | Big Take",
+    "department": "Finance",
+    "topic": "Macro & Energy Outlook",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Podcasts",
+    "publishDate": "2026-12-28",
+    "duration": "17:00",
+    "embedUrl": "https://www.youtube.com/embed/kUR_DQREOQA",
+    "isNew": true,
+    "summary": "Bloomberg's Big Take podcast discusses why global oil supply is rebounding and why a market surplus looks possible in 2027. Bloomberg Opinion's Javier Blas and Columbia's Karen Young weigh what could derail that outlook, including attacks on tankers disrupting shipments through the Strait of Hormuz.",
+    "takeaways": [
+      "Crude prices have fallen as global oil supply rebounds.",
+      "Tanker attacks and the Hormuz situation could still disrupt the surplus outlook.",
+      "Energy price swings feed directly into Gulf economic and budget planning."
+    ],
+    "applyIt": "Ask finance to add a fuel and energy price sensitivity line to the 2027 budget so cost pass-through on client contracts can be reviewed early."
   }
 ];
