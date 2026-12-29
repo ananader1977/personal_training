@@ -5642,7 +5642,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-21",
     "duration": "24:31",
     "embedUrl": "https://www.youtube.com/embed/889ijTNlWYM",
-    "isNew": true,
+    "isNew": false,
     "summary": "Stanford GSB professor Saumitra Jha discusses research on what makes people choose cooperation over conflict, including experiments where financial participation shifted attitudes toward peace. He also covers how corruption at the top erodes trust and how visibly honest leaders can improve perceptions across society.",
     "takeaways": [
       "Shared economic incentives can make cooperation more attractive than conflict.",
@@ -5662,7 +5662,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-21",
     "duration": "12:35",
     "embedUrl": "https://www.youtube.com/embed/Nuo7Igdg3A0",
-    "isNew": true,
+    "isNew": false,
     "summary": "Google Cloud Tech shows non-technical builders how chat memory works in an AI agent and why an agent can forget what a user just said. It walks through diagnosing the problem and planning a fix using Gemini as a thinking partner, without writing code.",
     "takeaways": [
       "Short-term memory decides what an agent sees with each request.",
@@ -5682,7 +5682,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-21",
     "duration": "29:55",
     "embedUrl": "https://www.youtube.com/embed/36pzvQzuV1k",
-    "isNew": true,
+    "isNew": false,
     "summary": "NLW argues that AI acceleration has upsides as well as risks, using Anthropic's Claude Conjectures, hundreds of biological hypotheses surfaced by agent swarms backed by $100 million in grants for testing, as a case study. He raises the concentration of power in the labs and how far AI progress in coding and math can carry into fields limited by the physical world.",
     "takeaways": [
       "Slowing AI down has costs that policy debates should count.",
@@ -6062,5 +6062,66 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Energy price swings feed directly into Gulf economic and budget planning."
     ],
     "applyIt": "Ask finance to add a fuel and energy price sensitivity line to the 2027 budget so cost pass-through on client contracts can be reviewed early."
+  },
+  {
+    "id": "fin-046",
+    "title": "Inflation, AI and Politics Shape Wall Street's Outlook",
+    "department": "Finance",
+    "topic": "Markets Outlook 2027",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Television",
+    "publishDate": "2026-12-29",
+    "duration": "12:14",
+    "embedUrl": "https://www.youtube.com/embed/vHgzDfs3jd4",
+    "isNew": true,
+    "summary": "Bloomberg's Tom Keene and Scarlet Fu review a turbulent year for financial markets and the outlook for 2027, covering inflation, uncertainty over AI investment returns, appetite for major technology IPOs and the Federal Reserve's approach. They note that Treasury yields have been extremely volatile as the buyer base shifts toward fast-moving institutional investors, which makes asset pricing harder.",
+    "takeaways": [
+      "Bond-yield volatility makes pricing assets, including equities, harder.",
+      "Treasury buyers have shifted from central banks to fast-money institutions.",
+      "Returns on AI investment remain a key uncertainty for 2027 markets."
+    ],
+    "applyIt": "Ask finance to stress-test the 2027 budget and client contract pricing against higher financing costs and volatile market conditions before the first-quarter review."
+  },
+  {
+    "id": "hr-034",
+    "title": "Succession Planning and High-Potential Employees: Building the 2027 Leadership Pipeline",
+    "department": "HR",
+    "topic": "Succession Planning",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "Brandon Hall Group",
+    "publishDate": "2026-12-29",
+    "duration": "29:14",
+    "embedUrl": "https://www.youtube.com/embed/EsWOHWz69eY",
+    "isNew": true,
+    "summary": "Dr. Marline C. Duroseau explains how HR and talent leaders can move succession planning from a static list of names to a dynamic, data-informed leadership pipeline. The session draws on Brandon Hall Group research on leadership development, internal mobility and predictive workforce insights.",
+    "takeaways": [
+      "Succession planning should be dynamic, not an annual talent-review list.",
+      "Align the pipeline to the capabilities the organization will need next.",
+      "Focus on readiness, mobility and capability growth to reduce pipeline risk."
+    ],
+    "applyIt": "Ask HR to map the critical supervisor and manager roles in your FM operation and name a ready-now and a ready-later successor for each by the end of Q1."
+  },
+  {
+    "id": "ai-055",
+    "title": "The New Age of AI Models We Can't Use",
+    "department": "AI News",
+    "topic": "AI Policy & Access",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief",
+    "publishDate": "2026-12-29",
+    "duration": "32:33",
+    "embedUrl": "https://www.youtube.com/embed/1UDYWmmcplE",
+    "isNew": true,
+    "summary": "NLW covers OpenAI's Voyager programme, which gives select partners access to models such as GPT Ada, and debates whether it is early access or a new business model. The headlines include the US House passing chip export-control bills 331 to 0 and Senate Democrats urging the DOJ to scrutinise Nvidia's acquisition of Hugging Face.",
+    "takeaways": [
+      "The best AI models are increasingly reaching only a select few partners first.",
+      "US chip export-control bills passed the House 331 to 0 and may face a veto.",
+      "Calls for AI safety guardrails are growing heading into 2027."
+    ],
+    "applyIt": "Ask IT to check which AI tools your teams rely on and confirm that vendor contracts do not assume access to the newest models, so FM workflows still work if access is tiered.",
+    "videoDate": "2026-12-28"
   }
 ];
