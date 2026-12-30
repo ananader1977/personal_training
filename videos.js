@@ -5703,7 +5703,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-22",
     "duration": "25:41",
     "embedUrl": "https://www.youtube.com/embed/-mInMlAqM8M",
-    "isNew": true,
+    "isNew": false,
     "summary": "NLW explains why frontier organisations keep pulling ahead with AI while average organisations see value flatten under new problems the technology created. He draws on Satya Nadella's essay on the two frontiers of intelligence and argues for a cost-to-outcome approach over chasing the biggest model.",
     "takeaways": [
       "Frontier organisations are pulling ahead while average ones see AI value flatten.",
@@ -5724,7 +5724,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-22",
     "duration": "43:30",
     "embedUrl": "https://www.youtube.com/embed/S3jYoRHCSpE",
-    "isNew": true,
+    "isNew": false,
     "summary": "This Bloomberg Deals episode reports that Wall Street neared a dealmaking record in 2026, with roughly $4.9 trillion of transactions, alongside a new offer of more than $36 billion for Imperial Brands. Guests also discuss portfolio liquidity and credit risks, energy M&A and the 2027 IPO outlook.",
     "takeaways": [
       "2026 dealmaking neared a record, at roughly $4.9 trillion of transactions.",
@@ -5745,7 +5745,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-22",
     "duration": "5:36",
     "embedUrl": "https://www.youtube.com/embed/X4C-gcLeqQQ",
-    "isNew": true,
+    "isNew": false,
     "summary": "Stanford GSB shows first-year MBA students taking part in experiential leadership challenges judged by accomplished alumni and faculty. Squads work through unseen business cases, with participants describing the skills they relied on.",
     "takeaways": [
       "Survey the room early before committing to a position.",
@@ -5766,7 +5766,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-22",
     "duration": "12:11",
     "embedUrl": "https://www.youtube.com/embed/DixXQIAe_xk",
-    "isNew": true,
+    "isNew": false,
     "summary": "A Microsoft tech talk from Ignite 2026 explains how Azure confidential computing and Intel Trust Domain Extensions protect data while it is being processed. It covers hardware-protected trust domains, attestation to verify the environment, and where this fits in Microsoft Sovereign Cloud.",
     "takeaways": [
       "Confidential VMs run inside a hardware-protected trust domain.",
@@ -6123,5 +6123,45 @@ window.ALBONIAN_MGMT_VIDEOS = [
     ],
     "applyIt": "Ask IT to check which AI tools your teams rely on and confirm that vendor contracts do not assume access to the newest models, so FM workflows still work if access is tiered.",
     "videoDate": "2026-12-28"
+  },
+  {
+    "id": "fin-047",
+    "title": "BlackRock CFO Martin Small on Private Markets, AI Investment and Cyber Risk",
+    "department": "Finance",
+    "topic": "Corporate Finance & Strategy",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "CNBC Television",
+    "publishDate": "2026-12-30",
+    "duration": "5:20",
+    "embedUrl": "https://www.youtube.com/embed/Per-DoaGibQ",
+    "isNew": true,
+    "summary": "BlackRock CFO Martin Small tells CNBC the firm's strategy of spanning public markets, private markets and technology is working, citing $900 billion of new client assets in the past year. He also discusses the Department of Labor rule allowing alternatives in 401(k) plans, the capital needs of AI infrastructure and cyber risk as a core operating cost.",
+    "takeaways": [
+      "Diversifying across public and private markets can drive record revenue and margin growth.",
+      "Large AI infrastructure projects need capital and must be structured to benefit local communities.",
+      "Cyber security is a core, ongoing operating expense for information-driven businesses."
+    ],
+    "applyIt": "Review the annual budget to confirm cyber and IT security spend is treated as a core operating line, not a discretionary item."
+  },
+  {
+    "id": "it-053",
+    "title": "How Microsoft Secures 1M+ AI Agents: Inside Agent 365",
+    "department": "IT",
+    "topic": "AI Governance & Security",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "Microsoft Security",
+    "publishDate": "2026-12-30",
+    "duration": "39:32",
+    "embedUrl": "https://www.youtube.com/embed/OQnewmQqbKo",
+    "isNew": true,
+    "summary": "Microsoft's Office of the CISO explains how it governs more than a million internal AI agents, and how IT, security and agent makers share accountability for one agent estate. Two demos show finding and blocking a risky local agent, then investigating a risky billing agent using Microsoft Defender advanced hunting.",
+    "takeaways": [
+      "Keep a registry of AI agents so every agent has a clear owner.",
+      "Start with visibility into shadow AI, then prioritise and contain the riskiest agents.",
+      "IT and security teams share accountability for the agent estate."
+    ],
+    "applyIt": "Ask IT to list every AI tool and agent staff use today, name an owner for each, and flag any unapproved ones for review."
   }
 ];
