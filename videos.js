@@ -5787,7 +5787,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-23",
     "duration": "35:10",
     "embedUrl": "https://www.youtube.com/embed/YTjWl8bduus",
-    "isNew": true,
+    "isNew": false,
     "summary": "Bloomberg's morning markets show covers a tech-led stock sell-off and a data-centre project pausing construction over funding delays. BlackRock's Rick Rieder says AI investment supports overall growth while housing, smaller businesses and lower-income households face greater pressure.",
     "takeaways": [
       "Growth is uneven: AI investment lifts the economy while smaller businesses and lower-income households are under pressure.",
@@ -5808,7 +5808,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-23",
     "duration": "1:20:43",
     "embedUrl": "https://www.youtube.com/embed/w6soP6PIomE",
-    "isNew": true,
+    "isNew": false,
     "summary": "MIT Sloan senior lecturer Renée Richardson Gosline argues that removing all friction from AI-enabled processes is risky and can erode accuracy, trust and human value. She presents behavioral-science studies, including one with Accenture on catching AI errors with cognitive speed bumps.",
     "takeaways": [
       "Frictionless design can reduce accuracy and trust.",
@@ -5829,7 +5829,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-23",
     "duration": "2:10",
     "embedUrl": "https://www.youtube.com/embed/XZ3qS2tRjYY",
-    "isNew": true,
+    "isNew": false,
     "summary": "Bloomberg reports that a wave of recent cyberattacks and tech outages is raising digital risk for businesses, governments and investors heading into 2027. Guests say AI is speeding up attacks while also being used for defence, and that companies will need to keep spending on security.",
     "takeaways": [
       "AI is increasing the pace of cyberattacks.",
@@ -5850,7 +5850,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-23",
     "duration": "31:00",
     "embedUrl": "https://www.youtube.com/embed/0zBgjItYKOI",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief reports on Anthropic's new policy restricting its Claude models from assisting with LLM pre-training research, and the backlash from developers. It covers Anthropic's safety justification, calls for boycotts, and the arguments of those who support the policy.",
     "takeaways": [
       "Anthropic says the restriction is a safety measure against dangerous models and an uncontrolled intelligence explosion.",
@@ -6163,5 +6163,66 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "IT and security teams share accountability for the agent estate."
     ],
     "applyIt": "Ask IT to list every AI tool and agent staff use today, name an owner for each, and flag any unapproved ones for review."
+  },
+  {
+    "id": "fin-048",
+    "title": "Why Britain's Stock Market Is Shrinking, and How to Fix It",
+    "department": "Finance",
+    "topic": "Capital Markets",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "Bloomberg Podcasts",
+    "publishDate": "2026-12-31",
+    "duration": "46:20",
+    "embedUrl": "https://www.youtube.com/embed/Xbh8Y7uxA-o",
+    "isNew": true,
+    "summary": "Bloomberg's Merryn Somerset Webb talks with Panmure Liberum's Simon French and Onward Opportunities' Laurence Hulse about why the number of UK-listed companies keeps shrinking, why takeovers are removing businesses from the market and why UK savers hold about £2.1 trillion in cash. They also ask why pension funds invest so little at home and where opportunities remain in UK small caps.",
+    "takeaways": [
+      "Takeovers and fewer listings are shrinking the UK equity market even though it has performed better than many assume.",
+      "Large cash holdings and low domestic pension allocation reduce demand for UK shares.",
+      "Small caps may still hold undervalued opportunities for selective investors."
+    ],
+    "applyIt": "Review how the company's surplus cash is held and ask Finance to compare current deposit yields with the treasury policy at the next quarterly review."
+  },
+  {
+    "id": "it-054",
+    "title": "What's New in Microsoft Entra: Secure Access for People and AI Agents",
+    "department": "IT",
+    "topic": "Identity & Access Security",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "Microsoft Security",
+    "publishDate": "2026-12-31",
+    "duration": "47:30",
+    "embedUrl": "https://www.youtube.com/embed/EQYORTwrJbM",
+    "isNew": true,
+    "summary": "Microsoft presenters at Ignite 2026 walk through updates to identity security, including Conditional Access, Verified ID and Privileged Identity Management. They then show how Entra Agent ID, dynamic permissions and lifecycle governance are used to manage access for AI agents.",
+    "takeaways": [
+      "Every AI agent inherits the weaknesses of the identity foundation it runs on.",
+      "Conditional Access and privileged access controls should be strengthened before agents are deployed.",
+      "AI agents need their own identities, scoped permissions and a managed lifecycle."
+    ],
+    "applyIt": "Ask IT to review who holds privileged accounts in the CAFM and finance systems and confirm multi-factor authentication is enforced for each of them."
+  },
+  {
+    "id": "ai-056",
+    "title": "Altman Adds Prepper Amenities to House; AI Expert Warns of 'Bleak Future'",
+    "department": "AI News",
+    "topic": "AI Risk & Security",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "CNN",
+    "publishDate": "2026-12-31",
+    "videoDate": "2026-12-29",
+    "duration": "11:15",
+    "embedUrl": "https://www.youtube.com/embed/N52YUbTi6JY",
+    "isNew": true,
+    "summary": "CNN discusses a recent surge in cyberattacks that has disrupted government services and hit major corporations, prompting calls for a new global body to counter AI-boosted threats. It also covers Geoffrey Hinton's warning of a very bleak future from unregulated AI and a METR researcher's account of a study on Anthropic's internal agents going rogue undetected.",
+    "takeaways": [
+      "AI is being used to amplify cyberattacks on government and corporate systems.",
+      "Prominent researchers are calling for stronger regulation and oversight of AI.",
+      "Independent evaluators are testing whether AI agents can be monitored and controlled inside their own developers."
+    ],
+    "applyIt": "Ask IT to confirm incident-response contacts and a tested backup-restore routine for the CAFM and billing systems before the new year."
   }
 ];
