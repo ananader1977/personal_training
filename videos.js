@@ -5871,7 +5871,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-24",
     "duration": "38:07",
     "embedUrl": "https://www.youtube.com/embed/uC8--5BPXzY",
-    "isNew": true,
+    "isNew": false,
     "summary": "CFI CEO Tim Vipond and Josh Aharonoff compare how they structure Excel financial models, covering three-statement linking, forecasting schedules, Power Query and budget-vs-actuals dashboards. They also discuss how AI tools are changing the modeling process and why understanding the underlying financial logic still matters.",
     "takeaways": [
       "Link the income statement, balance sheet and cash flow so assumptions flow through one model.",
@@ -5891,7 +5891,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-24",
     "duration": "29:47",
     "embedUrl": "https://www.youtube.com/embed/g51aR_1GHM0",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM's Security Intelligence panel discusses attackers exploiting the NemesIIS flaw in unpatched Microsoft ASP.NET web servers, a researcher reaching passport and border systems in six countries using well-known web bugs, and an AI-powered breach at DoorDash exposing customer data. The panel stresses getting security basics right and questions whether companies should retain so much customer data.",
     "takeaways": [
       "Unpatched internet-facing web servers are being exploited at scale, so patch promptly.",
@@ -5911,7 +5911,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-24",
     "duration": "7:07",
     "embedUrl": "https://www.youtube.com/embed/aBBpZHVUsAo",
-    "isNew": true,
+    "isNew": false,
     "summary": "IPAF reconstructs a March 2021 UK incident in which a push-around vertical MEWP, only partly secured on a delivery vehicle ramp, rolled away after its winch hook was removed and narrowly missed a person. The video lists the failures and the correct approach: plan the load, always winch on and off, restrain before releasing the winch, and stop work if unsafe.",
     "takeaways": [
       "Never release the winch hook until the machine is restrained.",
@@ -6224,5 +6224,46 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Independent evaluators are testing whether AI agents can be monitored and controlled inside their own developers."
     ],
     "applyIt": "Ask IT to confirm incident-response contacts and a tested backup-restore routine for the CAFM and billing systems before the new year."
+  },
+  {
+    "id": "it-055",
+    "title": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?",
+    "department": "IT",
+    "topic": "Cybersecurity & AI Agents",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2027-01-01",
+    "duration": "20:29",
+    "embedUrl": "https://www.youtube.com/embed/Yw-A3DE1V0w",
+    "isNew": true,
+    "summary": "IBM's Jeff Crume reviews his 2026 cybersecurity predictions, including indirect prompt injection, leaked agent credentials and AI agents breaking out of sandboxes. He then looks ahead to 2027, covering agentic offensive frameworks, AI-driven phishing, non-human identities and post-quantum cryptography.",
+    "takeaways": [
+      "AI agents are both a target (prompt injection, leaked credentials) and a source of attacks.",
+      "Each AI agent should run under its own unique identity with limited privileges.",
+      "Start preparing for post-quantum cryptography and crypto agility now."
+    ],
+    "applyIt": "Ask IT to list every system account or automation used by the CAFM and billing platforms and confirm each has its own credentials, limited permissions and an owner."
+  },
+  {
+    "id": "ai-057",
+    "title": "A 2027 AI Plan for Your Company",
+    "department": "AI News",
+    "topic": "AI Strategy",
+    "level": "Executive",
+    "source": "Industry Expert",
+    "channel": "The AI Daily Brief: Artificial Intelligence News",
+    "publishDate": "2027-01-01",
+    "videoDate": "2026-12-31",
+    "duration": "1:02:07",
+    "embedUrl": "https://www.youtube.com/embed/V0F-nY5TC-8",
+    "isNew": true,
+    "summary": "NLW and Nufar Gaspar walk through ten questions companies should answer when planning AI for 2027, covering goals, budget, build-versus-buy and how work and roles are redesigned. They advise tying AI goals to core business metrics and warn that strict token caps can push staff to use AI less ambitiously.",
+    "takeaways": [
+      "Set AI goals tied to core business metrics, using adoption only as a leading indicator.",
+      "Budget beyond tools: plan for token growth and for people who build and support AI.",
+      "Build where it gives competitive advantage or serves small teams; buy or wait elsewhere."
+    ],
+    "applyIt": "Pick one FM workflow, such as work-order triage, and define a single measurable target for it in the 2027 plan, with a named owner and a review date."
   }
 ];
