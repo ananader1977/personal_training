@@ -5931,7 +5931,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-25",
     "duration": "10:29",
     "embedUrl": "https://www.youtube.com/embed/TDVSP1ragTA",
-    "isNew": true,
+    "isNew": false,
     "summary": "IBM's Martin Keen explains how model training, inference, latency, traffic, data and infrastructure drive the cost of AI, and why chatbots, batch workloads and AI agents each have different cost drivers. He argues that cost per completed task is a more useful measure than token pricing alone and that engineering, tools and governance costs should be tracked across teams.",
     "takeaways": [
       "Separate AI build costs from run costs when budgeting.",
@@ -5951,7 +5951,7 @@ window.ALBONIAN_MGMT_VIDEOS = [
     "publishDate": "2026-12-25",
     "duration": "25:51",
     "embedUrl": "https://www.youtube.com/embed/lUzcXzdtUBE",
-    "isNew": true,
+    "isNew": false,
     "summary": "The AI Daily Brief reviews the benchmark results for Claude Opus 5.6, which leads every major category, alongside early user reactions that split between strong one-shot output and frustration over slow runs, flat writing and tighter guardrails. It also covers refusals on cryptanalysis and copyright and the growing power AI labs hold over everyday work.",
     "takeaways": [
       "Opus 5.6 leads major benchmarks, and Artificial Analysis ranked it first on its intelligence index.",
@@ -6265,5 +6265,26 @@ window.ALBONIAN_MGMT_VIDEOS = [
       "Build where it gives competitive advantage or serves small teams; buy or wait elsewhere."
     ],
     "applyIt": "Pick one FM workflow, such as work-order triage, and define a single measurable target for it in the 2027 plan, with a named owner and a review date."
+  },
+  {
+    "id": "ai-058",
+    "title": "Inside AI's black box: The year in interpretability",
+    "department": "AI News",
+    "topic": "AI Interpretability & Safety",
+    "level": "Practitioner",
+    "source": "Industry Expert",
+    "channel": "IBM Technology",
+    "publishDate": "2027-01-02",
+    "videoDate": "2027-01-01",
+    "duration": "45:03",
+    "embedUrl": "https://www.youtube.com/embed/6M6NGnJP1WA",
+    "isNew": true,
+    "summary": "IBM's Mixture of Experts panel reviews the year in mechanistic interpretability, the science of looking inside AI models, covering why models are grown rather than programmed and why understanding them matters for AI safety. It also covers research on a hidden internal scratch pad that may help models plan ahead, and new work questioning how models store information.",
+    "takeaways": [
+      "AI models are grown through training rather than coded, so their internal workings are not directly legible.",
+      "Interpretability research aims to show why a model gives an answer, which underpins AI safety and trust.",
+      "Researchers found evidence of a hidden internal scratch pad that helps models plan before producing output."
+    ],
+    "applyIt": "When evaluating any AI tool for work-order triage or reporting, ask the vendor how outputs are validated and keep a human sign-off on decisions that affect safety or cost."
   }
 ];
